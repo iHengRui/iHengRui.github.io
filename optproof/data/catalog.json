@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 146,
+    "target_proofs_complete": 151,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -3364,6 +3364,112 @@
         "edges": 152
       },
       "url": "data/records/2608.05653v1.json"
+    },
+    {
+      "record_id": "2501.06052v2",
+      "paper": {
+        "title": "Rank conditions for exactness of semidefinite relaxations in polynomial optimization",
+        "authors": [
+          "Jean B Lasserre"
+        ],
+        "arxiv_id": "2501.06052",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02417-2",
+        "abstract_url": "https://arxiv.org/abs/2501.06052v2",
+        "pdf_url": "https://arxiv.org/pdf/2501.06052v2"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 99
+      },
+      "url": "data/records/2501.06052v2.json"
+    },
+    {
+      "record_id": "2406.07292v2",
+      "paper": {
+        "title": "Convergence rate of random scan Coordinate Ascent Variational Inference under log-concavity",
+        "authors": [
+          "Hugo Lavenant",
+          "Giacomo Zanella"
+        ],
+        "arxiv_id": "2406.07292",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1670627",
+        "abstract_url": "https://arxiv.org/abs/2406.07292v2",
+        "pdf_url": "https://arxiv.org/pdf/2406.07292v2"
+      },
+      "counts": {
+        "nodes": 49,
+        "edges": 91
+      },
+      "url": "data/records/2406.07292v2.json"
+    },
+    {
+      "record_id": "2001.11896v1",
+      "paper": {
+        "title": "Mixing convex-optimization bounds for maximum-entropy sampling",
+        "authors": [
+          "Zhongzhu Chen",
+          "Marcia Fampa",
+          "Amélie Lambert",
+          "Jon Lee"
+        ],
+        "arxiv_id": "2001.11896",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01588-w",
+        "abstract_url": "https://arxiv.org/abs/2001.11896v1",
+        "pdf_url": "https://arxiv.org/pdf/2001.11896v1"
+      },
+      "counts": {
+        "nodes": 31,
+        "edges": 59
+      },
+      "url": "data/records/2001.11896v1.json"
+    },
+    {
+      "record_id": "2307.11134v1",
+      "paper": {
+        "title": "Exact convergence rate of the last iterate in subgradient methods",
+        "authors": [
+          "Moslem Zamani",
+          "François Glineur"
+        ],
+        "arxiv_id": "2307.11134",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1717762",
+        "abstract_url": "https://arxiv.org/abs/2307.11134v1",
+        "pdf_url": "https://arxiv.org/pdf/2307.11134v1"
+      },
+      "counts": {
+        "nodes": 25,
+        "edges": 44
+      },
+      "url": "data/records/2307.11134v1.json"
+    },
+    {
+      "record_id": "2001.06924v1",
+      "paper": {
+        "title": "Subregular Recourse in Nonlinear Multistage Stochastic Optimization",
+        "authors": [
+          "Darinka Dentcheva",
+          "Andrzej Ruszczynski"
+        ],
+        "arxiv_id": "2001.06924",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01612-z",
+        "abstract_url": "https://arxiv.org/abs/2001.06924v1",
+        "pdf_url": "https://arxiv.org/pdf/2001.06924v1"
+      },
+      "counts": {
+        "nodes": 53,
+        "edges": 100
+      },
+      "url": "data/records/2001.06924v1.json"
     }
   ]
 }
