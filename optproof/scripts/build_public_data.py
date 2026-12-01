@@ -14,6 +14,9 @@ import statistics
 from collections import Counter
 from pathlib import Path
 
+from download_support import (PUBLIC_FILE_LIMIT, omitted_downloads, write_downloads,
+                              delivered_bytes, adapt_index, readme_suffix)
+
 
 PRIVATE_KEY = re.compile(
     r"(?:^|_)(?:extraction|model|review|training|train|judge|writing|prompt|"
@@ -233,10 +236,12 @@ def write_gzip(path: Path, content: bytes) -> None:
 
 
 def build(source: Path, site_root: Path, validation_report: Path | None,
-          release_manifest: Path | None = None) -> dict:
+          release_manifest: Path | None = None,
+          raw_download_limit_bytes: int = PUBLIC_FILE_LIMIT) -> dict:
     if validation_report:
         require(not validation_report.resolve().is_relative_to(site_root.resolve()), "The validation report must remain outside the public site")
     source_bytes = {name: (source / name).read_bytes() for name in SOURCE_FILES}
+    omitted = omitted_downloads(source_bytes, raw_download_limit_bytes)
     records = json.loads(source_bytes["dataset.json"])
     record_lines = source_bytes["dataset.jsonl"].splitlines(keepends=True)
     jsonl_records = [json.loads(line) for line in record_lines]
@@ -296,7 +301,7 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
         "target_articles": len(source_rows), "source_articles_collected": collected,
         "target_proofs_complete": complete, "earlier_sample_records": len(earlier_ids),
         "target_publication_years": {"minimum": min(int(row["year"]) for row in source_rows), "maximum": max(int(row["year"]) for row in source_rows)},
-        "source_catalog": "downloads/source_catalog.csv",
+        "source_catalog": "downloads/source_catalog.csv" + (".gz" if "source_catalog.csv" in omitted else ""),
     }
     summary = {
         "schema_version": "optproof-summary-v1", "records": len(records),
@@ -329,13 +334,8 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
         (record_dir / f"{record['record_id']}.json").write_bytes(line)
     (data_dir / "catalog.json").write_bytes(json_bytes(catalog))
     (data_dir / "summary.json").write_bytes(json_bytes(summary))
-    for source_name, download_name in (
-        ("dataset.json", "optproof.json"), ("dataset.jsonl", "optproof.jsonl"),
-        ("source_status.csv", "source_catalog.csv"),
-    ):
-        (download_dir / download_name).write_bytes(source_bytes[source_name])
-    for name in ("optproof.json", "optproof.jsonl"):
-        write_gzip(download_dir / f"{name}.gz", (download_dir / name).read_bytes())
+    delivery = write_downloads(download_dir, source_bytes, raw_download_limit_bytes, write_gzip)
+    index_payload = adapt_index(index_payload, delivery)
     (download_dir / "summary.json").write_bytes(json_bytes(summary))
     (download_dir / "README.md").write_text(
         "# OptProof\n\n"
@@ -360,7 +360,7 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
         "include an overview graph. Node order, edge order, and the original "
         "record fields are preserved. Paper metadata includes links to the "
         "original publications and arXiv versions.\n\n"
-        "Browse the dataset at [OptProof](https://zhr.xyz/optproof/).\n",
+        "Browse the dataset at [OptProof](https://zhr.xyz/optproof/).\n" + readme_suffix(delivery),
         encoding="utf-8",
     )
     if index_payload is not None:
@@ -381,10 +381,11 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
         ("dataset.json", "optproof.json"), ("dataset.jsonl", "optproof.jsonl"),
         ("source_status.csv", "source_catalog.csv"),
     ):
-        require((download_dir / download_name).read_bytes() == source_bytes[source_name], f"Download bytes differ: {download_name}")
+        require(delivered_bytes(download_dir, download_name) == source_bytes[source_name], f"Download bytes differ: {download_name}")
     require((data_dir / "summary.json").read_bytes() == (download_dir / "summary.json").read_bytes(), "Public summaries differ")
     public_files = sorted(path for folder in (data_dir, download_dir) for path in folder.rglob("*") if path.is_file())
     for path in public_files:
+        require(path.stat().st_size < PUBLIC_FILE_LIMIT, f"Public file exceeds safe Git size: {path.name}")
         content = path.read_bytes()
         if path.suffix == ".gz":
             content = gzip.decompress(content)
@@ -416,6 +417,8 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
         "public_total_bytes": sum(path.stat().st_size for path in public_files),
         "public_files": [{"path": path.relative_to(site_root).as_posix(), "bytes": path.stat().st_size, "sha256": digest(path.read_bytes())} for path in public_files],
     }
+    if delivery is not None:
+        report["download_delivery"] = delivery
     if validation_report:
         validation_report.parent.mkdir(parents=True, exist_ok=True)
         validation_report.write_bytes(json_bytes(report))
@@ -429,8 +432,11 @@ def main() -> None:
     parser.add_argument("--validation-report", type=Path, help="Optional internal report, outside the public site")
     parser.add_argument("--release-manifest", type=Path,
                         help="Frozen optproof-public-release-v1 JSON outside the public site; omit only to reproduce the historical 155-record snapshot")
+    parser.add_argument("--raw-download-limit-bytes", type=int, default=PUBLIC_FILE_LIMIT,
+                        help="Deliver larger raw aggregates losslessly as gzip; default 100000000 bytes")
     args = parser.parse_args()
-    report = build(args.source, args.site_root, args.validation_report, args.release_manifest)
+    report = build(args.source, args.site_root, args.validation_report, args.release_manifest,
+                   args.raw_download_limit_bytes)
     print(json.dumps({key: report[key] for key in (
         "status", "records", "nodes", "support_edges", "source_catalog_rows",
         "source_articles_collected", "public_file_count", "public_total_bytes"
