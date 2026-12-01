@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 642,
+    "target_proofs_complete": 678,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -14097,6 +14097,796 @@
         "edges": 50
       },
       "url": "data/records/2411.04845v3.json"
+    },
+    {
+      "record_id": "2112.13821v1",
+      "paper": {
+        "title": "Implicit regularity and linear convergence rates for the generalized trust-region subproblem",
+        "authors": [
+          "Alex L. Wang",
+          "Yunlei Lu",
+          "Fatma Kilinc-Karzan"
+        ],
+        "arxiv_id": "2112.13821",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1468073",
+        "abstract_url": "https://arxiv.org/abs/2112.13821v1",
+        "pdf_url": "https://arxiv.org/pdf/2112.13821v1"
+      },
+      "counts": {
+        "nodes": 108,
+        "edges": 237
+      },
+      "url": "data/records/2112.13821v1.json"
+    },
+    {
+      "record_id": "2110.14815v2",
+      "paper": {
+        "title": "Deterministic enumeration of all minimum cut-sets and $k$-cut-sets in hypergraphs for fixed $k$",
+        "authors": [
+          "Calvin Beideman",
+          "Karthekeyan Chandrasekaran",
+          "Weihang Wang"
+        ],
+        "arxiv_id": "2110.14815",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02013-8",
+        "abstract_url": "https://arxiv.org/abs/2110.14815v2",
+        "pdf_url": "https://arxiv.org/pdf/2110.14815v2"
+      },
+      "counts": {
+        "nodes": 131,
+        "edges": 293
+      },
+      "url": "data/records/2110.14815v2.json"
+    },
+    {
+      "record_id": "2011.01067v1",
+      "paper": {
+        "title": "Asymptotic behavior of Integer Programming and the stability of the Castelnuovo-Mumford regularity",
+        "authors": [
+          "Le Tuan Hoa"
+        ],
+        "arxiv_id": "2011.01067",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01595-x",
+        "abstract_url": "https://arxiv.org/abs/2011.01067v1",
+        "pdf_url": "https://arxiv.org/pdf/2011.01067v1"
+      },
+      "counts": {
+        "nodes": 72,
+        "edges": 155
+      },
+      "url": "data/records/2011.01067v1.json"
+    },
+    {
+      "record_id": "2002.10124v2",
+      "paper": {
+        "title": "Reformulation of the M-stationarity conditions as a system of discontinuous equations and its solution by a semismooth Newton method",
+        "authors": [
+          "Felix Harder",
+          "Patrick Mehlitz",
+          "Gerd Wachsmuth"
+        ],
+        "arxiv_id": "2002.10124",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1321413",
+        "abstract_url": "https://arxiv.org/abs/2002.10124v2",
+        "pdf_url": "https://arxiv.org/pdf/2002.10124v2"
+      },
+      "counts": {
+        "nodes": 71,
+        "edges": 154
+      },
+      "url": "data/records/2002.10124v2.json"
+    },
+    {
+      "record_id": "2408.17213v1",
+      "paper": {
+        "title": "A Minimization Approach for Minimax Optimization with Coupled Constraints",
+        "authors": [
+          "Xiaoyin Hu",
+          "Kim-Chuan Toh",
+          "Shiwei Wang",
+          "Nachuan Xiao"
+        ],
+        "arxiv_id": "2408.17213",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1689727",
+        "abstract_url": "https://arxiv.org/abs/2408.17213v1",
+        "pdf_url": "https://arxiv.org/pdf/2408.17213v1"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 73
+      },
+      "url": "data/records/2408.17213v1.json"
+    },
+    {
+      "record_id": "2312.04928v2",
+      "paper": {
+        "title": "Understanding the Influence of Digraphs on Decentralized Optimization: Effective Metrics, Lower Bound, and Optimal Algorithm",
+        "authors": [
+          "Liyuan Liang",
+          "Xinmeng Huang",
+          "Ran Xin",
+          "Kun Yuan"
+        ],
+        "arxiv_id": "2312.04928",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1657341",
+        "abstract_url": "https://arxiv.org/abs/2312.04928v2",
+        "pdf_url": "https://arxiv.org/pdf/2312.04928v2"
+      },
+      "counts": {
+        "nodes": 73,
+        "edges": 166
+      },
+      "url": "data/records/2312.04928v2.json"
+    },
+    {
+      "record_id": "2007.07599v1",
+      "paper": {
+        "title": "Calculating Radius of Robust Feasibility of Uncertain Linear Conic Programs via Semidefinite Programs",
+        "authors": [
+          "Miguel A. Goberna",
+          "Vaithilingam Jeyakumar",
+          "Guoyin Li"
+        ],
+        "arxiv_id": "2007.07599",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-021-01846-7",
+        "abstract_url": "https://arxiv.org/abs/2007.07599v1",
+        "pdf_url": "https://arxiv.org/pdf/2007.07599v1"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 87
+      },
+      "url": "data/records/2007.07599v1.json"
+    },
+    {
+      "record_id": "2303.08971v4",
+      "paper": {
+        "title": "Stable Set Polytopes with High Lift-and-Project Ranks for the Lovász-Schrijver SDP Operator",
+        "authors": [
+          "Yu Hin Au",
+          "Levent Tunçel"
+        ],
+        "arxiv_id": "2303.08971",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02093-0",
+        "abstract_url": "https://arxiv.org/abs/2303.08971v4",
+        "pdf_url": "https://arxiv.org/pdf/2303.08971v4"
+      },
+      "counts": {
+        "nodes": 105,
+        "edges": 256
+      },
+      "url": "data/records/2303.08971v4.json"
+    },
+    {
+      "record_id": "1808.03971v1",
+      "paper": {
+        "title": "Globally Convergent Type-I Anderson Acceleration for Non-Smooth Fixed-Point Iterations",
+        "authors": [
+          "Junzi Zhang",
+          "Brendan O'Donoghue",
+          "Stephen Boyd"
+        ],
+        "arxiv_id": "1808.03971",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/18m1232772",
+        "abstract_url": "https://arxiv.org/abs/1808.03971v1",
+        "pdf_url": "https://arxiv.org/pdf/1808.03971v1"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 95
+      },
+      "url": "data/records/1808.03971v1.json"
+    },
+    {
+      "record_id": "2308.07812v3",
+      "paper": {
+        "title": "An efficient sieving based secant method for sparse optimization problems with least-squares constraints",
+        "authors": [
+          "Qian Li",
+          "Defeng Sun",
+          "Yancheng Yuan"
+        ],
+        "arxiv_id": "2308.07812",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1594443",
+        "abstract_url": "https://arxiv.org/abs/2308.07812v3",
+        "pdf_url": "https://arxiv.org/pdf/2308.07812v3"
+      },
+      "counts": {
+        "nodes": 55,
+        "edges": 113
+      },
+      "url": "data/records/2308.07812v3.json"
+    },
+    {
+      "record_id": "2211.00675v5",
+      "paper": {
+        "title": "An Empirical Quantile Estimation Approach to Nonlinear Optimization Problems with Chance Constraints",
+        "authors": [
+          "Fengqiao Luo",
+          "Jeffrey Larson"
+        ],
+        "arxiv_id": "2211.00675",
+        "version": "v5",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02532-0",
+        "abstract_url": "https://arxiv.org/abs/2211.00675v5",
+        "pdf_url": "https://arxiv.org/pdf/2211.00675v5"
+      },
+      "counts": {
+        "nodes": 109,
+        "edges": 215
+      },
+      "url": "data/records/2211.00675v5.json"
+    },
+    {
+      "record_id": "1702.05934v2",
+      "paper": {
+        "title": "On the efficient computation of a generalized Jacobian of the projector over the Birkhoff polytope",
+        "authors": [
+          "Xudong Li",
+          "Defeng Sun",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "1702.05934",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-018-1342-9",
+        "abstract_url": "https://arxiv.org/abs/1702.05934v2",
+        "pdf_url": "https://arxiv.org/pdf/1702.05934v2"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 70
+      },
+      "url": "data/records/1702.05934v2.json"
+    },
+    {
+      "record_id": "2401.15837v1",
+      "paper": {
+        "title": "Sparse Polynomial Optimization with Unbounded Sets",
+        "authors": [
+          "Lei Huang",
+          "Shucheng Kang",
+          "Jie Wang",
+          "Heng Yang"
+        ],
+        "arxiv_id": "2401.15837",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1636010",
+        "abstract_url": "https://arxiv.org/abs/2401.15837v1",
+        "pdf_url": "https://arxiv.org/pdf/2401.15837v1"
+      },
+      "counts": {
+        "nodes": 27,
+        "edges": 51
+      },
+      "url": "data/records/2401.15837v1.json"
+    },
+    {
+      "record_id": "2304.11037v2",
+      "paper": {
+        "title": "An Accelerated Proximal Alternating Direction Method of Multipliers for Optimal Decentralized Control of Uncertain Systems",
+        "authors": [
+          "Bo Yang",
+          "Xinyuan Zhao",
+          "Xudong Li",
+          "Defeng Sun"
+        ],
+        "arxiv_id": "2304.11037",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02592-2",
+        "abstract_url": "https://arxiv.org/abs/2304.11037v2",
+        "pdf_url": "https://arxiv.org/pdf/2304.11037v2"
+      },
+      "counts": {
+        "nodes": 53,
+        "edges": 89
+      },
+      "url": "data/records/2304.11037v2.json"
+    },
+    {
+      "record_id": "2003.12685v2",
+      "paper": {
+        "title": "Distributionally Robust Chance-Constrained Programs with Right-Hand Side Uncertainty under Wasserstein Ambiguity",
+        "authors": [
+          "Nam Ho-Nguyen",
+          "Fatma Kılınç-Karzan",
+          "Simge Küçükyavuz",
+          "Dabeen Lee"
+        ],
+        "arxiv_id": "2003.12685",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01605-y",
+        "abstract_url": "https://arxiv.org/abs/2003.12685v2",
+        "pdf_url": "https://arxiv.org/pdf/2003.12685v2"
+      },
+      "counts": {
+        "nodes": 53,
+        "edges": 107
+      },
+      "url": "data/records/2003.12685v2.json"
+    },
+    {
+      "record_id": "2409.19341v3",
+      "paper": {
+        "title": "Analysis of the SiMPL method for density-based topology optimization",
+        "authors": [
+          "Brendan Keith",
+          "Dohyun Kim",
+          "Boyan S. Lazarov",
+          "Thomas M. Surowiec"
+        ],
+        "arxiv_id": "2409.19341",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1708863",
+        "abstract_url": "https://arxiv.org/abs/2409.19341v3",
+        "pdf_url": "https://arxiv.org/pdf/2409.19341v3"
+      },
+      "counts": {
+        "nodes": 72,
+        "edges": 164
+      },
+      "url": "data/records/2409.19341v3.json"
+    },
+    {
+      "record_id": "2202.05299v4",
+      "paper": {
+        "title": "Characterization of matrices with bounded Graver bases and depth parameters and applications to integer programming",
+        "authors": [
+          "Marcin Brianski",
+          "Martin Koutecky",
+          "Daniel Kral",
+          "Kristyna Pekarkova",
+          "Felix Schroder"
+        ],
+        "arxiv_id": "2202.05299",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02048-x",
+        "abstract_url": "https://arxiv.org/abs/2202.05299v4",
+        "pdf_url": "https://arxiv.org/pdf/2202.05299v4"
+      },
+      "counts": {
+        "nodes": 29,
+        "edges": 68
+      },
+      "url": "data/records/2202.05299v4.json"
+    },
+    {
+      "record_id": "2201.02313v3",
+      "paper": {
+        "title": "Stochastic Saddle Point Problems with Decision-Dependent Distributions",
+        "authors": [
+          "Killian Wood",
+          "Emiliano Dall'Anese"
+        ],
+        "arxiv_id": "2201.02313",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1488077",
+        "abstract_url": "https://arxiv.org/abs/2201.02313v3",
+        "pdf_url": "https://arxiv.org/pdf/2201.02313v3"
+      },
+      "counts": {
+        "nodes": 50,
+        "edges": 89
+      },
+      "url": "data/records/2201.02313v3.json"
+    },
+    {
+      "record_id": "2004.04365v1",
+      "paper": {
+        "title": "Computing skeletons for rectilinearly-convex obstacles in the rectilinear plane",
+        "authors": [
+          "Marcus Volz",
+          "Marcus Brazil",
+          "Charl Ras",
+          "Doreen Thomas"
+        ],
+        "arxiv_id": "2004.04365",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01690-1",
+        "abstract_url": "https://arxiv.org/abs/2004.04365v1",
+        "pdf_url": "https://arxiv.org/pdf/2004.04365v1"
+      },
+      "counts": {
+        "nodes": 119,
+        "edges": 254
+      },
+      "url": "data/records/2004.04365v1.json"
+    },
+    {
+      "record_id": "2406.06882v3",
+      "paper": {
+        "title": "A Characterization for Tightness of the Sparse Moment-SOS Hierarchy",
+        "authors": [
+          "Jiawang Nie",
+          "Zheng Qu",
+          "Xindong Tang",
+          "Linghao Zhang"
+        ],
+        "arxiv_id": "2406.06882",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02223-2",
+        "abstract_url": "https://arxiv.org/abs/2406.06882v3",
+        "pdf_url": "https://arxiv.org/pdf/2406.06882v3"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 33
+      },
+      "url": "data/records/2406.06882v3.json"
+    },
+    {
+      "record_id": "1911.05236v2",
+      "paper": {
+        "title": "Twice epi-differentiability of extended-real-valued functions with applications in composite optimization",
+        "authors": [
+          "Ashkan Mohammadi",
+          "M. Ebrahim Sarabi"
+        ],
+        "arxiv_id": "1911.05236",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1300066",
+        "abstract_url": "https://arxiv.org/abs/1911.05236v2",
+        "pdf_url": "https://arxiv.org/pdf/1911.05236v2"
+      },
+      "counts": {
+        "nodes": 112,
+        "edges": 275
+      },
+      "url": "data/records/1911.05236v2.json"
+    },
+    {
+      "record_id": "2308.11139v5",
+      "paper": {
+        "title": "Rectangularity and duality of distributionally robust Markov Decision Processes",
+        "authors": [
+          "Yan Li",
+          "Alexander Shapiro"
+        ],
+        "arxiv_id": "2308.11139",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02297-y",
+        "abstract_url": "https://arxiv.org/abs/2308.11139v5",
+        "pdf_url": "https://arxiv.org/pdf/2308.11139v5"
+      },
+      "counts": {
+        "nodes": 42,
+        "edges": 78
+      },
+      "url": "data/records/2308.11139v5.json"
+    },
+    {
+      "record_id": "2312.07908v1",
+      "paper": {
+        "title": "A feasible method for general convex low-rank SDP problems",
+        "authors": [
+          "Tianyun Tang",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "2312.07908",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1561464",
+        "abstract_url": "https://arxiv.org/abs/2312.07908v1",
+        "pdf_url": "https://arxiv.org/pdf/2312.07908v1"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 83
+      },
+      "url": "data/records/2312.07908v1.json"
+    },
+    {
+      "record_id": "2311.03885v3",
+      "paper": {
+        "title": "Efficient Branching Rules for Optimizing Range and Order-Based Objective Functions",
+        "authors": [
+          "Bart van Rossum",
+          "Rui Chen",
+          "Andrea Lodi"
+        ],
+        "arxiv_id": "2311.03885",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02306-0",
+        "abstract_url": "https://arxiv.org/abs/2311.03885v3",
+        "pdf_url": "https://arxiv.org/pdf/2311.03885v3"
+      },
+      "counts": {
+        "nodes": 17,
+        "edges": 21
+      },
+      "url": "data/records/2311.03885v3.json"
+    },
+    {
+      "record_id": "2304.00695v2",
+      "paper": {
+        "title": "Partial Lagrange Multiplier Expressions and Disjunctive Decompositions for Bilevel Optimization",
+        "authors": [
+          "Jiawang Nie",
+          "Jane J. Ye",
+          "Suhan Zhong"
+        ],
+        "arxiv_id": "2304.00695",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1635624",
+        "abstract_url": "https://arxiv.org/abs/2304.00695v2",
+        "pdf_url": "https://arxiv.org/pdf/2304.00695v2"
+      },
+      "counts": {
+        "nodes": 31,
+        "edges": 67
+      },
+      "url": "data/records/2304.00695v2.json"
+    },
+    {
+      "record_id": "1907.04306v3",
+      "paper": {
+        "title": "Bregman Proximal Mappings and Bregman-Moreau Envelopes under Relative Prox-Regularity",
+        "authors": [
+          "Emanuel Laude",
+          "Peter Ochs",
+          "Daniel Cremers"
+        ],
+        "arxiv_id": "1907.04306",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-019-01628-2",
+        "abstract_url": "https://arxiv.org/abs/1907.04306v3",
+        "pdf_url": "https://arxiv.org/pdf/1907.04306v3"
+      },
+      "counts": {
+        "nodes": 39,
+        "edges": 68
+      },
+      "url": "data/records/1907.04306v3.json"
+    },
+    {
+      "record_id": "2211.13545v3",
+      "paper": {
+        "title": "Efficient Separation of RLT Cuts for Implicit and Explicit Bilinear Terms",
+        "authors": [
+          "Ksenia Bestuzheva",
+          "Ambros Gleixner",
+          "Tobias Achterberg"
+        ],
+        "arxiv_id": "2211.13545",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02104-0",
+        "abstract_url": "https://arxiv.org/abs/2211.13545v3",
+        "pdf_url": "https://arxiv.org/pdf/2211.13545v3"
+      },
+      "counts": {
+        "nodes": 10,
+        "edges": 20
+      },
+      "url": "data/records/2211.13545v3.json"
+    },
+    {
+      "record_id": "1902.03591v3",
+      "paper": {
+        "title": "Stochastic Three Points Method for Unconstrained Smooth Minimization",
+        "authors": [
+          "El Houcine Bergou",
+          "Eduard Gorbunov",
+          "Peter Richtárik"
+        ],
+        "arxiv_id": "1902.03591",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1244378",
+        "abstract_url": "https://arxiv.org/abs/1902.03591v3",
+        "pdf_url": "https://arxiv.org/pdf/1902.03591v3"
+      },
+      "counts": {
+        "nodes": 23,
+        "edges": 30
+      },
+      "url": "data/records/1902.03591v3.json"
+    },
+    {
+      "record_id": "2204.01448v3",
+      "paper": {
+        "title": "Computing second-order points under equality constraints: revisiting Fletcher's augmented Lagrangian",
+        "authors": [
+          "Florentin Goyens",
+          "Armin Eftekhari",
+          "Nicolas Boumal"
+        ],
+        "arxiv_id": "2204.01448",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02421-6",
+        "abstract_url": "https://arxiv.org/abs/2204.01448v3",
+        "pdf_url": "https://arxiv.org/pdf/2204.01448v3"
+      },
+      "counts": {
+        "nodes": 82,
+        "edges": 190
+      },
+      "url": "data/records/2204.01448v3.json"
+    },
+    {
+      "record_id": "2311.01317v3",
+      "paper": {
+        "title": "On graphs with finite-time consensus and their use in gradient tracking",
+        "authors": [
+          "Edward Duc Hien Nguyen",
+          "Xin Jiang",
+          "Bicheng Ying",
+          "César A. Uribe"
+        ],
+        "arxiv_id": "2311.01317",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1661455",
+        "abstract_url": "https://arxiv.org/abs/2311.01317v3",
+        "pdf_url": "https://arxiv.org/pdf/2311.01317v3"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 86
+      },
+      "url": "data/records/2311.01317v3.json"
+    },
+    {
+      "record_id": "2205.00260v2",
+      "paper": {
+        "title": "Optimal Control of Several Motion Models",
+        "authors": [
+          "Tan H. Cao",
+          "Nilson Chapagain",
+          "Haejoon Lee",
+          "Phung Ngoc Thi",
+          "Nguyen Nang Thieu"
+        ],
+        "arxiv_id": "2205.00260",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02610-x",
+        "abstract_url": "https://arxiv.org/abs/2205.00260v2",
+        "pdf_url": "https://arxiv.org/pdf/2205.00260v2"
+      },
+      "counts": {
+        "nodes": 17,
+        "edges": 22
+      },
+      "url": "data/records/2205.00260v2.json"
+    },
+    {
+      "record_id": "2409.12630v3",
+      "paper": {
+        "title": "Bounding the Optimal Number of Policies for Robust K-Adaptability",
+        "authors": [
+          "Jannis Kurtz"
+        ],
+        "arxiv_id": "2409.12630",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02329-1",
+        "abstract_url": "https://arxiv.org/abs/2409.12630v3",
+        "pdf_url": "https://arxiv.org/pdf/2409.12630v3"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 72
+      },
+      "url": "data/records/2409.12630v3.json"
+    },
+    {
+      "record_id": "2009.05208v5",
+      "paper": {
+        "title": "Maximizing Convergence Time in Network Averaging Dynamics Subject to Edge Removal",
+        "authors": [
+          "S. Rasoul Etesami"
+        ],
+        "arxiv_id": "2009.05208",
+        "version": "v5",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1458867",
+        "abstract_url": "https://arxiv.org/abs/2009.05208v5",
+        "pdf_url": "https://arxiv.org/pdf/2009.05208v5"
+      },
+      "counts": {
+        "nodes": 47,
+        "edges": 84
+      },
+      "url": "data/records/2009.05208v5.json"
+    },
+    {
+      "record_id": "2104.11185v4",
+      "paper": {
+        "title": "Radial Duality Part II: Applications and Algorithms",
+        "authors": [
+          "Benjamin Grimmer"
+        ],
+        "arxiv_id": "2104.11185",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01974-0",
+        "abstract_url": "https://arxiv.org/abs/2104.11185v4",
+        "pdf_url": "https://arxiv.org/pdf/2104.11185v4"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 83
+      },
+      "url": "data/records/2104.11185v4.json"
+    },
+    {
+      "record_id": "2602.23725v3",
+      "paper": {
+        "title": "Copositive and completely positive cones over symmetric cones of rank at least 5",
+        "authors": [
+          "Mitsuhiro Nishijima"
+        ],
+        "arxiv_id": "2602.23725",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03077-0",
+        "abstract_url": "https://arxiv.org/abs/2602.23725v3",
+        "pdf_url": "https://arxiv.org/pdf/2602.23725v3"
+      },
+      "counts": {
+        "nodes": 25,
+        "edges": 38
+      },
+      "url": "data/records/2602.23725v3.json"
+    },
+    {
+      "record_id": "2206.01294v3",
+      "paper": {
+        "title": "Improving Quantum Computation by Optimized Qubit Routing",
+        "authors": [
+          "Friedrich Wagner",
+          "Andreas Bärmann",
+          "Frauke Liers",
+          "Markus Weissenbäck"
+        ],
+        "arxiv_id": "2206.01294",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02229-w",
+        "abstract_url": "https://arxiv.org/abs/2206.01294v3",
+        "pdf_url": "https://arxiv.org/pdf/2206.01294v3"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 47
+      },
+      "url": "data/records/2206.01294v3.json"
     }
   ]
 }
