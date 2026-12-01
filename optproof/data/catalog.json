@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 835,
+    "target_proofs_complete": 871,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -18305,6 +18305,788 @@
         "edges": 105
       },
       "url": "data/records/2010.05368v5.json"
+    },
+    {
+      "record_id": "2404.01267v2",
+      "paper": {
+        "title": "Non-asymptotic Global Convergence Rates of BFGS with Exact Line Search",
+        "authors": [
+          "Qiujiang Jin",
+          "Ruichen Jiang",
+          "Aryan Mokhtari"
+        ],
+        "arxiv_id": "2404.01267",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02256-7",
+        "abstract_url": "https://arxiv.org/abs/2404.01267v2",
+        "pdf_url": "https://arxiv.org/pdf/2404.01267v2"
+      },
+      "counts": {
+        "nodes": 91,
+        "edges": 224
+      },
+      "url": "data/records/2404.01267v2.json"
+    },
+    {
+      "record_id": "1902.05270v2",
+      "paper": {
+        "title": "Generalized subdifferentials of spectral functions over Euclidean Jordan algebras",
+        "authors": [
+          "Bruno F. Lourenço",
+          "Akiko Takeda"
+        ],
+        "arxiv_id": "1902.05270",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1245001",
+        "abstract_url": "https://arxiv.org/abs/1902.05270v2",
+        "pdf_url": "https://arxiv.org/pdf/1902.05270v2"
+      },
+      "counts": {
+        "nodes": 86,
+        "edges": 186
+      },
+      "url": "data/records/1902.05270v2.json"
+    },
+    {
+      "record_id": "2310.18841v2",
+      "paper": {
+        "title": "A randomized algorithm for nonconvex minimization with inexact evaluations and complexity guarantees",
+        "authors": [
+          "Shuyao Li",
+          "Stephen J. Wright"
+        ],
+        "arxiv_id": "2310.18841",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02817-y",
+        "abstract_url": "https://arxiv.org/abs/2310.18841v2",
+        "pdf_url": "https://arxiv.org/pdf/2310.18841v2"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 82
+      },
+      "url": "data/records/2310.18841v2.json"
+    },
+    {
+      "record_id": "2208.08703v2",
+      "paper": {
+        "title": "Explicit convex hull description of bivariate quadratic sets with indicator variables",
+        "authors": [
+          "Antonio De Rosa",
+          "Aida Khajavirad"
+        ],
+        "arxiv_id": "2208.08703",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02173-1",
+        "abstract_url": "https://arxiv.org/abs/2208.08703v2",
+        "pdf_url": "https://arxiv.org/pdf/2208.08703v2"
+      },
+      "counts": {
+        "nodes": 82,
+        "edges": 188
+      },
+      "url": "data/records/2208.08703v2.json"
+    },
+    {
+      "record_id": "1906.09919v1",
+      "paper": {
+        "title": "On the linear convergence rates of exchange and continuous methods for total variation minimization",
+        "authors": [
+          "Axel Flinth",
+          "Frédéric de Gournay",
+          "Pierre Weiss"
+        ],
+        "arxiv_id": "1906.09919",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01530-0",
+        "abstract_url": "https://arxiv.org/abs/1906.09919v1",
+        "pdf_url": "https://arxiv.org/pdf/1906.09919v1"
+      },
+      "counts": {
+        "nodes": 80,
+        "edges": 173
+      },
+      "url": "data/records/1906.09919v1.json"
+    },
+    {
+      "record_id": "2202.13729v1",
+      "paper": {
+        "title": "Second order conditions to decompose smooth functions as sums of squares",
+        "authors": [
+          "Ulysse Marteau-Ferey",
+          "Francis Bach",
+          "Alessandro Rudi"
+        ],
+        "arxiv_id": "2202.13729",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1480914",
+        "abstract_url": "https://arxiv.org/abs/2202.13729v1",
+        "pdf_url": "https://arxiv.org/pdf/2202.13729v1"
+      },
+      "counts": {
+        "nodes": 90,
+        "edges": 174
+      },
+      "url": "data/records/2202.13729v1.json"
+    },
+    {
+      "record_id": "2004.14866v3",
+      "paper": {
+        "title": "New Results on Superlinear Convergence of Classical Quasi-Newton Methods",
+        "authors": [
+          "Anton Rodomanov",
+          "Yurii Nesterov"
+        ],
+        "arxiv_id": "2004.14866",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01805-8",
+        "abstract_url": "https://arxiv.org/abs/2004.14866v3",
+        "pdf_url": "https://arxiv.org/pdf/2004.14866v3"
+      },
+      "counts": {
+        "nodes": 89,
+        "edges": 223
+      },
+      "url": "data/records/2004.14866v3.json"
+    },
+    {
+      "record_id": "2311.07404v2",
+      "paper": {
+        "title": "Fast convergence of trust-regions for non-isolated minima via analysis of CG on indefinite matrices",
+        "authors": [
+          "Quentin Rebjock",
+          "Nicolas Boumal"
+        ],
+        "arxiv_id": "2311.07404",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02140-w",
+        "abstract_url": "https://arxiv.org/abs/2311.07404v2",
+        "pdf_url": "https://arxiv.org/pdf/2311.07404v2"
+      },
+      "counts": {
+        "nodes": 176,
+        "edges": 368
+      },
+      "url": "data/records/2311.07404v2.json"
+    },
+    {
+      "record_id": "2007.07557v4",
+      "paper": {
+        "title": "Incremental Without Replacement Sampling in Nonconvex Optimization",
+        "authors": [
+          "Edouard Pauwels"
+        ],
+        "arxiv_id": "2007.07557",
+        "version": "v4",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-021-01883-2",
+        "abstract_url": "https://arxiv.org/abs/2007.07557v4",
+        "pdf_url": "https://arxiv.org/pdf/2007.07557v4"
+      },
+      "counts": {
+        "nodes": 54,
+        "edges": 101
+      },
+      "url": "data/records/2007.07557v4.json"
+    },
+    {
+      "record_id": "2507.12831v2",
+      "paper": {
+        "title": "The complete edge relaxation for binary polynomial optimization",
+        "authors": [
+          "Alberto Del Pia",
+          "Aida Khajavirad"
+        ],
+        "arxiv_id": "2507.12831",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02390-w",
+        "abstract_url": "https://arxiv.org/abs/2507.12831v2",
+        "pdf_url": "https://arxiv.org/pdf/2507.12831v2"
+      },
+      "counts": {
+        "nodes": 114,
+        "edges": 242
+      },
+      "url": "data/records/2507.12831v2.json"
+    },
+    {
+      "record_id": "2404.04174v3",
+      "paper": {
+        "title": "Adaptive generalized conditional gradient method for multiobjective optimization",
+        "authors": [
+          "Anteneh Getachew Gebrie",
+          "Ellen Hidemi Fukuda"
+        ],
+        "arxiv_id": "2404.04174",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02691-8",
+        "abstract_url": "https://arxiv.org/abs/2404.04174v3",
+        "pdf_url": "https://arxiv.org/pdf/2404.04174v3"
+      },
+      "counts": {
+        "nodes": 102,
+        "edges": 217
+      },
+      "url": "data/records/2404.04174v3.json"
+    },
+    {
+      "record_id": "2511.03339v1",
+      "paper": {
+        "title": "Solutions of Two-stage Stochastic Minimax Problems",
+        "authors": [
+          "Hailin Sun",
+          "Xiaojun Chen"
+        ],
+        "arxiv_id": "2511.03339",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02428-z",
+        "abstract_url": "https://arxiv.org/abs/2511.03339v1",
+        "pdf_url": "https://arxiv.org/pdf/2511.03339v1"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 90
+      },
+      "url": "data/records/2511.03339v1.json"
+    },
+    {
+      "record_id": "1806.03756v3",
+      "paper": {
+        "title": "Scalable Algorithms for the Sparse Ridge Regression",
+        "authors": [
+          "Weijun Xie",
+          "Xinwei Deng"
+        ],
+        "arxiv_id": "1806.03756",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1245414",
+        "abstract_url": "https://arxiv.org/abs/1806.03756v3",
+        "pdf_url": "https://arxiv.org/pdf/1806.03756v3"
+      },
+      "counts": {
+        "nodes": 40,
+        "edges": 55
+      },
+      "url": "data/records/1806.03756v3.json"
+    },
+    {
+      "record_id": "2401.10346v1",
+      "paper": {
+        "title": "Solution uniqueness of convex optimization problems via the radial cone",
+        "authors": [
+          "Jalal Fadili",
+          "Tran T. A. Nghia",
+          "Duy Nhat Phan"
+        ],
+        "arxiv_id": "2401.10346",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02723-3",
+        "abstract_url": "https://arxiv.org/abs/2401.10346v1",
+        "pdf_url": "https://arxiv.org/pdf/2401.10346v1"
+      },
+      "counts": {
+        "nodes": 15,
+        "edges": 30
+      },
+      "url": "data/records/2401.10346v1.json"
+    },
+    {
+      "record_id": "1911.08510v3",
+      "paper": {
+        "title": "Optimal Complexity and Certification of Bregman First-Order Methods",
+        "authors": [
+          "Radu-Alexandru Dragomir",
+          "Adrien Taylor",
+          "Alexandre d'Aspremont",
+          "Jérôme Bolte"
+        ],
+        "arxiv_id": "1911.08510",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01618-1",
+        "abstract_url": "https://arxiv.org/abs/1911.08510v3",
+        "pdf_url": "https://arxiv.org/pdf/1911.08510v3"
+      },
+      "counts": {
+        "nodes": 55,
+        "edges": 118
+      },
+      "url": "data/records/1911.08510v3.json"
+    },
+    {
+      "record_id": "2102.11161v2",
+      "paper": {
+        "title": "Sharp and fast bounds for the Celis-Dennis-Tapia problem",
+        "authors": [
+          "Luca Consolini",
+          "Marco Locatelli"
+        ],
+        "arxiv_id": "2102.11161",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m144548x",
+        "abstract_url": "https://arxiv.org/abs/2102.11161v2",
+        "pdf_url": "https://arxiv.org/pdf/2102.11161v2"
+      },
+      "counts": {
+        "nodes": 78,
+        "edges": 152
+      },
+      "url": "data/records/2102.11161v2.json"
+    },
+    {
+      "record_id": "2505.01240v4",
+      "paper": {
+        "title": "Asymptotic Linear Convergence of ADMM for Isotropic TV Norm Compressed Sensing",
+        "authors": [
+          "Emmanuel Gil Torres",
+          "Matt Jacobs",
+          "Xiangxiong Zhang"
+        ],
+        "arxiv_id": "2505.01240",
+        "version": "v4",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03099-8",
+        "abstract_url": "https://arxiv.org/abs/2505.01240v4",
+        "pdf_url": "https://arxiv.org/pdf/2505.01240v4"
+      },
+      "counts": {
+        "nodes": 88,
+        "edges": 187
+      },
+      "url": "data/records/2505.01240v4.json"
+    },
+    {
+      "record_id": "1704.00196v3",
+      "paper": {
+        "title": "Faster Subgradient Methods for Functions with Hölderian Growth",
+        "authors": [
+          "Patrick R. Johnstone",
+          "Pierre Moulin"
+        ],
+        "arxiv_id": "1704.00196",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-018-01361-0",
+        "abstract_url": "https://arxiv.org/abs/1704.00196v3",
+        "pdf_url": "https://arxiv.org/pdf/1704.00196v3"
+      },
+      "counts": {
+        "nodes": 26,
+        "edges": 49
+      },
+      "url": "data/records/1704.00196v3.json"
+    },
+    {
+      "record_id": "2502.09102v4",
+      "paper": {
+        "title": "Sum-of-Squares Hierarchy for the Gromov Wasserstein Problem",
+        "authors": [
+          "Hoang Anh Tran",
+          "Binh Tuan Nguyen",
+          "Yong Sheng Soh"
+        ],
+        "arxiv_id": "2502.09102",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/25m1736876",
+        "abstract_url": "https://arxiv.org/abs/2502.09102v4",
+        "pdf_url": "https://arxiv.org/pdf/2502.09102v4"
+      },
+      "counts": {
+        "nodes": 33,
+        "edges": 64
+      },
+      "url": "data/records/2502.09102v4.json"
+    },
+    {
+      "record_id": "2407.01202v2",
+      "paper": {
+        "title": "Sharper Exponential Convergence Rates for Sinkhorn's Algorithm in Continuous Settings",
+        "authors": [
+          "Lénaïc Chizat",
+          "Alex Delalande",
+          "Tomas Vaškevičius"
+        ],
+        "arxiv_id": "2407.01202",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02242-z",
+        "abstract_url": "https://arxiv.org/abs/2407.01202v2",
+        "pdf_url": "https://arxiv.org/pdf/2407.01202v2"
+      },
+      "counts": {
+        "nodes": 100,
+        "edges": 206
+      },
+      "url": "data/records/2407.01202v2.json"
+    },
+    {
+      "record_id": "2007.00153v3",
+      "paper": {
+        "title": "Conditional Gradient Methods for Convex Optimization with General Affine and Nonlinear Constraints",
+        "authors": [
+          "Guanghui Lan",
+          "Edwin Romeijn",
+          "Zhiqiang Zhou"
+        ],
+        "arxiv_id": "2007.00153",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1352788",
+        "abstract_url": "https://arxiv.org/abs/2007.00153v3",
+        "pdf_url": "https://arxiv.org/pdf/2007.00153v3"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 93
+      },
+      "url": "data/records/2007.00153v3.json"
+    },
+    {
+      "record_id": "2009.11397v2",
+      "paper": {
+        "title": "Detection of Iterative Adversarial Attacks via Counter Attack",
+        "authors": [
+          "Matthias Rottmann",
+          "Kira Maag",
+          "Mathis Peyron",
+          "Natasa Krejic",
+          "Hanno Gottschalk"
+        ],
+        "arxiv_id": "2009.11397",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02273-6",
+        "abstract_url": "https://arxiv.org/abs/2009.11397v2",
+        "pdf_url": "https://arxiv.org/pdf/2009.11397v2"
+      },
+      "counts": {
+        "nodes": 51,
+        "edges": 114
+      },
+      "url": "data/records/2009.11397v2.json"
+    },
+    {
+      "record_id": "1905.11904v2",
+      "paper": {
+        "title": "A Bregman forward-backward linesearch algorithm for nonconvex composite optimization: superlinear convergence to nonisolated local minima",
+        "authors": [
+          "Masoud Ahookhosh",
+          "Andreas Themelis",
+          "Panagiotis Patrinos"
+        ],
+        "arxiv_id": "1905.11904",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1264783",
+        "abstract_url": "https://arxiv.org/abs/1905.11904v2",
+        "pdf_url": "https://arxiv.org/pdf/1905.11904v2"
+      },
+      "counts": {
+        "nodes": 117,
+        "edges": 242
+      },
+      "url": "data/records/1905.11904v2.json"
+    },
+    {
+      "record_id": "2310.04096v3",
+      "paper": {
+        "title": "Accelerated Affine-Invariant Convergence Rates of the Frank-Wolfe Algorithm with Open-Loop Step-Sizes",
+        "authors": [
+          "Elias Wirth",
+          "Javier Pena",
+          "Sebastian Pokutta"
+        ],
+        "arxiv_id": "2310.04096",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02180-2",
+        "abstract_url": "https://arxiv.org/abs/2310.04096v3",
+        "pdf_url": "https://arxiv.org/pdf/2310.04096v3"
+      },
+      "counts": {
+        "nodes": 39,
+        "edges": 74
+      },
+      "url": "data/records/2310.04096v3.json"
+    },
+    {
+      "record_id": "2204.00406v3",
+      "paper": {
+        "title": "A Semismooth Newton Stochastic Proximal Point Algorithm with Variance Reduction",
+        "authors": [
+          "Andre Milzarek",
+          "Fabian Schaipp",
+          "Michael Ulbrich"
+        ],
+        "arxiv_id": "2204.00406",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1488181",
+        "abstract_url": "https://arxiv.org/abs/2204.00406v3",
+        "pdf_url": "https://arxiv.org/pdf/2204.00406v3"
+      },
+      "counts": {
+        "nodes": 75,
+        "edges": 149
+      },
+      "url": "data/records/2204.00406v3.json"
+    },
+    {
+      "record_id": "2305.05637v4",
+      "paper": {
+        "title": "Signed tropicalization of polar cones",
+        "authors": [
+          "Marianne Akian",
+          "Xavier Allamigeon",
+          "Stéphane Gaubert",
+          "Sergei Sergeev"
+        ],
+        "arxiv_id": "2305.05637",
+        "version": "v4",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02732-2",
+        "abstract_url": "https://arxiv.org/abs/2305.05637v4",
+        "pdf_url": "https://arxiv.org/pdf/2305.05637v4"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 59
+      },
+      "url": "data/records/2305.05637v4.json"
+    },
+    {
+      "record_id": "2407.16901v1",
+      "paper": {
+        "title": "Opinion dynamics under common influencer assumption or leadership control",
+        "authors": [
+          "Chiara Cicolani",
+          "Badis Ouahab",
+          "Cristina Pignotti"
+        ],
+        "arxiv_id": "2407.16901",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02673-w",
+        "abstract_url": "https://arxiv.org/abs/2407.16901v1",
+        "pdf_url": "https://arxiv.org/pdf/2407.16901v1"
+      },
+      "counts": {
+        "nodes": 39,
+        "edges": 89
+      },
+      "url": "data/records/2407.16901v1.json"
+    },
+    {
+      "record_id": "2106.12848v2",
+      "paper": {
+        "title": "Diffusive limit approximation of pure-jump optimal stochastic control problems",
+        "authors": [
+          "Marc Abeille",
+          "Bruno Bouchard",
+          "Lorenzo Croissant"
+        ],
+        "arxiv_id": "2106.12848",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-022-02135-7",
+        "abstract_url": "https://arxiv.org/abs/2106.12848v2",
+        "pdf_url": "https://arxiv.org/pdf/2106.12848v2"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 100
+      },
+      "url": "data/records/2106.12848v2.json"
+    },
+    {
+      "record_id": "1909.00569v3",
+      "paper": {
+        "title": "Sparse Noncommutative Polynomial Optimization",
+        "authors": [
+          "Igor Klep",
+          "Victor Magron",
+          "Janez Povh"
+        ],
+        "arxiv_id": "1909.00569",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01610-1",
+        "abstract_url": "https://arxiv.org/abs/1909.00569v3",
+        "pdf_url": "https://arxiv.org/pdf/1909.00569v3"
+      },
+      "counts": {
+        "nodes": 49,
+        "edges": 121
+      },
+      "url": "data/records/1909.00569v3.json"
+    },
+    {
+      "record_id": "2206.01209v3",
+      "paper": {
+        "title": "Accelerated first-order methods for convex optimization with locally Lipschitz continuous gradient",
+        "authors": [
+          "Zhaosong Lu",
+          "Sanyou Mei"
+        ],
+        "arxiv_id": "2206.01209",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1500496",
+        "abstract_url": "https://arxiv.org/abs/2206.01209v3",
+        "pdf_url": "https://arxiv.org/pdf/2206.01209v3"
+      },
+      "counts": {
+        "nodes": 69,
+        "edges": 153
+      },
+      "url": "data/records/2206.01209v3.json"
+    },
+    {
+      "record_id": "2003.07817v1",
+      "paper": {
+        "title": "Complexity of linear relaxations in integer programming",
+        "authors": [
+          "Gennadiy Averkov",
+          "Matthias Schymura"
+        ],
+        "arxiv_id": "2003.07817",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01623-4",
+        "abstract_url": "https://arxiv.org/abs/2003.07817v1",
+        "pdf_url": "https://arxiv.org/pdf/2003.07817v1"
+      },
+      "counts": {
+        "nodes": 34,
+        "edges": 76
+      },
+      "url": "data/records/2003.07817v1.json"
+    },
+    {
+      "record_id": "2110.12015v2",
+      "paper": {
+        "title": "Global Convergence of Algorithms Under Constant Rank Conditions for Nonlinear Second-Order Cone Programming",
+        "authors": [
+          "Roberto Andreani",
+          "Gabriel Haeser",
+          "Héctor Ramírez C.",
+          "Leonardo M. Mito",
+          "Thiago P. Silveira"
+        ],
+        "arxiv_id": "2110.12015",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-022-02056-5",
+        "abstract_url": "https://arxiv.org/abs/2110.12015v2",
+        "pdf_url": "https://arxiv.org/pdf/2110.12015v2"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 69
+      },
+      "url": "data/records/2110.12015v2.json"
+    },
+    {
+      "record_id": "1711.09974v2",
+      "paper": {
+        "title": "Bootstrap Robust Prescriptive Analytics",
+        "authors": [
+          "Dimitris Bertsimas",
+          "Bart Van Parys"
+        ],
+        "arxiv_id": "1711.09974",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01679-2",
+        "abstract_url": "https://arxiv.org/abs/1711.09974v2",
+        "pdf_url": "https://arxiv.org/pdf/1711.09974v2"
+      },
+      "counts": {
+        "nodes": 34,
+        "edges": 60
+      },
+      "url": "data/records/1711.09974v2.json"
+    },
+    {
+      "record_id": "2204.01873v2",
+      "paper": {
+        "title": "Graphical Designs and Gale Duality",
+        "authors": [
+          "Catherine Babecki",
+          "Rekha R. Thomas"
+        ],
+        "arxiv_id": "2204.01873",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01861-0",
+        "abstract_url": "https://arxiv.org/abs/2204.01873v2",
+        "pdf_url": "https://arxiv.org/pdf/2204.01873v2"
+      },
+      "counts": {
+        "nodes": 20,
+        "edges": 26
+      },
+      "url": "data/records/2204.01873v2.json"
+    },
+    {
+      "record_id": "1901.00491v2",
+      "paper": {
+        "title": "Optimal control of the double integrator with minimum total variation",
+        "authors": [
+          "C. Yalçın Kaya"
+        ],
+        "arxiv_id": "1901.00491",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01671-4",
+        "abstract_url": "https://arxiv.org/abs/1901.00491v2",
+        "pdf_url": "https://arxiv.org/pdf/1901.00491v2"
+      },
+      "counts": {
+        "nodes": 34,
+        "edges": 67
+      },
+      "url": "data/records/1901.00491v2.json"
+    },
+    {
+      "record_id": "2011.05181v2",
+      "paper": {
+        "title": "Speed-Robust Scheduling -- Sand, Bricks, and Rocks",
+        "authors": [
+          "Franziska Eberle",
+          "Ruben Hoeksma",
+          "Nicole Megow",
+          "Lukas Nölke",
+          "Kevin Schewior",
+          "Bertrand Simon"
+        ],
+        "arxiv_id": "2011.05181",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01829-0",
+        "abstract_url": "https://arxiv.org/abs/2011.05181v2",
+        "pdf_url": "https://arxiv.org/pdf/2011.05181v2"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 54
+      },
+      "url": "data/records/2011.05181v2.json"
     }
   ]
 }
