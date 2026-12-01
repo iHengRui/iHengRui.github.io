@@ -49,6 +49,12 @@ CSV_FIELDS = [
     "journal", "year", "doi", "title", "arxiv_ids", "source_collected",
     "source_status", "parse_status", "proof_complete", "record_id"
 ]
+SOURCE_FILES = ("dataset.json", "dataset.jsonl", "dataset_summary.json", "source_status.csv")
+LEGACY_EXPECTED = {
+    "records": 155, "source_catalog_rows": 1575, "source_articles_collected": 1573,
+    "target_proofs_complete": 146, "earlier_sample_records": 9,
+}
+RELEASE_SCHEMA = "optproof-public-release-v1"
 
 
 def require(condition: bool, message: str) -> None:
@@ -62,6 +68,73 @@ def digest(data: bytes) -> str:
 
 def json_bytes(value: object) -> bytes:
     return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
+def release_contract(manifest_path: Path | None, source_bytes: dict, ids: list, site_root: Path) -> dict:
+    """Bind an incremental build to explicitly frozen input bytes and record order.
+
+    A manifest freezes a release; it does not establish mathematical qualification.
+    Omitting it retains the historical 155-record snapshot checks.
+    """
+    if manifest_path is None:
+        return {"mode": "legacy_snapshot", "expected": dict(LEGACY_EXPECTED)}
+    require(not manifest_path.resolve().is_relative_to(site_root.resolve()),
+            "The release manifest must remain outside the public site")
+    payload = manifest_path.read_bytes()
+    manifest = json.loads(payload)
+    require(isinstance(manifest, dict), "Release manifest must be an object")
+    require(set(manifest) == {"schema_version", "record_ids", "expected", "source_sha256"},
+            "Unexpected release manifest fields")
+    require(manifest["schema_version"] == RELEASE_SCHEMA, "Unsupported release manifest schema")
+    require(manifest["record_ids"] == ids, "Frozen release record IDs or order differ")
+    expected = manifest["expected"]
+    require(isinstance(expected, dict) and set(expected) == set(LEGACY_EXPECTED),
+            "Release manifest must declare all five expected counts")
+    require(all(type(value) is int and value >= 0 for value in expected.values()),
+            "Release counts must be nonnegative integers")
+    require(expected["records"] > 0, "A release must contain at least one record")
+    require(expected["source_articles_collected"] <= expected["source_catalog_rows"],
+            "Collected source count exceeds catalog size")
+    require(expected["target_proofs_complete"] <= expected["source_catalog_rows"],
+            "Completed target count exceeds catalog size")
+    require(expected["target_proofs_complete"] + expected["earlier_sample_records"] == expected["records"],
+            "Target and earlier record counts do not sum to the release size")
+    fingerprints = manifest["source_sha256"]
+    require(isinstance(fingerprints, dict) and set(fingerprints) == set(SOURCE_FILES),
+            "Release manifest must fingerprint all four source files")
+    for name, content in source_bytes.items():
+        require(isinstance(fingerprints[name], str)
+                and re.fullmatch(r"[0-9a-f]{64}", fingerprints[name]) is not None,
+                "Invalid release source fingerprint: " + name)
+        require(fingerprints[name] == digest(content), "Frozen release source bytes differ: " + name)
+    return {"mode": "frozen_manifest", "schema_version": RELEASE_SCHEMA,
+            "manifest_sha256": digest(payload), "expected": expected}
+
+
+def index_with_counts(site_root: Path, summary: dict) -> tuple[str | None, str]:
+    """Refresh count text in an existing shell without changing its presentation."""
+    index = site_root / "index.html"
+    if not index.exists():
+        return None, "absent_data_only_build"
+    original = index.read_text(encoding="utf-8")
+    updated = original
+
+    def replace(pattern: str, value: int, location: str) -> None:
+        nonlocal updated
+        updated, count = re.subn(pattern, lambda match: match[1] + f"{value:,}" + match[2], updated)
+        require(count == 1, "Expected exactly one index count field: " + location)
+
+    for name, value in (("records", summary["records"]), ("journals", len(summary["journals"])),
+                        ("nodes", summary["nodes"]), ("edges", summary["support_edges"])):
+        replace(r'(<strong id="stat-' + name + r'">)[0-9,]+(</strong>)', value, "stat-" + name)
+    replace(r'(Explore )[0-9,]+( complete proof records)', summary["records"], "description")
+    replace(r'(<meta property="og:description" content=")[0-9,]+( proof records)',
+            summary["records"], "og:description")
+    replace(r'(<span>)[0-9,]+( complete records, one JSON object per line\.</span>)',
+            summary["records"], "dataset download")
+    replace(r'(<span>)[0-9,]+( journal articles; source and record availability\.</span>)',
+            summary["collection"]["target_articles"], "catalog download")
+    return updated, "updated" if updated != original else "unchanged"
 
 
 def audit(value: object, location: str, counts: Counter) -> None:
@@ -159,19 +232,20 @@ def write_gzip(path: Path, content: bytes) -> None:
     require(gzip.decompress(path.read_bytes()) == content, "Gzip round-trip mismatch")
 
 
-def build(source: Path, site_root: Path, validation_report: Path | None) -> dict:
+def build(source: Path, site_root: Path, validation_report: Path | None,
+          release_manifest: Path | None = None) -> dict:
     if validation_report:
         require(not validation_report.resolve().is_relative_to(site_root.resolve()), "The validation report must remain outside the public site")
-    source_bytes = {name: (source / name).read_bytes() for name in (
-        "dataset.json", "dataset.jsonl", "dataset_summary.json", "source_status.csv"
-    )}
+    source_bytes = {name: (source / name).read_bytes() for name in SOURCE_FILES}
     records = json.loads(source_bytes["dataset.json"])
     record_lines = source_bytes["dataset.jsonl"].splitlines(keepends=True)
     jsonl_records = [json.loads(line) for line in record_lines]
     require(records == jsonl_records, "Source JSON and JSONL differ")
-    require(len(records) == 155, "Expected exactly 155 records")
     ids = [record["record_id"] for record in records]
     require(len(set(ids)) == len(ids), "Duplicate record IDs")
+    contract = release_contract(release_manifest, source_bytes, ids, site_root)
+    expected = contract["expected"]
+    require(len(records) == expected["records"], "Record count differs from the release contract")
     source_summary = json.loads(source_bytes["dataset_summary.json"])
     reader = csv.DictReader(io.StringIO(source_bytes["source_status.csv"].decode("utf-8-sig"), newline=""))
     require(reader.fieldnames == CSV_FIELDS, "Unexpected source catalog columns")
@@ -179,11 +253,13 @@ def build(source: Path, site_root: Path, validation_report: Path | None) -> dict
     collected = sum(row["source_collected"] == "True" for row in source_rows)
     complete = sum(row["proof_complete"] == "True" for row in source_rows)
     target_ids = [row["record_id"] for row in source_rows if row["record_id"]]
-    require(len(source_rows) == 1575 and collected == 1573, "Source collection counts differ from 1575/1573")
-    require(len(target_ids) == complete == len(set(target_ids)) == 146, "Expected 146 completed target records")
+    require(len(source_rows) == expected["source_catalog_rows"], "Source catalog size differs from the release contract")
+    require(collected == expected["source_articles_collected"], "Collected source count differs from the release contract")
+    require(len(target_ids) == complete == len(set(target_ids)) == expected["target_proofs_complete"],
+            "Completed target records differ from the release contract")
     require(set(target_ids) <= set(ids), "Catalog contains unknown record IDs")
     earlier_ids = set(ids) - set(target_ids)
-    require(len(earlier_ids) == 9, "Expected nine earlier sample records")
+    require(len(earlier_ids) == expected["earlier_sample_records"], "Earlier sample records differ from the release contract")
     require(
         all(bool(row["record_id"]) == (row["proof_complete"] == "True") for row in source_rows),
         "Catalog record IDs and completion flags differ",
@@ -229,6 +305,7 @@ def build(source: Path, site_root: Path, validation_report: Path | None) -> dict
         "nodes": node_count, "support_edges": edge_count,
         "proof_characters": proof_characters, "collection": collection,
     }
+    index_payload, index_status = index_with_counts(site_root, summary)
     catalog = {
         "schema_version": "optproof-catalog-v1", "collection": collection,
         "records": [{
@@ -262,13 +339,14 @@ def build(source: Path, site_root: Path, validation_report: Path | None) -> dict
     (download_dir / "summary.json").write_bytes(json_bytes(summary))
     (download_dir / "README.md").write_text(
         "# OptProof\n\n"
-        "An optimization-journal proof dataset containing 155 proof records from "
+        f"An optimization-journal proof dataset containing {len(records):,} proof records from "
         "Mathematical Programming, SIAM Journal on Optimization, and Journal of "
         "Optimization Theory and Applications.\n\n"
-        "The release contains 146 completed records from a target catalog of "
-        "1,575 articles published in 2020–2026, plus 9 earlier sample records. "
-        "TeX sources are available for 1,573 target articles. The 155 records "
-        "contain 10,053 nodes and 21,484 directed support edges.\n\n"
+        f"The release contains {complete:,} completed records from a target catalog of "
+        f"{len(source_rows):,} articles published in {collection['target_publication_years']['minimum']}–{collection['target_publication_years']['maximum']}, "
+        f"plus {len(earlier_ids):,} earlier sample records. "
+        f"TeX sources are available for {collected:,} target articles. The {len(records):,} records "
+        f"contain {node_count:,} nodes and {edge_count:,} directed support edges.\n\n"
         "- `optproof.json`: an array of all records.\n"
         "- `optproof.jsonl`: one record per line, in the same order.\n"
         "- `optproof.json.gz` and `optproof.jsonl.gz`: lossless gzip versions.\n"
@@ -285,6 +363,8 @@ def build(source: Path, site_root: Path, validation_report: Path | None) -> dict
         "Browse the dataset at [OptProof](https://zhr.xyz/optproof/).\n",
         encoding="utf-8",
     )
+    if index_payload is not None:
+        (site_root / "index.html").write_text(index_payload, encoding="utf-8")
 
     text_fields_checked = 0
     for original in records:
@@ -313,6 +393,8 @@ def build(source: Path, site_root: Path, validation_report: Path | None) -> dict
             require(not PRIVATE_MARKER.search(content.decode("utf-8")), f"Published private metadata in {path.name}")
     report = {
         "status": "passed", "records": len(records), "source_papers": source_papers,
+        "release_contract": contract,
+        "site_index_count_status": index_status,
         "nodes": node_count, "support_edges": edge_count, "overview_edges": overview_edges,
         "source_catalog_rows": len(source_rows), "source_articles_collected": collected,
         "target_proofs_complete": complete, "earlier_sample_records": len(earlier_ids),
@@ -345,8 +427,10 @@ def main() -> None:
     parser.add_argument("--source-review", "--source", dest="source", type=Path, required=True, help="Directory containing the four source data files")
     parser.add_argument("--site-root", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--validation-report", type=Path, help="Optional internal report, outside the public site")
+    parser.add_argument("--release-manifest", type=Path,
+                        help="Frozen optproof-public-release-v1 JSON outside the public site; omit only to reproduce the historical 155-record snapshot")
     args = parser.parse_args()
-    report = build(args.source, args.site_root, args.validation_report)
+    report = build(args.source, args.site_root, args.validation_report, args.release_manifest)
     print(json.dumps({key: report[key] for key in (
         "status", "records", "nodes", "support_edges", "source_catalog_rows",
         "source_articles_collected", "public_file_count", "public_total_bytes"
