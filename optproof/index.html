@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>OptProof · Proofs from Optimization Journals</title>
-  <meta name="description" content="A structured proof dataset from Mathematical Programming, SIAM Journal on Optimization, and JOTA. Explore 733 complete proof records, their context, statements, nodes, and dependency graphs.">
+  <meta name="description" content="A structured proof dataset from Mathematical Programming, SIAM Journal on Optimization, and JOTA. Explore 770 complete proof records, their context, statements, nodes, and dependency graphs.">
   <meta name="theme-color" content="#142c44">
   <meta property="og:type" content="website">
   <meta property="og:title" content="OptProof · A Structured Proof Dataset from Optimization Journals">
-  <meta property="og:description" content="733 proof records from three optimization journals, with original proof text, mathematical context, and interactive dependency graphs.">
+  <meta property="og:description" content="770 proof records from three optimization journals, with original proof text, mathematical context, and interactive dependency graphs.">
   <meta property="og:url" content="https://zhr.xyz/optproof/">
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://zhr.xyz/optproof/">
@@ -45,10 +45,10 @@
         <a class="button" href="downloads/optproof.jsonl.gz" download>Download JSONL <span aria-hidden="true">↗</span></a>
       </div>
       <div class="dataset-stats" aria-label="Dataset statistics">
-        <div><strong id="stat-records">733</strong><span>proof records</span></div>
+        <div><strong id="stat-records">770</strong><span>proof records</span></div>
         <div><strong id="stat-journals">3</strong><span>optimization journals</span></div>
-        <div><strong id="stat-nodes">39,805</strong><span>proof nodes</span></div>
-        <div><strong id="stat-edges">81,494</strong><span>support links</span></div>
+        <div><strong id="stat-nodes">42,075</strong><span>proof nodes</span></div>
+        <div><strong id="stat-edges">86,257</strong><span>support links</span></div>
       </div>
       <div class="journal-strip" aria-label="Source journals">
         <span>Mathematical Programming</span><span>SIAM Journal on Optimization</span><span>Journal of Optimization Theory and Applications</span>
@@ -72,13 +72,67 @@
     <section id="downloads" class="downloads-section" aria-labelledby="downloads-title">
       <div class="section-heading"><h2 id="downloads-title">Take a closer look</h2><span class="section-meta">Original proof text · structured JSON</span></div>
       <div class="download-grid">
-        <a class="download-card" href="downloads/optproof.jsonl.gz" download><span class="download-format">JSONL.GZ <span aria-hidden="true">↗</span></span><strong>The proof dataset</strong><span>733 complete records, one JSON object per line.</span></a>
+        <a class="download-card" href="downloads/optproof.jsonl.gz" download><span class="download-format">JSONL.GZ <span aria-hidden="true">↗</span></span><strong>The proof dataset</strong><span>770 complete records, one JSON object per line.</span></a>
         <a class="download-card" href="downloads/source_catalog.csv" download><span class="download-format">CSV <span aria-hidden="true">↗</span></span><strong>The article catalogue</strong><span>1,575 journal articles; source and record availability.</span></a>
         <a class="download-card" href="downloads/summary.json" download><span class="download-format">JSON <span aria-hidden="true">↗</span></span><strong>Dataset at a glance</strong><span>Record counts, journal coverage, and graph statistics.</span></a>
       </div>
-      <p class="download-alternatives">Also available: <a href="downloads/optproof.json.gz" download>JSON (.gz)</a><span>·</span><a href="downloads/optproof.jsonl" download>Uncompressed JSONL</a><span>·</span><a href="downloads/README.md" download>Record structure</a></p>
+      <p class="download-alternatives">Also available: <a href="downloads/optproof.json.gz" download>JSON (.gz)</a><span>·</span><a href="downloads/optproof.jsonl.gz" download data-optproof-decompress="optproof.jsonl" data-optproof-bytes="101424547" data-optproof-sha256="b17b49182ec70e7536785e6683e8efc81ef9dd90e002606d0b92db7ff626c937">Uncompressed JSONL (in browser)</a><span>·</span><a href="downloads/README.md" download>Record structure</a></p>
     </section>
   </main>
   <footer class="footer content-width"><a class="wordmark" href="./?v=light-default-20261104"><span>Opt</span><span class="accent">Proof</span></a><span>A dataset of proofs from optimization journals.</span><div><a href="https://optbound.reaslab.io/?v=light-default-20261104">OptBound ↗</a><a href="/?v=light-default-20261104">Hengrui Zhang ↗</a></div></footer>
+<!-- OPTPROOF_LARGE_DOWNLOADS_BEGIN -->
+<script>
+(() => {
+  'use strict';
+  const links = document.querySelectorAll('a[data-optproof-decompress]');
+  for (const link of links) {
+    const name = link.dataset.optproofDecompress;
+    if (typeof DecompressionStream !== 'function' || !globalThis.crypto?.subtle) {
+      link.title = 'Full gzip download; decompress this file locally.';
+      if (name === 'optproof.jsonl') link.textContent = 'JSONL (.gz)';
+      else link.querySelector('.download-format')?.replaceChildren(document.createTextNode('CSV.GZ ↗'));
+      continue;
+    }
+    link.addEventListener('click', async event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (link.getAttribute('aria-busy') === 'true') return;
+      const oldTitle = link.title;
+      link.setAttribute('aria-busy', 'true');
+      link.title = 'Preparing the complete uncompressed file…';
+      try {
+        const response = await fetch(link.href);
+        if (!response.ok || !response.body) throw new Error('Download failed: ' + response.status);
+        const blob = await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).blob();
+        if (blob.size !== Number(link.dataset.optproofBytes)) throw new Error('Uncompressed file size mismatch');
+        const digest = await crypto.subtle.digest('SHA-256', await blob.arrayBuffer());
+        const actual = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+        if (actual !== link.dataset.optproofSha256) throw new Error('Uncompressed file checksum mismatch');
+        const objectURL = URL.createObjectURL(blob);
+        const download = document.createElement('a');
+        download.href = objectURL;
+        download.download = name;
+        document.body.append(download);
+        download.click();
+        download.remove();
+        setTimeout(() => URL.revokeObjectURL(objectURL), 60000);
+      } catch (error) {
+        let message = document.getElementById('optproof-download-error');
+        if (!message) {
+          message = document.createElement('p');
+          message.id = 'optproof-download-error';
+          message.setAttribute('role', 'alert');
+          document.getElementById('downloads').append(message);
+        }
+        message.textContent = 'The uncompressed download could not be prepared. Download this complete gzip file and decompress it locally.';
+      } finally {
+        link.removeAttribute('aria-busy');
+        link.title = oldTitle;
+      }
+    });
+  }
+})();
+</script>
+<!-- OPTPROOF_LARGE_DOWNLOADS_END -->
 </body>
 </html>

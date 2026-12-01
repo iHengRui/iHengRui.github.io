@@ -1,8 +1,8 @@
 # OptProof
 
-An optimization-journal proof dataset containing 733 proof records from Mathematical Programming, SIAM Journal on Optimization, and Journal of Optimization Theory and Applications.
+An optimization-journal proof dataset containing 770 proof records from Mathematical Programming, SIAM Journal on Optimization, and Journal of Optimization Theory and Applications.
 
-The release contains 724 completed records from a target catalog of 1,575 articles published in 2020–2026, plus 9 earlier sample records. TeX sources are available for 1,573 target articles. The 733 records contain 39,805 nodes and 81,494 directed support edges.
+The release contains 761 completed records from a target catalog of 1,575 articles published in 2020–2026, plus 9 earlier sample records. TeX sources are available for 1,573 target articles. The 770 records contain 42,075 nodes and 86,257 directed support edges.
 
 - `optproof.json`: an array of all records.
 - `optproof.jsonl`: one record per line, in the same order.
@@ -13,3 +13,5 @@ The release contains 724 completed records from a target catalog of 1,575 articl
 Each record contains `record_id`, `paper`, `context`, `statement`, `proof`, `nodes`, and `dependency_graph`. Text is preserved as `raw_tex` with source units. Edges use `source_id`, `target_id`, and `kind`; their direction runs from supporter to supported. Some records also include an overview graph. Node order, edge order, and the original record fields are preserved. Paper metadata includes links to the original publications and arXiv versions.
 
 Browse the dataset at [OptProof](https://zhr.xyz/optproof/).
+
+Large-download delivery: `optproof.json`, `optproof.jsonl` exceed this release's raw-file threshold. Their complete, lossless `.gz` files are provided instead. The website's uncompressed download prepares the exact original bytes in a supported browser; without browser decompression, download the gzip file and decompress it locally. `download_manifest.json` records filenames, byte counts and SHA-256 checksums. For example: `gzip -dc optproof.jsonl.gz > optproof.jsonl`. No records are omitted.
