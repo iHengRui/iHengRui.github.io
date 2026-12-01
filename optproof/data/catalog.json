@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 151,
+    "target_proofs_complete": 160,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -3470,6 +3470,195 @@
         "edges": 100
       },
       "url": "data/records/2001.06924v1.json"
+    },
+    {
+      "record_id": "1909.08099v3",
+      "paper": {
+        "title": "Worst-case Complexity Bounds of Directional Direct-search Methods for Multiobjective Optimization",
+        "authors": [
+          "A. L. Custódio",
+          "Y. Diouane",
+          "R. Garmanjani",
+          "E. Riccietti"
+        ],
+        "arxiv_id": "1909.08099",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01781-z",
+        "abstract_url": "https://arxiv.org/abs/1909.08099v3",
+        "pdf_url": "https://arxiv.org/pdf/1909.08099v3"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 82
+      },
+      "url": "data/records/1909.08099v3.json"
+    },
+    {
+      "record_id": "2402.13988v5",
+      "paper": {
+        "title": "Frictionless Hamiltonian Descent and Coordinate Hamiltonian Descent for Strongly Convex Quadratic Problems",
+        "authors": [
+          "Jun-Kun Wang"
+        ],
+        "arxiv_id": "2402.13988",
+        "version": "v5",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03123-x",
+        "abstract_url": "https://arxiv.org/abs/2402.13988v5",
+        "pdf_url": "https://arxiv.org/pdf/2402.13988v5"
+      },
+      "counts": {
+        "nodes": 37,
+        "edges": 51
+      },
+      "url": "data/records/2402.13988v5.json"
+    },
+    {
+      "record_id": "1905.05660v2",
+      "paper": {
+        "title": "Finitely Convergent Deterministic and Stochastic Iterative Methods for Solving Convex Feasibility Problems",
+        "authors": [
+          "Victor I. Kolobov",
+          "Simeon Reich",
+          "Rafał Zalas"
+        ],
+        "arxiv_id": "1905.05660",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01628-z",
+        "abstract_url": "https://arxiv.org/abs/1905.05660v2",
+        "pdf_url": "https://arxiv.org/pdf/1905.05660v2"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 123
+      },
+      "url": "data/records/1905.05660v2.json"
+    },
+    {
+      "record_id": "2006.16440v1",
+      "paper": {
+        "title": "A global dual error bound and its application to the analysis of linearly constrained nonconvex optimization",
+        "authors": [
+          "Jiawei Zhang",
+          "Zhiquan Luo"
+        ],
+        "arxiv_id": "2006.16440",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m135474x",
+        "abstract_url": "https://arxiv.org/abs/2006.16440v1",
+        "pdf_url": "https://arxiv.org/pdf/2006.16440v1"
+      },
+      "counts": {
+        "nodes": 105,
+        "edges": 195
+      },
+      "url": "data/records/2006.16440v1.json"
+    },
+    {
+      "record_id": "2304.13328v3",
+      "paper": {
+        "title": "Nonsmooth nonconvex stochastic heavy ball",
+        "authors": [
+          "Tam Le"
+        ],
+        "arxiv_id": "2304.13328",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02408-3",
+        "abstract_url": "https://arxiv.org/abs/2304.13328v3",
+        "pdf_url": "https://arxiv.org/pdf/2304.13328v3"
+      },
+      "counts": {
+        "nodes": 53,
+        "edges": 104
+      },
+      "url": "data/records/2304.13328v3.json"
+    },
+    {
+      "record_id": "1802.03639v2",
+      "paper": {
+        "title": "Martingale Characterizations of Risk-Averse Stochastic Optimization Problems",
+        "authors": [
+          "Alois Pichler",
+          "Ruben Schlotter"
+        ],
+        "arxiv_id": "1802.03639",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01391-2",
+        "abstract_url": "https://arxiv.org/abs/1802.03639v2",
+        "pdf_url": "https://arxiv.org/pdf/1802.03639v2"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 87
+      },
+      "url": "data/records/1802.03639v2.json"
+    },
+    {
+      "record_id": "2004.11578v1",
+      "paper": {
+        "title": "An efficient descent method for locally Lipschitz multiobjective optimization problems",
+        "authors": [
+          "Bennet Gebken",
+          "Sebastian Peitz"
+        ],
+        "arxiv_id": "2004.11578",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01803-w",
+        "abstract_url": "https://arxiv.org/abs/2004.11578v1",
+        "pdf_url": "https://arxiv.org/pdf/2004.11578v1"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 75
+      },
+      "url": "data/records/2004.11578v1.json"
+    },
+    {
+      "record_id": "2008.05558v5",
+      "paper": {
+        "title": "On the complexity of finding a local minimizer of a quadratic function over a polytope",
+        "authors": [
+          "Amir Ali Ahmadi",
+          "Jeffrey Zhang"
+        ],
+        "arxiv_id": "2008.05558",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01714-2",
+        "abstract_url": "https://arxiv.org/abs/2008.05558v5",
+        "pdf_url": "https://arxiv.org/pdf/2008.05558v5"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 80
+      },
+      "url": "data/records/2008.05558v5.json"
+    },
+    {
+      "record_id": "1806.07931v1",
+      "paper": {
+        "title": "Characterizations of Pseudoconvex Functions",
+        "authors": [
+          "Vsevolod Ivanov Ivanov"
+        ],
+        "arxiv_id": "1806.07931",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-019-01604-w",
+        "abstract_url": "https://arxiv.org/abs/1806.07931v1",
+        "pdf_url": "https://arxiv.org/pdf/1806.07931v1"
+      },
+      "counts": {
+        "nodes": 26,
+        "edges": 55
+      },
+      "url": "data/records/1806.07931v1.json"
     }
   ]
 }
