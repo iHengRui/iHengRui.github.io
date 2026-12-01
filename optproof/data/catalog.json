@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 607,
+    "target_proofs_complete": 642,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -13332,6 +13332,771 @@
         "edges": 100
       },
       "url": "data/records/2205.03202v7.json"
+    },
+    {
+      "record_id": "1904.06784v1",
+      "paper": {
+        "title": "A Trust Region Method for Finding Second-Order Stationarity in Linearly Constrained Non-Convex Optimization",
+        "authors": [
+          "Maher Nouiehed",
+          "Meisam Razaviyayn"
+        ],
+        "arxiv_id": "1904.06784",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1256415",
+        "abstract_url": "https://arxiv.org/abs/1904.06784v1",
+        "pdf_url": "https://arxiv.org/pdf/1904.06784v1"
+      },
+      "counts": {
+        "nodes": 153,
+        "edges": 345
+      },
+      "url": "data/records/1904.06784v1.json"
+    },
+    {
+      "record_id": "2011.04027v3",
+      "paper": {
+        "title": "Sum-of-squares hierarchies for binary polynomial optimization",
+        "authors": [
+          "Lucas Slot",
+          "Monique Laurent"
+        ],
+        "arxiv_id": "2011.04027",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01745-9",
+        "abstract_url": "https://arxiv.org/abs/2011.04027v3",
+        "pdf_url": "https://arxiv.org/pdf/2011.04027v3"
+      },
+      "counts": {
+        "nodes": 107,
+        "edges": 171
+      },
+      "url": "data/records/2011.04027v3.json"
+    },
+    {
+      "record_id": "2310.16920v3",
+      "paper": {
+        "title": "Smoothed Gradient Clipping and Error Feedback for Decentralized Optimization under Symmetric Heavy-Tailed Noise",
+        "authors": [
+          "Shuhua Yu",
+          "Dusan Jakovetic",
+          "Soummya Kar"
+        ],
+        "arxiv_id": "2310.16920",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m170747x",
+        "abstract_url": "https://arxiv.org/abs/2310.16920v3",
+        "pdf_url": "https://arxiv.org/pdf/2310.16920v3"
+      },
+      "counts": {
+        "nodes": 102,
+        "edges": 223
+      },
+      "url": "data/records/2310.16920v3.json"
+    },
+    {
+      "record_id": "2011.02987v5",
+      "paper": {
+        "title": "Simple and optimal methods for stochastic variational inequalities, I: operator extrapolation",
+        "authors": [
+          "Georgios Kotsalis",
+          "Guanghui Lan",
+          "Tianjiao Li"
+        ],
+        "arxiv_id": "2011.02987",
+        "version": "v5",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1381678",
+        "abstract_url": "https://arxiv.org/abs/2011.02987v5",
+        "pdf_url": "https://arxiv.org/pdf/2011.02987v5"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 96
+      },
+      "url": "data/records/2011.02987v5.json"
+    },
+    {
+      "record_id": "2303.14289v2",
+      "paper": {
+        "title": "Balancing Communication and Computation in Gradient Tracking Algorithms for Decentralized Optimization",
+        "authors": [
+          "Albert S. Berahas",
+          "Raghu Bollapragada",
+          "Shagun Gupta"
+        ],
+        "arxiv_id": "2303.14289",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02554-8",
+        "abstract_url": "https://arxiv.org/abs/2303.14289v2",
+        "pdf_url": "https://arxiv.org/pdf/2303.14289v2"
+      },
+      "counts": {
+        "nodes": 54,
+        "edges": 137
+      },
+      "url": "data/records/2303.14289v2.json"
+    },
+    {
+      "record_id": "2006.00462v2",
+      "paper": {
+        "title": "Variational analysis in normed Spaces with applications to constrained optimization",
+        "authors": [
+          "Ashkan Mohammadi",
+          "Boris Mordukhovich"
+        ],
+        "arxiv_id": "2006.00462",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1342215",
+        "abstract_url": "https://arxiv.org/abs/2006.00462v2",
+        "pdf_url": "https://arxiv.org/pdf/2006.00462v2"
+      },
+      "counts": {
+        "nodes": 60,
+        "edges": 110
+      },
+      "url": "data/records/2006.00462v2.json"
+    },
+    {
+      "record_id": "1811.09313v2",
+      "paper": {
+        "title": "Applying FISTA to optimization problems (with or) without minimizers",
+        "authors": [
+          "Heinz H. Bauschke",
+          "Minh N. Bui",
+          "Xianfu Wang"
+        ],
+        "arxiv_id": "1811.09313",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01415-x",
+        "abstract_url": "https://arxiv.org/abs/1811.09313v2",
+        "pdf_url": "https://arxiv.org/pdf/1811.09313v2"
+      },
+      "counts": {
+        "nodes": 68,
+        "edges": 132
+      },
+      "url": "data/records/1811.09313v2.json"
+    },
+    {
+      "record_id": "2112.03886v2",
+      "paper": {
+        "title": "Some Strongly Polynomially Solvable Convex Quadratic Programs with Bounded Variables",
+        "authors": [
+          "Jong-Shi Pang",
+          "Shaoning Han"
+        ],
+        "arxiv_id": "2112.03886",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1463793",
+        "abstract_url": "https://arxiv.org/abs/2112.03886v2",
+        "pdf_url": "https://arxiv.org/pdf/2112.03886v2"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 121
+      },
+      "url": "data/records/2112.03886v2.json"
+    },
+    {
+      "record_id": "2403.04860v2",
+      "paper": {
+        "title": "The stochastic Ravine accelerated gradient method with general extrapolation coefficients",
+        "authors": [
+          "Hedy Attouch",
+          "Jalal Fadili",
+          "Vyacheslav Kungurtsev"
+        ],
+        "arxiv_id": "2403.04860",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-02940-4",
+        "abstract_url": "https://arxiv.org/abs/2403.04860v2",
+        "pdf_url": "https://arxiv.org/pdf/2403.04860v2"
+      },
+      "counts": {
+        "nodes": 59,
+        "edges": 155
+      },
+      "url": "data/records/2403.04860v2.json"
+    },
+    {
+      "record_id": "2107.11825v1",
+      "paper": {
+        "title": "Sum of Squares Decompositions of Polynomials over their Gradient Ideals with Rational Coefficients",
+        "authors": [
+          "Victor Magron",
+          "Mohab Safey El Din",
+          "Trung-Hieu Vu"
+        ],
+        "arxiv_id": "2107.11825",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1436245",
+        "abstract_url": "https://arxiv.org/abs/2107.11825v1",
+        "pdf_url": "https://arxiv.org/pdf/2107.11825v1"
+      },
+      "counts": {
+        "nodes": 24,
+        "edges": 41
+      },
+      "url": "data/records/2107.11825v1.json"
+    },
+    {
+      "record_id": "1805.03588v1",
+      "paper": {
+        "title": "Distributionally robust optimization with polynomial densities: theory, models and algorithms",
+        "authors": [
+          "Etienne de Klerk",
+          "Daniel Kuhn",
+          "Krzysztof Postek"
+        ],
+        "arxiv_id": "1805.03588",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01429-5",
+        "abstract_url": "https://arxiv.org/abs/1805.03588v1",
+        "pdf_url": "https://arxiv.org/pdf/1805.03588v1"
+      },
+      "counts": {
+        "nodes": 17,
+        "edges": 30
+      },
+      "url": "data/records/1805.03588v1.json"
+    },
+    {
+      "record_id": "1912.06531v2",
+      "paper": {
+        "title": "New Constraint Qualifications for Optimization Problems in Banach Spaces based on Asymptotic KKT Conditions",
+        "authors": [
+          "Eike Börgens",
+          "Christian Kanzow",
+          "Patrick Mehlitz",
+          "Gerd Wachsmuth"
+        ],
+        "arxiv_id": "1912.06531",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1306804",
+        "abstract_url": "https://arxiv.org/abs/1912.06531v2",
+        "pdf_url": "https://arxiv.org/pdf/1912.06531v2"
+      },
+      "counts": {
+        "nodes": 34,
+        "edges": 65
+      },
+      "url": "data/records/1912.06531v2.json"
+    },
+    {
+      "record_id": "2405.20737v2",
+      "paper": {
+        "title": "Regular Subgradients of Marginal Functions with Applications to Calculus and Bilevel Programming",
+        "authors": [
+          "Le Phuoc Hai",
+          "Felipe Lara",
+          "Boris S. Mordukhovich"
+        ],
+        "arxiv_id": "2405.20737",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02635-2",
+        "abstract_url": "https://arxiv.org/abs/2405.20737v2",
+        "pdf_url": "https://arxiv.org/pdf/2405.20737v2"
+      },
+      "counts": {
+        "nodes": 69,
+        "edges": 148
+      },
+      "url": "data/records/2405.20737v2.json"
+    },
+    {
+      "record_id": "2205.01385v1",
+      "paper": {
+        "title": "Smooth over-parameterized solvers for non-smooth structured optimization",
+        "authors": [
+          "Clarice Poon",
+          "Gabriel Peyré"
+        ],
+        "arxiv_id": "2205.01385",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01923-3",
+        "abstract_url": "https://arxiv.org/abs/2205.01385v1",
+        "pdf_url": "https://arxiv.org/pdf/2205.01385v1"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 83
+      },
+      "url": "data/records/2205.01385v1.json"
+    },
+    {
+      "record_id": "2307.14445v2",
+      "paper": {
+        "title": "An Inexact Feasible Interior Point Method for Linear Optimization with High Adaptability to Quantum Computers",
+        "authors": [
+          "Mohammadhossein Mohammadisiahroudi",
+          "Ramin Fakhimi",
+          "Zeguan Wu",
+          "Tamás Terlaky"
+        ],
+        "arxiv_id": "2307.14445",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1589414",
+        "abstract_url": "https://arxiv.org/abs/2307.14445v2",
+        "pdf_url": "https://arxiv.org/pdf/2307.14445v2"
+      },
+      "counts": {
+        "nodes": 43,
+        "edges": 85
+      },
+      "url": "data/records/2307.14445v2.json"
+    },
+    {
+      "record_id": "1910.03684v2",
+      "paper": {
+        "title": "On the sensitivity of the optimal partition for parametric second-order conic optimization",
+        "authors": [
+          "Ali Mohammad-Nezhad",
+          "Tamas Terlaky"
+        ],
+        "arxiv_id": "1910.03684",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01690-7",
+        "abstract_url": "https://arxiv.org/abs/1910.03684v2",
+        "pdf_url": "https://arxiv.org/pdf/1910.03684v2"
+      },
+      "counts": {
+        "nodes": 63,
+        "edges": 132
+      },
+      "url": "data/records/1910.03684v2.json"
+    },
+    {
+      "record_id": "2109.11481v1",
+      "paper": {
+        "title": "Degenerate Preconditioned Proximal Point algorithms",
+        "authors": [
+          "Kristian Bredies",
+          "Enis Chenchene",
+          "Dirk A. Lorenz",
+          "Emanuele Naldi"
+        ],
+        "arxiv_id": "2109.11481",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1448112",
+        "abstract_url": "https://arxiv.org/abs/2109.11481v1",
+        "pdf_url": "https://arxiv.org/pdf/2109.11481v1"
+      },
+      "counts": {
+        "nodes": 30,
+        "edges": 47
+      },
+      "url": "data/records/2109.11481v1.json"
+    },
+    {
+      "record_id": "2310.00081v1",
+      "paper": {
+        "title": "Computing critical angles between two convex cones",
+        "authors": [
+          "Welington de Oliveira",
+          "Valentina Sessa",
+          "David Sossa"
+        ],
+        "arxiv_id": "2310.00081",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02424-3",
+        "abstract_url": "https://arxiv.org/abs/2310.00081v1",
+        "pdf_url": "https://arxiv.org/pdf/2310.00081v1"
+      },
+      "counts": {
+        "nodes": 56,
+        "edges": 101
+      },
+      "url": "data/records/2310.00081v1.json"
+    },
+    {
+      "record_id": "1907.10536v2",
+      "paper": {
+        "title": "First-order optimization algorithms via inertial systems with Hessian driven damping",
+        "authors": [
+          "Hedy Attouch",
+          "Zaki Chbani",
+          "Jalal Fadili",
+          "Hassan Riahi"
+        ],
+        "arxiv_id": "1907.10536",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01591-1",
+        "abstract_url": "https://arxiv.org/abs/1907.10536v2",
+        "pdf_url": "https://arxiv.org/pdf/1907.10536v2"
+      },
+      "counts": {
+        "nodes": 30,
+        "edges": 58
+      },
+      "url": "data/records/1907.10536v2.json"
+    },
+    {
+      "record_id": "2010.08772v3",
+      "paper": {
+        "title": "An Inexact Augmented Lagrangian Method for Second-order Cone Programming with Applications",
+        "authors": [
+          "Ling Liang",
+          "Defeng Sun",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "2010.08772",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1374262",
+        "abstract_url": "https://arxiv.org/abs/2010.08772v3",
+        "pdf_url": "https://arxiv.org/pdf/2010.08772v3"
+      },
+      "counts": {
+        "nodes": 27,
+        "edges": 40
+      },
+      "url": "data/records/2010.08772v3.json"
+    },
+    {
+      "record_id": "2012.04031v2",
+      "paper": {
+        "title": "Hyperbolic Relaxation of $k$-Locally Positive Semidefinite Matrices",
+        "authors": [
+          "Grigoriy Blekherman",
+          "Santanu S. Dey",
+          "Kevin Shu",
+          "Shengding Sun"
+        ],
+        "arxiv_id": "2012.04031",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1387407",
+        "abstract_url": "https://arxiv.org/abs/2012.04031v2",
+        "pdf_url": "https://arxiv.org/pdf/2012.04031v2"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 49
+      },
+      "url": "data/records/2012.04031v2.json"
+    },
+    {
+      "record_id": "2104.01309v2",
+      "paper": {
+        "title": "Tighter bounds on transient moments of stochastic chemical systems",
+        "authors": [
+          "Flemming Holtorf",
+          "Paul I. Barton"
+        ],
+        "arxiv_id": "2104.01309",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02335-9",
+        "abstract_url": "https://arxiv.org/abs/2104.01309v2",
+        "pdf_url": "https://arxiv.org/pdf/2104.01309v2"
+      },
+      "counts": {
+        "nodes": 24,
+        "edges": 37
+      },
+      "url": "data/records/2104.01309v2.json"
+    },
+    {
+      "record_id": "2011.01283v4",
+      "paper": {
+        "title": "Manifold Sampling for Optimizing Nonsmooth Nonconvex Compositions",
+        "authors": [
+          "Jeffrey Larson",
+          "Matt Menickelly",
+          "Baoyu Zhou"
+        ],
+        "arxiv_id": "2011.01283",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1378089",
+        "abstract_url": "https://arxiv.org/abs/2011.01283v4",
+        "pdf_url": "https://arxiv.org/pdf/2011.01283v4"
+      },
+      "counts": {
+        "nodes": 108,
+        "edges": 249
+      },
+      "url": "data/records/2011.01283v4.json"
+    },
+    {
+      "record_id": "2310.00506v1",
+      "paper": {
+        "title": "Intermediate Gradient Methods with Relative Inexactness",
+        "authors": [
+          "Nikita Kornilov",
+          "Eduard Gorbunov",
+          "Mohammad Alkousa",
+          "Fedor Stonyakin",
+          "Pavel Dvurechensky",
+          "Alexander Gasnikov"
+        ],
+        "arxiv_id": "2310.00506",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02809-y",
+        "abstract_url": "https://arxiv.org/abs/2310.00506v1",
+        "pdf_url": "https://arxiv.org/pdf/2310.00506v1"
+      },
+      "counts": {
+        "nodes": 51,
+        "edges": 123
+      },
+      "url": "data/records/2310.00506v1.json"
+    },
+    {
+      "record_id": "2301.03491v1",
+      "paper": {
+        "title": "Coderivative-Based Semi-Newton Method in Nonsmooth Difference Programming",
+        "authors": [
+          "Francisco J. Aragón-Artacho",
+          "Boris S. Mordukhovich",
+          "Pedro Pérez-Aros"
+        ],
+        "arxiv_id": "2301.03491",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02142-8",
+        "abstract_url": "https://arxiv.org/abs/2301.03491v1",
+        "pdf_url": "https://arxiv.org/pdf/2301.03491v1"
+      },
+      "counts": {
+        "nodes": 49,
+        "edges": 98
+      },
+      "url": "data/records/2301.03491v1.json"
+    },
+    {
+      "record_id": "2102.04592v1",
+      "paper": {
+        "title": "Infeasibility detection with primal-dual hybrid gradient for large-scale linear programming",
+        "authors": [
+          "David Applegate",
+          "Mateo Díaz",
+          "Haihao Lu",
+          "Miles Lubin"
+        ],
+        "arxiv_id": "2102.04592",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1510467",
+        "abstract_url": "https://arxiv.org/abs/2102.04592v1",
+        "pdf_url": "https://arxiv.org/pdf/2102.04592v1"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 41
+      },
+      "url": "data/records/2102.04592v1.json"
+    },
+    {
+      "record_id": "2207.12707v1",
+      "paper": {
+        "title": "Fast Multiobjective Gradient Methods with Nesterov Acceleration via Inertial Gradient-like Systems",
+        "authors": [
+          "Konstantin Sonntag",
+          "Sebastian Peitz"
+        ],
+        "arxiv_id": "2207.12707",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02389-3",
+        "abstract_url": "https://arxiv.org/abs/2207.12707v1",
+        "pdf_url": "https://arxiv.org/pdf/2207.12707v1"
+      },
+      "counts": {
+        "nodes": 61,
+        "edges": 116
+      },
+      "url": "data/records/2207.12707v1.json"
+    },
+    {
+      "record_id": "1608.02090v2",
+      "paper": {
+        "title": "Dimension reduction for semidefinite programs via Jordan algebras",
+        "authors": [
+          "Frank Permenter",
+          "Pablo A. Parrilo"
+        ],
+        "arxiv_id": "1608.02090",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01372-5",
+        "abstract_url": "https://arxiv.org/abs/1608.02090v2",
+        "pdf_url": "https://arxiv.org/pdf/1608.02090v2"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 64
+      },
+      "url": "data/records/1608.02090v2.json"
+    },
+    {
+      "record_id": "2108.09502v3",
+      "paper": {
+        "title": "Perturbation analysis on T-eigenvalues of third-order tensors",
+        "authors": [
+          "Changxin Mo",
+          "Weiyang Ding",
+          "Yimin Wei"
+        ],
+        "arxiv_id": "2108.09502",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02444-z",
+        "abstract_url": "https://arxiv.org/abs/2108.09502v3",
+        "pdf_url": "https://arxiv.org/pdf/2108.09502v3"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 95
+      },
+      "url": "data/records/2108.09502v3.json"
+    },
+    {
+      "record_id": "1805.03030v1",
+      "paper": {
+        "title": "A subgradient-based approach for finding the maximum feasible subsystem with respect to a set",
+        "authors": [
+          "Minglu Ye",
+          "Ting Kei Pong"
+        ],
+        "arxiv_id": "1805.03030",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/18m1186320",
+        "abstract_url": "https://arxiv.org/abs/1805.03030v1",
+        "pdf_url": "https://arxiv.org/pdf/1805.03030v1"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 65
+      },
+      "url": "data/records/1805.03030v1.json"
+    },
+    {
+      "record_id": "2512.16141v2",
+      "paper": {
+        "title": "Existence of Solutions for Non-monotone Variational Inequalities and Implications for Games",
+        "authors": [
+          "Sina Arefizadeh",
+          "Angelia Nedić"
+        ],
+        "arxiv_id": "2512.16141",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03055-6",
+        "abstract_url": "https://arxiv.org/abs/2512.16141v2",
+        "pdf_url": "https://arxiv.org/pdf/2512.16141v2"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 39
+      },
+      "url": "data/records/2512.16141v2.json"
+    },
+    {
+      "record_id": "2111.11258v4",
+      "paper": {
+        "title": "On the Effective Putinar's Positivstellensatz and Moment Approximation",
+        "authors": [
+          "Lorenzo Baldi",
+          "Bernard Mourrain"
+        ],
+        "arxiv_id": "2111.11258",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01877-6",
+        "abstract_url": "https://arxiv.org/abs/2111.11258v4",
+        "pdf_url": "https://arxiv.org/pdf/2111.11258v4"
+      },
+      "counts": {
+        "nodes": 77,
+        "edges": 148
+      },
+      "url": "data/records/2111.11258v4.json"
+    },
+    {
+      "record_id": "2209.14411v1",
+      "paper": {
+        "title": "HJB equations and stochastic control on half-spaces of Hilbert spaces",
+        "authors": [
+          "Alessandro Calvia",
+          "Gianluca Cappa",
+          "Fausto Gozzi",
+          "Enrico Priola"
+        ],
+        "arxiv_id": "2209.14411",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02208-1",
+        "abstract_url": "https://arxiv.org/abs/2209.14411v1",
+        "pdf_url": "https://arxiv.org/pdf/2209.14411v1"
+      },
+      "counts": {
+        "nodes": 66,
+        "edges": 164
+      },
+      "url": "data/records/2209.14411v1.json"
+    },
+    {
+      "record_id": "2104.11179v5",
+      "paper": {
+        "title": "Radial Duality Part I: Foundations",
+        "authors": [
+          "Benjamin Grimmer"
+        ],
+        "arxiv_id": "2104.11179",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02006-7",
+        "abstract_url": "https://arxiv.org/abs/2104.11179v5",
+        "pdf_url": "https://arxiv.org/pdf/2104.11179v5"
+      },
+      "counts": {
+        "nodes": 14,
+        "edges": 19
+      },
+      "url": "data/records/2104.11179v5.json"
+    },
+    {
+      "record_id": "2411.04845v3",
+      "paper": {
+        "title": "Asymptotic regularity of a generalised stochastic Halpern scheme",
+        "authors": [
+          "Nicholas Pischke",
+          "Thomas Powell"
+        ],
+        "arxiv_id": "2411.04845",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03032-z",
+        "abstract_url": "https://arxiv.org/abs/2411.04845v3",
+        "pdf_url": "https://arxiv.org/pdf/2411.04845v3"
+      },
+      "counts": {
+        "nodes": 32,
+        "edges": 50
+      },
+      "url": "data/records/2411.04845v3.json"
     }
   ]
 }
