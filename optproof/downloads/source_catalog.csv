@@ -473,7 +473,7 @@ math_program,2020,10.1007/s10107-019-01463-3,On compact representations of Voron
 math_program,2020,10.1007/s10107-020-01471-8,"Risk minimization, regret minimization and progressive hedging algorithms",1705.00340,True,tex_verified,parsed,False,
 math_program,2020,10.1007/s10107-020-01484-3,Outer-product-free sets for polynomial optimization and oracle-based cuts,1610.04604,True,tex_verified,parsed,True,1610.04604v7
 math_program,2020,10.1007/s10107-020-01504-2,Dynamic flows with adaptive route choice,1811.07381,True,tex_verified,parsed,False,
-math_program,2020,10.1007/s10107-020-01512-2,"A computational study of exact subgraph based SDP bounds for Max-Cut, stable set and coloring",2006.04571,True,tex_verified,parsed,False,
+math_program,2020,10.1007/s10107-020-01512-2,"A computational study of exact subgraph based SDP bounds for Max-Cut, stable set and coloring",2006.04571,True,tex_verified,parsed,True,2006.04571v1
 math_program,2021,10.1007/s10107-019-01420-0,Lower complexity bounds of first-order methods for convex-concave bilinear saddle-point problems,1808.02901,True,tex_verified,parsed,True,1808.02901v1
 math_program,2021,10.1007/s10107-019-01423-x,On the equivalence of inexact proximal ALM and ADMM for a class of convex composite programming,1803.10803,True,tex_verified,parsed,True,1803.10803v2
 math_program,2021,10.1007/s10107-019-01424-w,Mixed-integer bilevel representability,1808.03865,True,tex_verified,parsed,True,1808.03865v3
@@ -596,7 +596,7 @@ math_program,2022,10.1007/s10107-021-01665-8,A frequency-domain analysis of inex
 math_program,2022,10.1007/s10107-021-01666-7,Convergence of proximal solutions for evolution inclusions with time-dependent maximal monotone operators,1903.10803,True,tex_verified,parsed,True,1903.10803v3
 math_program,2022,10.1007/s10107-021-01669-4,An $$O(s^r)$$-resolution ODE framework for understanding discrete-time algorithms and applications to the linear convergence of minimax problems,2001.08826,True,tex_verified,parsed,True,2001.08826v7
 math_program,2022,10.1007/s10107-021-01673-8,On linear optimization over Wasserstein balls,2004.07162,True,tex_verified,parsed,True,2004.07162v2
-math_program,2022,10.1007/s10107-021-01676-5,A combinatorial algorithm for computing the rank of a generic partitioned matrix with $$2 \times 2$$ submatrices,2004.10443,True,tex_verified,parsed,False,
+math_program,2022,10.1007/s10107-021-01676-5,A combinatorial algorithm for computing the rank of a generic partitioned matrix with $$2 \times 2$$ submatrices,2004.10443,True,tex_verified,parsed,True,2004.10443v3
 math_program,2022,10.1007/s10107-021-01677-4,Tight approximation bounds for maximum multi-coverage,1905.00640,True,tex_verified,parsed,True,1905.00640v2
 math_program,2022,10.1007/s10107-021-01679-2,Bootstrap robust prescriptive analytics,1711.09974,True,tex_verified,parsed,True,1711.09974v2
 math_program,2022,10.1007/s10107-021-01680-9,SDP-quality bounds via convex quadratic relaxations for global optimization of mixed-integer quadratic programs,2106.13721,True,tex_verified,parsed,True,2106.13721v1
@@ -678,7 +678,7 @@ math_program,2023,10.1007/s10107-022-01843-2,The augmented Lagrangian method can
 math_program,2023,10.1007/s10107-022-01844-1,Disjunctive cuts in Mixed-Integer Conic Optimization,1912.03166,True,tex_verified,parsed,True,1912.03166v2
 math_program,2023,10.1007/s10107-022-01845-0,A graph-based decomposition method for convex quadratic optimization with indicators,2110.12547,True,tex_verified,parsed,True,2110.12547v1
 math_program,2023,10.1007/s10107-022-01846-z,An adaptive stochastic sequential quadratic programming with differentiable exact augmented lagrangians,2102.05320,True,tex_verified,parsed,False,
-math_program,2023,10.1007/s10107-022-01850-3,Unifying mirror descent and dual averaging,1910.13742,True,tex_verified,parsed,False,
+math_program,2023,10.1007/s10107-022-01850-3,Unifying mirror descent and dual averaging,1910.13742,True,tex_verified,parsed,True,1910.13742v4
 math_program,2023,10.1007/s10107-022-01851-2,Finding stationary points on bounded-rank matrices: a geometric hurdle and a smooth remedy,2107.03877,True,tex_verified,parsed,True,2107.03877v3
 math_program,2023,10.1007/s10107-022-01853-0,A convergence analysis of the price of anarchy in atomic congestion games,2007.14769,True,tex_verified,parsed,False,
 math_program,2023,10.1007/s10107-022-01856-x,"Semi-discrete optimal transport: hardness, regularization and numerical solution",2103.06263,True,tex_verified,parsed,False,
@@ -1529,11 +1529,11 @@ siopt,2026,10.1137/24m1689727,A Minimization Approach for Minimax Optimization w
 siopt,2026,10.1137/24m1692277,AGDA+: Proximal Alternating Gradient Descent Ascent Method with a Nonmonotone Adaptive Step-Size Search for Nonconvex Minimax Problems,2406.14371,True,tex_verified,parsed,False,
 siopt,2026,10.1137/24m1692745,Exact SDP Relaxations for a Class of Quadratic Programs with Finite and Infinite Quadratic Constraints,2409.07213,True,tex_verified,parsed,True,2409.07213v3
 siopt,2026,10.1137/24m1693933,Variance-Reduced First-Order Methods for Deterministically Constrained Stochastic Nonconvex Optimization with Strong Convergence Guarantees,2409.09906,True,tex_verified,parsed,True,2409.09906v4
-siopt,2026,10.1137/24m1694112,Exploring Chordal Sparsity in Semidefinite Programming with Sparse plus Low-Rank Data Matrices,2410.23849,True,tex_verified,parsed,False,
+siopt,2026,10.1137/24m1694112,Exploring Chordal Sparsity in Semidefinite Programming with Sparse plus Low-Rank Data Matrices,2410.23849,True,tex_verified,parsed,True,2410.23849v2
 siopt,2026,10.1137/24m1695129,Uniform Exponential Convergence of SAA with AMIS and Asymptotics of Its Optimal Value,2409.18818,True,tex_verified,parsed,False,
 siopt,2026,10.1137/24m1697268,Mirror Descent Algorithms with Nearly Dimension-Independent Rates for Differentially-Private Stochastic Saddle-Point Problems,2403.02912,True,tex_verified,parsed,True,2403.02912v2
 siopt,2026,10.1137/24m1699395,Generalized Nash Equilibrium Problems with Quasi-linear Constraints,2405.03926,True,tex_verified,parsed,True,2405.03926v3
-siopt,2026,10.1137/24m1703355,On the Convergence Rates of Iterative Regularization Algorithms for Composite Bilevel Optimization,2506.16382,True,tex_verified,parsed,False,
+siopt,2026,10.1137/24m1703355,On the Convergence Rates of Iterative Regularization Algorithms for Composite Bilevel Optimization,2506.16382,True,tex_verified,parsed,True,2506.16382v2
 siopt,2026,10.1137/24m1703562,Extragradient Method with Flexible Anchoring: Strong Convergence and Fast Residual Decay,2410.14369,True,tex_verified,parsed,True,2410.14369v1
 siopt,2026,10.1137/24m1704154,Large Deviation Upper Bounds and Improved MSE Rates of Nonlinear SGD: Heavy-Tailed Noise and Power of Symmetry,2410.15637,True,tex_verified,parsed,True,2410.15637v2
 siopt,2026,10.1137/24m170747x,Smoothed Gradient Clipping and Error Feedback for Decentralized Optimization under Symmetric Heavy-Tailed Noise,2310.16920,True,tex_verified,parsed,True,2310.16920v3

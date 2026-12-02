@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1285,
+    "target_proofs_complete": 1290,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -28092,6 +28092,112 @@
         "edges": 183
       },
       "url": "data/records/1603.01212v3.json"
+    },
+    {
+      "record_id": "2506.16382v2",
+      "paper": {
+        "title": "On the Convergence Rates of Iterative Regularization Algorithms for Composite Bi-Level Optimization",
+        "authors": [
+          "Shimrit Shtern",
+          "Adeolu Taiwo"
+        ],
+        "arxiv_id": "2506.16382",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1703355",
+        "abstract_url": "https://arxiv.org/abs/2506.16382v2",
+        "pdf_url": "https://arxiv.org/pdf/2506.16382v2"
+      },
+      "counts": {
+        "nodes": 63,
+        "edges": 139
+      },
+      "url": "data/records/2506.16382v2.json"
+    },
+    {
+      "record_id": "2004.10443v3",
+      "paper": {
+        "title": "A combinatorial algorithm for computing the rank of a generic partitioned matrix with $2 \\times 2$ submatrices",
+        "authors": [
+          "Hiroshi Hirai",
+          "Yuni Iwamasa"
+        ],
+        "arxiv_id": "2004.10443",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01676-5",
+        "abstract_url": "https://arxiv.org/abs/2004.10443v3",
+        "pdf_url": "https://arxiv.org/pdf/2004.10443v3"
+      },
+      "counts": {
+        "nodes": 184,
+        "edges": 515
+      },
+      "url": "data/records/2004.10443v3.json"
+    },
+    {
+      "record_id": "2410.23849v2",
+      "paper": {
+        "title": "Exploring chordal sparsity in semidefinite programming with sparse plus low-rank data matrices",
+        "authors": [
+          "Tianyun Tang",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "2410.23849",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1694112",
+        "abstract_url": "https://arxiv.org/abs/2410.23849v2",
+        "pdf_url": "https://arxiv.org/pdf/2410.23849v2"
+      },
+      "counts": {
+        "nodes": 52,
+        "edges": 82
+      },
+      "url": "data/records/2410.23849v2.json"
+    },
+    {
+      "record_id": "1910.13742v4",
+      "paper": {
+        "title": "Unifying mirror descent and dual averaging",
+        "authors": [
+          "Anatoli Juditsky",
+          "Joon Kwon",
+          "Éric Moulines"
+        ],
+        "arxiv_id": "1910.13742",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01850-3",
+        "abstract_url": "https://arxiv.org/abs/1910.13742v4",
+        "pdf_url": "https://arxiv.org/pdf/1910.13742v4"
+      },
+      "counts": {
+        "nodes": 57,
+        "edges": 114
+      },
+      "url": "data/records/1910.13742v4.json"
+    },
+    {
+      "record_id": "2006.04571v1",
+      "paper": {
+        "title": "A Computational Study of Exact Subgraph Based SDP Bounds for Max-Cut, Stable Set and Coloring",
+        "authors": [
+          "Elisabeth Gaar",
+          "Franz Rendl"
+        ],
+        "arxiv_id": "2006.04571",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01512-2",
+        "abstract_url": "https://arxiv.org/abs/2006.04571v1",
+        "pdf_url": "https://arxiv.org/pdf/2006.04571v1"
+      },
+      "counts": {
+        "nodes": 21,
+        "edges": 46
+      },
+      "url": "data/records/2006.04571v1.json"
     }
   ]
 }
