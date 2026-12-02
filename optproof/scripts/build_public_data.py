@@ -348,14 +348,15 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
     delivery = write_downloads(download_dir, source_bytes, raw_download_limit_bytes, write_gzip)
     index_payload = adapt_index(index_payload, delivery)
     (download_dir / "summary.json").write_bytes(json_bytes(summary))
+    sample_clause = f", plus {len(earlier_ids):,} earlier sample records" if earlier_ids else ""
     (download_dir / "README.md").write_text(
         "# OptProof\n\n"
         f"An optimization-journal proof dataset containing {len(records):,} proof records from "
         "Mathematical Programming, SIAM Journal on Optimization, and Journal of "
         "Optimization Theory and Applications.\n\n"
         f"The release contains {complete:,} completed records from a target catalog of "
-        f"{len(source_rows):,} articles published in {collection['target_publication_years']['minimum']}–{collection['target_publication_years']['maximum']}, "
-        f"plus {len(earlier_ids):,} earlier sample records. "
+        f"{len(source_rows):,} articles published in {collection['target_publication_years']['minimum']}–{collection['target_publication_years']['maximum']}"
+        f"{sample_clause}. "
         f"TeX sources are available for {collected:,} target articles. The {len(records):,} records "
         f"contain {node_count:,} nodes and {edge_count:,} directed support edges.\n\n"
         "- `optproof.json`: an array of all records.\n"
