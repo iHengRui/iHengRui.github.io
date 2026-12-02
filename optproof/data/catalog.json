@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1221,
+    "target_proofs_complete": 1230,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26700,6 +26700,204 @@
         "edges": 32
       },
       "url": "data/records/2404.18097v3.json"
+    },
+    {
+      "record_id": "1505.01893v2",
+      "paper": {
+        "title": "Nonnegative rank depends on the field",
+        "authors": [
+          "Yaroslav Shitov"
+        ],
+        "arxiv_id": "1505.01893",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01448-2",
+        "abstract_url": "https://arxiv.org/abs/1505.01893v2",
+        "pdf_url": "https://arxiv.org/pdf/1505.01893v2"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 74
+      },
+      "url": "data/records/1505.01893v2.json"
+    },
+    {
+      "record_id": "2207.14179v3",
+      "paper": {
+        "title": "The density of planar sets avoiding unit distances",
+        "authors": [
+          "Gergely Ambrus",
+          "Adrián Csiszárik",
+          "Máté Matolcsi",
+          "Dániel Varga",
+          "Pál Zsámboki"
+        ],
+        "arxiv_id": "2207.14179",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02012-9",
+        "abstract_url": "https://arxiv.org/abs/2207.14179v3",
+        "pdf_url": "https://arxiv.org/pdf/2207.14179v3"
+      },
+      "counts": {
+        "nodes": 58,
+        "edges": 111
+      },
+      "url": "data/records/2207.14179v3.json"
+    },
+    {
+      "record_id": "2107.12122v1",
+      "paper": {
+        "title": "A Steepest Descent Method for Set Optimization Problems with Set-Valued Mappings of Finite Cardinality",
+        "authors": [
+          "Gemayqzel Bouza",
+          "Ernest Quintana",
+          "Christiane Tammer"
+        ],
+        "arxiv_id": "2107.12122",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-021-01887-y",
+        "abstract_url": "https://arxiv.org/abs/2107.12122v1",
+        "pdf_url": "https://arxiv.org/pdf/2107.12122v1"
+      },
+      "counts": {
+        "nodes": 83,
+        "edges": 188
+      },
+      "url": "data/records/2107.12122v1.json"
+    },
+    {
+      "record_id": "2102.06635v5",
+      "paper": {
+        "title": "ReLU Neural Networks of Polynomial Size for Exact Maximum Flow Computation",
+        "authors": [
+          "Christoph Hertrich",
+          "Leon Sering"
+        ],
+        "arxiv_id": "2102.06635",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02096-x",
+        "abstract_url": "https://arxiv.org/abs/2102.06635v5",
+        "pdf_url": "https://arxiv.org/pdf/2102.06635v5"
+      },
+      "counts": {
+        "nodes": 73,
+        "edges": 163
+      },
+      "url": "data/records/2102.06635v5.json"
+    },
+    {
+      "record_id": "2005.11588v3",
+      "paper": {
+        "title": "Subgradient Regularized Multivariate Convex Regression at Scale",
+        "authors": [
+          "Wenyu Chen",
+          "Rahul Mazumder"
+        ],
+        "arxiv_id": "2005.11588",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1413134",
+        "abstract_url": "https://arxiv.org/abs/2005.11588v3",
+        "pdf_url": "https://arxiv.org/pdf/2005.11588v3"
+      },
+      "counts": {
+        "nodes": 73,
+        "edges": 159
+      },
+      "url": "data/records/2005.11588v3.json"
+    },
+    {
+      "record_id": "1808.00946v1",
+      "paper": {
+        "title": "Data-driven nonsmooth optimization",
+        "authors": [
+          "Sebastian Banert",
+          "Axel Ringh",
+          "Jonas Adler",
+          "Johan Karlsson",
+          "Ozan Öktem"
+        ],
+        "arxiv_id": "1808.00946",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/18m1207685",
+        "abstract_url": "https://arxiv.org/abs/1808.00946v1",
+        "pdf_url": "https://arxiv.org/pdf/1808.00946v1"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 97
+      },
+      "url": "data/records/1808.00946v1.json"
+    },
+    {
+      "record_id": "2304.12453v2",
+      "paper": {
+        "title": "Efficient First Order Method for Saddle Point Problems with Higher Order Smoothness",
+        "authors": [
+          "Nuozhou Wang",
+          "Junyu Zhang",
+          "Shuzhong Zhang"
+        ],
+        "arxiv_id": "2304.12453",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1566972",
+        "abstract_url": "https://arxiv.org/abs/2304.12453v2",
+        "pdf_url": "https://arxiv.org/pdf/2304.12453v2"
+      },
+      "counts": {
+        "nodes": 108,
+        "edges": 227
+      },
+      "url": "data/records/2304.12453v2.json"
+    },
+    {
+      "record_id": "2312.06540v3",
+      "paper": {
+        "title": "Convergence of the Chambolle-Pock Algorithm in the Absence of Monotonicity",
+        "authors": [
+          "Brecht Evens",
+          "Puya Latafat",
+          "Panagiotis Patrinos"
+        ],
+        "arxiv_id": "2312.06540",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02680-x",
+        "abstract_url": "https://arxiv.org/abs/2312.06540v3",
+        "pdf_url": "https://arxiv.org/pdf/2312.06540v3"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 134
+      },
+      "url": "data/records/2312.06540v3.json"
+    },
+    {
+      "record_id": "1811.01220v1",
+      "paper": {
+        "title": "Sharp worst-case evaluation complexity bounds for arbitrary-order nonconvex optimization with inexpensive constraints",
+        "authors": [
+          "Coralia Cartis",
+          "Nick I. M. Gould",
+          "Philippe L. Toint"
+        ],
+        "arxiv_id": "1811.01220",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/17m1144854",
+        "abstract_url": "https://arxiv.org/abs/1811.01220v1",
+        "pdf_url": "https://arxiv.org/pdf/1811.01220v1"
+      },
+      "counts": {
+        "nodes": 67,
+        "edges": 144
+      },
+      "url": "data/records/1811.01220v1.json"
     }
   ]
 }
