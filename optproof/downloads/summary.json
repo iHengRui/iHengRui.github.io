@@ -1,10 +1,10 @@
 {
   "schema_version": "optproof-summary-v1",
-  "records": 1210,
-  "source_papers": 1210,
+  "records": 1214,
+  "source_papers": 1214,
   "journals": {
-    "Journal of Optimization Theory and Applications": 309,
-    "Mathematical Programming": 481,
+    "Journal of Optimization Theory and Applications": 312,
+    "Mathematical Programming": 482,
     "SIAM Journal on Optimization": 420
   },
   "sections": [
@@ -14,20 +14,20 @@
     "nodes",
     "dependency_graph"
   ],
-  "nodes": 67711,
-  "support_edges": 139100,
+  "nodes": 67951,
+  "support_edges": 139660,
   "proof_characters": {
-    "median": 14628.5,
+    "median": 14631.5,
     "minimum": 667,
     "maximum": 116347,
-    "at_least_10000": 824
+    "at_least_10000": 828
   },
   "collection": {
     "name": "OptProof",
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1201,
+    "target_proofs_complete": 1205,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,

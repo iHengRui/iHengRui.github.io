@@ -74,7 +74,7 @@ jota,2021,10.1007/s10957-021-01883-2,Incremental Without Replacement Sampling in
 jota,2021,10.1007/s10957-021-01885-0,Inverse mapping theorem in Fréchet spaces,2005.12605,True,tex_verified,parsed,True,2005.12605v2
 jota,2021,10.1007/s10957-021-01886-z,Global Controllability for Quasilinear Nonnegative Definite System of ODEs and SDEs,2106.07585,True,tex_verified,parsed,False,
 jota,2021,10.1007/s10957-021-01887-y,A Steepest Descent Method for Set Optimization Problems with Set-Valued Mappings of Finite Cardinality,2107.12122,True,tex_verified,parsed,False,
-jota,2021,10.1007/s10957-021-01888-x,A Stochastic Primal-Dual Method for Optimization with Conditional Value at Risk Constraints,1908.01086,True,tex_verified,parsed,False,
+jota,2021,10.1007/s10957-021-01888-x,A Stochastic Primal-Dual Method for Optimization with Conditional Value at Risk Constraints,1908.01086,True,tex_verified,parsed,True,1908.01086v3
 jota,2021,10.1007/s10957-021-01895-y,Generalized Bregman Envelopes and Proximity Operators,2102.10730,True,tex_verified,parsed,True,2102.10730v3
 jota,2021,10.1007/s10957-021-01896-x,COSMO: A Conic Operator Splitting Method for Convex Conic Problems,1901.10887,True,tex_verified,parsed,False,
 jota,2021,10.1007/s10957-021-01908-w,Legendre’s Necessary Condition for Fractional Bolza Functionals with Mixed Initial/Final Constraints,2005.05609,True,tex_verified,parsed,True,2005.05609v4
@@ -138,7 +138,7 @@ jota,2023,10.1007/s10957-022-02154-4,Exact Discrete Solutions of Boundary Contro
 jota,2023,10.1007/s10957-023-02172-w,Sensitivity-Driven Experimental Design to Facilitate Control of Dynamical Systems,2202.03312,True,tex_verified,parsed,False,
 jota,2023,10.1007/s10957-023-02175-7,On the Multistage Shortest Path Problem Under Distributional Uncertainty,2205.09200,True,tex_verified,parsed,True,2205.09200v2
 jota,2023,10.1007/s10957-023-02177-5,A Randomized Singular Value Decomposition for Third-Order Oriented Tensors,2203.02761,True,tex_verified,parsed,True,2203.02761v3
-jota,2023,10.1007/s10957-023-02180-w,Stochastic Composition Optimization of Functions Without Lipschitz Continuous Gradient,2207.09364,True,tex_verified,parsed,False,
+jota,2023,10.1007/s10957-023-02180-w,Stochastic Composition Optimization of Functions Without Lipschitz Continuous Gradient,2207.09364,True,tex_verified,parsed,True,2207.09364v3
 jota,2023,10.1007/s10957-023-02206-3,Optimal Geodesic Curvature Constrained Dubins’ Paths on a Sphere,2203.16426,True,tex_verified,parsed,True,2203.16426v1
 jota,2023,10.1007/s10957-023-02208-1,HJB Equations and Stochastic Control on Half-Spaces of Hilbert Spaces,2209.14411,True,tex_verified,parsed,True,2209.14411v1
 jota,2023,10.1007/s10957-023-02209-0,Maximum Principle for Stochastic Control of SDEs with Measurable Drifts,2101.06205,True,tex_verified,parsed,True,2101.06205v1
@@ -247,7 +247,7 @@ jota,2025,10.1007/s10957-024-02565-5,A Globalization of L-BFGS and the Barzilai
 jota,2025,10.1007/s10957-024-02567-3,Optimal Control for Linear Systems with $$L^1$$-Norm Cost,2404.07913,True,tex_verified,parsed,True,2404.07913v2
 jota,2025,10.1007/s10957-024-02568-2,Almost-Sure Convergence of Iterates and Multipliers in Stochastic Sequential Quadratic Optimization,2308.03687,True,tex_verified,parsed,False,
 jota,2025,10.1007/s10957-024-02575-3,Soft-Constrained Output Feedback Guaranteed Cost Equilibria in Infinite-Horizon Uncertain Linear-Quadratic Differential Games,2412.02385,True,tex_verified,parsed,True,2412.02385v1
-jota,2025,10.1007/s10957-024-02580-6,Global Convergence and Acceleration of Projection Methods for Feasibility Problems Involving Union Convex Sets,2202.10052,True,tex_verified,parsed,False,
+jota,2025,10.1007/s10957-024-02580-6,Global Convergence and Acceleration of Projection Methods for Feasibility Problems Involving Union Convex Sets,2202.10052,True,tex_verified,parsed,True,2202.10052v4
 jota,2025,10.1007/s10957-024-02582-4,Nonconvex Quasi-Variational Inequalities: Stability Analysis and Application to Numerical Optimization,2210.02531,True,tex_verified,parsed,True,2210.02531v2
 jota,2025,10.1007/s10957-024-02583-3,Variational Properties of the Abstract Subdifferential Operator,2206.02565,True,tex_verified,parsed,True,2206.02565v3
 jota,2025,10.1007/s10957-024-02588-y,Shape Optimization of Harmonic Helicity in Toroidal Domains,2401.14824,True,tex_verified,parsed,True,2401.14824v2
@@ -939,7 +939,7 @@ math_program,2026,10.1007/s10107-025-02241-0,A Practical and Optimal First-Order
 math_program,2026,10.1007/s10107-025-02242-z,Sharper exponential convergence rates for Sinkhorn’s algorithm in continuous settings,2407.01202,True,tex_verified,parsed,True,2407.01202v2
 math_program,2026,10.1007/s10107-025-02245-w,Inexact subgradient methods for semialgebraic functions,2404.19517,True,tex_verified,parsed,True,2404.19517v2
 math_program,2026,10.1007/s10107-025-02248-7,Branch-and-Bound versus Lift-and-Project Relaxations in Combinatorial Optimization,2311.00185,True,tex_verified,parsed,True,2311.00185v1
-math_program,2026,10.1007/s10107-025-02250-z,A simple uniformly optimal method without line search for convex optimization,2310.10082,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-025-02250-z,A simple uniformly optimal method without line search for convex optimization,2310.10082,True,tex_verified,parsed,True,2310.10082v3
 math_program,2026,10.1007/s10107-025-02251-y,A hierarchy of eigencomputations for polynomial optimization on the sphere,2310.17827,True,tex_verified,parsed,False,
 math_program,2026,10.1007/s10107-025-02252-x,On covering Euclidean space with Q-arrangements of cones,2203.12333,True,tex_verified,parsed,True,2203.12333v3
 math_program,2026,10.1007/s10107-025-02256-7,Non-asymptotic global convergence rates of BFGS with exact line search,2404.01267,True,tex_verified,parsed,True,2404.01267v2

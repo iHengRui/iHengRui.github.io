@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1201,
+    "target_proofs_complete": 1205,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26270,6 +26270,90 @@
         "edges": 41
       },
       "url": "data/records/2411.13684v1.json"
+    },
+    {
+      "record_id": "2202.10052v4",
+      "paper": {
+        "title": "Global convergence and acceleration of projection methods for feasibility problems involving union convex sets",
+        "authors": [
+          "Jan Harold Alcantara",
+          "Ching-pei Lee"
+        ],
+        "arxiv_id": "2202.10052",
+        "version": "v4",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02580-6",
+        "abstract_url": "https://arxiv.org/abs/2202.10052v4",
+        "pdf_url": "https://arxiv.org/pdf/2202.10052v4"
+      },
+      "counts": {
+        "nodes": 60,
+        "edges": 116
+      },
+      "url": "data/records/2202.10052v4.json"
+    },
+    {
+      "record_id": "1908.01086v3",
+      "paper": {
+        "title": "A Stochastic Primal-Dual Method for Optimization with Conditional Value at Risk Constraints",
+        "authors": [
+          "Avinash N. Madavan",
+          "Subhonmesh Bose"
+        ],
+        "arxiv_id": "1908.01086",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-021-01888-x",
+        "abstract_url": "https://arxiv.org/abs/1908.01086v3",
+        "pdf_url": "https://arxiv.org/pdf/1908.01086v3"
+      },
+      "counts": {
+        "nodes": 62,
+        "edges": 178
+      },
+      "url": "data/records/1908.01086v3.json"
+    },
+    {
+      "record_id": "2207.09364v3",
+      "paper": {
+        "title": "Stochastic Composition Optimization of Functions without Lipschitz Continuous Gradient",
+        "authors": [
+          "Yin Liu",
+          "Sam Davanloo Tajbakhsh"
+        ],
+        "arxiv_id": "2207.09364",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02180-w",
+        "abstract_url": "https://arxiv.org/abs/2207.09364v3",
+        "pdf_url": "https://arxiv.org/pdf/2207.09364v3"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 95
+      },
+      "url": "data/records/2207.09364v3.json"
+    },
+    {
+      "record_id": "2310.10082v3",
+      "paper": {
+        "title": "A simple uniformly optimal method without line search for convex optimization",
+        "authors": [
+          "Tianjiao Li",
+          "Guanghui Lan"
+        ],
+        "arxiv_id": "2310.10082",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02250-z",
+        "abstract_url": "https://arxiv.org/abs/2310.10082v3",
+        "pdf_url": "https://arxiv.org/pdf/2310.10082v3"
+      },
+      "counts": {
+        "nodes": 73,
+        "edges": 171
+      },
+      "url": "data/records/2310.10082v3.json"
     }
   ]
 }
