@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1234,
+    "target_proofs_complete": 1237,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26987,6 +26987,70 @@
         "edges": 103
       },
       "url": "data/records/2211.10234v4.json"
+    },
+    {
+      "record_id": "1607.05568v5",
+      "paper": {
+        "title": "Perturbation Analysis of Singular Semidefinite Programs and Its Applications to Control Problems",
+        "authors": [
+          "Yoshiyuki Sekiguchi",
+          "Hayato Waki"
+        ],
+        "arxiv_id": "1607.05568",
+        "version": "v5",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01780-0",
+        "abstract_url": "https://arxiv.org/abs/1607.05568v5",
+        "pdf_url": "https://arxiv.org/pdf/1607.05568v5"
+      },
+      "counts": {
+        "nodes": 63,
+        "edges": 124
+      },
+      "url": "data/records/1607.05568v5.json"
+    },
+    {
+      "record_id": "2012.14633v1",
+      "paper": {
+        "title": "Supermodularity and valid inequalities for quadratic optimization with indicators",
+        "authors": [
+          "Alper Atamturk",
+          "Andres Gomez"
+        ],
+        "arxiv_id": "2012.14633",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01908-2",
+        "abstract_url": "https://arxiv.org/abs/2012.14633v1",
+        "pdf_url": "https://arxiv.org/pdf/2012.14633v1"
+      },
+      "counts": {
+        "nodes": 57,
+        "edges": 92
+      },
+      "url": "data/records/2012.14633v1.json"
+    },
+    {
+      "record_id": "2111.09370v3",
+      "paper": {
+        "title": "Fast Augmented Lagrangian Method in the convex regime with convergence guarantees for the iterates",
+        "authors": [
+          "Radu Ioan Bot",
+          "Ernö Robert Csetnek",
+          "Dang-Khoa Nguyen"
+        ],
+        "arxiv_id": "2111.09370",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01879-4",
+        "abstract_url": "https://arxiv.org/abs/2111.09370v3",
+        "pdf_url": "https://arxiv.org/pdf/2111.09370v3"
+      },
+      "counts": {
+        "nodes": 93,
+        "edges": 194
+      },
+      "url": "data/records/2111.09370v3.json"
     }
   ]
 }

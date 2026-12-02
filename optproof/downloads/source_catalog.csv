@@ -46,7 +46,7 @@ jota,2020,10.1007/s10957-020-01763-1,Representation of Weak Solutions of Convex 
 jota,2021,10.1007/s10957-020-01770-2,Optimizing the Efficiency of First-Order Methods for Decreasing the Gradient of Smooth Convex Functions,1803.06600,True,tex_verified,parsed,True,1803.06600v4
 jota,2021,10.1007/s10957-020-01771-1,"Quantization for Uniform Distributions on Hexagonal, Semicircular, and Elliptical Curves",1902.03887,True,tex_verified,parsed,False,
 jota,2021,10.1007/s10957-020-01777-9,Variational Inequality Type Formulations of General Market Equilibrium Problems with Local Information,2006.01178,True,tex_verified,parsed,True,2006.01178v2
-jota,2021,10.1007/s10957-020-01780-0,Perturbation Analysis of Singular Semidefinite Programs and Its Applications to Control Problems,1607.05568,True,tex_verified,parsed,False,
+jota,2021,10.1007/s10957-020-01780-0,Perturbation Analysis of Singular Semidefinite Programs and Its Applications to Control Problems,1607.05568,True,tex_verified,parsed,True,1607.05568v5
 jota,2021,10.1007/s10957-020-01781-z,Worst-Case Complexity Bounds of Directional Direct-Search Methods for Multiobjective Optimization,1909.08099,True,tex_verified,parsed,True,1909.08099v3
 jota,2021,10.1007/s10957-020-01789-5,Diffeomorphic Shape Matching by Operator Splitting in 3D Cardiology Imaging,2011.10165,True,tex_verified,parsed,False,
 jota,2021,10.1007/s10957-020-01800-z,Variable Smoothing for Weakly Convex Composite Functions,2003.07612,True,tex_verified,parsed,True,2003.07612v3
@@ -696,7 +696,7 @@ math_program,2023,10.1007/s10107-022-01871-y,Global optimization using random em
 math_program,2023,10.1007/s10107-022-01873-w,Newton acceleration on manifolds identified by proximal gradient methods,2012.12936,True,tex_verified,parsed,True,2012.12936v4
 math_program,2023,10.1007/s10107-022-01877-6,On the effective Putinar’s Positivstellensatz and moment approximation,2111.11258,True,tex_verified,parsed,True,2111.11258v4
 math_program,2023,10.1007/s10107-022-01878-5,Homogenization for polynomial optimization with unbounded sets,2112.15289,True,tex_verified,parsed,True,2112.15289v2
-math_program,2023,10.1007/s10107-022-01879-4,Fast Augmented Lagrangian Method in the convex regime with convergence guarantees for the iterates,2111.09370,True,tex_verified,parsed,False,
+math_program,2023,10.1007/s10107-022-01879-4,Fast Augmented Lagrangian Method in the convex regime with convergence guarantees for the iterates,2111.09370,True,tex_verified,parsed,True,2111.09370v3
 math_program,2023,10.1007/s10107-022-01880-x,Simple and fast algorithm for binary integer and online linear programming,2003.02513,True,tex_verified,parsed,True,2003.02513v3
 math_program,2023,10.1007/s10107-022-01883-8,"Error bounds, facial residual functions and applications to the exponential cone",2010.16391,True,tex_verified,parsed,True,2010.16391v3
 math_program,2023,10.1007/s10107-022-01886-5,k-median: exact recovery in the extended stochastic ball model,2109.02547,True,tex_verified,parsed,True,2109.02547v2
@@ -712,7 +712,7 @@ math_program,2023,10.1007/s10107-022-01901-9,Faster first-order primal-dual meth
 math_program,2023,10.1007/s10107-022-01903-7,Principled analyses and design of first-order methods with inexact proximal operators,2006.06041,True,tex_verified,parsed,True,2006.06041v3
 math_program,2023,10.1007/s10107-022-01906-4,Resolvent splitting for sums of monotone operators with minimal lifting,2108.02897,True,tex_verified,parsed,True,2108.02897v2
 math_program,2023,10.1007/s10107-022-01907-3,An approximation algorithm for indefinite mixed integer quadratic programming,2211.16442,True,tex_verified,parsed,False,
-math_program,2023,10.1007/s10107-022-01908-2,Supermodularity and valid inequalities for quadratic optimization with indicators,2012.14633,True,tex_verified,parsed,False,
+math_program,2023,10.1007/s10107-022-01908-2,Supermodularity and valid inequalities for quadratic optimization with indicators,2012.14633,True,tex_verified,parsed,True,2012.14633v1
 math_program,2023,10.1007/s10107-022-01909-1,Consistent approximations in composite optimization,2201.05250,True,tex_verified,parsed,True,2201.05250v2
 math_program,2023,10.1007/s10107-022-01910-8,The landscape of the proximal point method for nonconvex–nonconcave minimax optimization,2006.08667,True,tex_verified,parsed,True,2006.08667v3
 math_program,2023,10.1007/s10107-022-01912-6,An inexact projected gradient method with rounding and lifting by nonlinear programming for solving rank-one semidefinite relaxation of polynomial optimization,2105.14033,True,tex_verified,parsed,True,2105.14033v2
