@@ -336,7 +336,7 @@ jota,2026,10.1007/s10957-025-02831-0,On the Existence and the Stability of Solut
 jota,2026,10.1007/s10957-025-02833-y,Majorization-Minimization Bregman Proximal Gradient Algorithms for NMF with the Kullback–Leibler Divergence,2405.11185,True,tex_verified,parsed,True,2405.11185v5
 jota,2026,10.1007/s10957-025-02841-y,Anderson Acceleration of Derivative-Free Projection Methods for Constrained Monotone Nonlinear Equations,2403.14924,True,tex_verified,parsed,True,2403.14924v2
 jota,2026,10.1007/s10957-025-02845-8,Optimal Control Problems with Vector-Valued Impulse Controls and Time Delays,2408.17342,True,tex_verified,parsed,False,
-jota,2026,10.1007/s10957-025-02847-6,Enhancing Sharp Augmented Lagrangian Methods with Smoothing Techniques for Nonlinear Programming,2410.03050,True,tex_verified,parsed,False,
+jota,2026,10.1007/s10957-025-02847-6,Enhancing Sharp Augmented Lagrangian Methods with Smoothing Techniques for Nonlinear Programming,2410.03050,True,tex_verified,parsed,True,2410.03050v1
 jota,2026,10.1007/s10957-025-02856-5,On Differential Stability of a Class of Convex Optimization Problems,2412.11996,True,tex_verified,parsed,True,2412.11996v1
 jota,2026,10.1007/s10957-025-02860-9,Fully Adaptive Zeroth-Order Method for Minimizing Functions with Compressible Gradients,2501.11616,True,tex_verified,parsed,True,2501.11616v3
 jota,2026,10.1007/s10957-025-02863-6,A Unified Framework for Pattern Recovery in Penalized and Thresholded Estimation and its Geometry,2307.10158,True,tex_verified,parsed,True,2307.10158v5
@@ -1500,7 +1500,7 @@ siopt,2025,10.1137/24m1685171,Monotonicity in Quadratically Regularized Linear P
 siopt,2025,10.1137/24m1692782,Projected Gradient Descent Accumulates at Bouligand Stationary Points,2403.02530,True,tex_verified,parsed,True,2403.02530v3
 siopt,2025,10.1137/24m1693416,Homotopy Methods for Convex Optimization,2403.02095,True,tex_verified,parsed,True,2403.02095v2
 siopt,2025,10.1137/24m1697980,Sharp Global Guarantees for Nonconvex Low-Rank Recovery in the Noisy Overparameterized Regime,2104.10790,True,tex_verified,parsed,False,
-siopt,2025,10.1137/24m169984x,"Approximations of Rockafellians, Lagrangians, and Dual Functions",2404.18097,True,tex_verified,parsed,False,
+siopt,2025,10.1137/24m169984x,"Approximations of Rockafellians, Lagrangians, and Dual Functions",2404.18097,True,tex_verified,parsed,True,2404.18097v3
 siopt,2025,10.1137/24m1701587,TRFD: A Derivative-Free Trust-Region Method Based on Finite Differences for Composite Nonsmooth Optimization,2410.09165,True,tex_verified,parsed,True,2410.09165v1
 siopt,2025,10.1137/24m1708863,Analysis of the SiMPL Method for Density-Based Topology Optimization,2409.19341,True,tex_verified,parsed,True,2409.19341v3
 siopt,2025,10.1137/24m1717762,Exact Convergence Rate of the Last Iterate in Subgradient Methods,2307.11134,True,tex_verified,parsed,True,2307.11134v1

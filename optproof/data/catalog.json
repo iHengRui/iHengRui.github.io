@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1219,
+    "target_proofs_complete": 1221,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26657,6 +26657,49 @@
         "edges": 156
       },
       "url": "data/records/2110.10269v4.json"
+    },
+    {
+      "record_id": "2410.03050v1",
+      "paper": {
+        "title": "Enhancing sharp augmented Lagrangian methods with smoothing techniques for nonlinear programming",
+        "authors": [
+          "José Luis Romero",
+          "Damián Fernandez",
+          "Germán Ariel Torres"
+        ],
+        "arxiv_id": "2410.03050",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02847-6",
+        "abstract_url": "https://arxiv.org/abs/2410.03050v1",
+        "pdf_url": "https://arxiv.org/pdf/2410.03050v1"
+      },
+      "counts": {
+        "nodes": 21,
+        "edges": 46
+      },
+      "url": "data/records/2410.03050v1.json"
+    },
+    {
+      "record_id": "2404.18097v3",
+      "paper": {
+        "title": "Approximations of Rockafellians, Lagrangians, and Dual Functions",
+        "authors": [
+          "Julio Deride",
+          "Johannes O. Royset"
+        ],
+        "arxiv_id": "2404.18097",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m169984x",
+        "abstract_url": "https://arxiv.org/abs/2404.18097v3",
+        "pdf_url": "https://arxiv.org/pdf/2404.18097v3"
+      },
+      "counts": {
+        "nodes": 16,
+        "edges": 32
+      },
+      "url": "data/records/2404.18097v3.json"
     }
   ]
 }
