@@ -158,7 +158,7 @@ jota,2023,10.1007/s10957-023-02273-6,Detection of Iterative Adversarial Attacks 
 jota,2023,10.1007/s10957-023-02278-1,The Game of Two Identical Cars: An Analytical Description of the Barrier,2206.10199,True,tex_verified,parsed,True,2206.10199v1
 jota,2023,10.1007/s10957-023-02283-4,A Maximum Principle for Optimal Control Problems Involving Sweeping Processes with a Nonsmooth Set,2301.13620,True,tex_verified,parsed,True,2301.13620v1
 jota,2023,10.1007/s10957-023-02287-0,Tensor Factorization-Based Method for Tensor Completion with Spatio-temporal Characterization,2012.05065,True,tex_verified,parsed,True,2012.05065v1
-jota,2023,10.1007/s10957-023-02290-5,A Speed Restart Scheme for a Dynamics with Hessian-Driven Damping,2301.12240,True,tex_verified,parsed,False,
+jota,2023,10.1007/s10957-023-02290-5,A Speed Restart Scheme for a Dynamics with Hessian-Driven Damping,2301.12240,True,tex_verified,parsed,True,2301.12240v1
 jota,2023,10.1007/s10957-023-02296-z,A Prediction–Correction ADMM for Multistage Stochastic Variational Inequalities,2205.03756,True,tex_verified,parsed,True,2205.03756v3
 jota,2023,10.1007/s10957-023-02297-y,Unified Analysis of Stochastic Gradient Methods for Composite Convex and Smooth Optimization,2006.11573,True,tex_verified,parsed,True,2006.11573v1
 jota,2023,10.1007/s10957-023-02306-0,A Unifying Framework for Sparsity-Constrained Optimization,2104.13244,True,tex_verified,parsed,True,2104.13244v1
@@ -653,7 +653,7 @@ math_program,2023,10.1007/s10107-022-01781-z,Lower bounds on the size of general
 math_program,2023,10.1007/s10107-022-01787-7,Constrained stochastic blackbox optimization using a progressive barrier and probabilistic estimates,2011.04225,True,tex_verified,parsed,True,2011.04225v1
 math_program,2023,10.1007/s10107-022-01788-6,Chance-constrained set covering with Wasserstein ambiguity,2010.05671,True,tex_verified,parsed,False,
 math_program,2023,10.1007/s10107-022-01789-5,Complexity of branch-and-bound and cutting planes in mixed-integer optimization,2003.05023,True,tex_verified,parsed,True,2003.05023v2
-math_program,2023,10.1007/s10107-022-01794-8,An exact penalty approach for optimization with nonnegative orthogonality constraints,1907.12424,True,tex_verified,parsed,False,
+math_program,2023,10.1007/s10107-022-01794-8,An exact penalty approach for optimization with nonnegative orthogonality constraints,1907.12424,True,tex_verified,parsed,True,1907.12424v2
 math_program,2023,10.1007/s10107-022-01795-7,On approximations of the PSD cone by a polynomial number of smaller-sized PSD cones,2105.02080,True,tex_verified,parsed,True,2105.02080v1
 math_program,2023,10.1007/s10107-022-01796-6,Adversarial classification via distributional robustness with Wasserstein ambiguity,2005.13815,True,tex_verified,parsed,True,2005.13815v4
 math_program,2023,10.1007/s10107-022-01797-5,A globally convergent proximal Newton-type method in nonsmooth convex optimization,2011.08166,True,tex_verified,parsed,True,2011.08166v2
@@ -1022,7 +1022,7 @@ math_program,2026,10.1007/s10107-026-02403-8,A Bayesian composite risk approach 
 math_program,2026,10.1007/s10107-026-02404-7,"Direct search for stochastic optimization in random subspaces with zeroth-, first-, and second-order convergence and expected complexity",2403.13320,True,tex_verified,parsed,True,2403.13320v2
 math_program,2026,10.1007/s10107-026-02407-4,On the Bidirected Cut Relaxation for Steiner Forest,2412.06518,True,tex_verified,parsed,True,2412.06518v1
 math_program,2026,10.1007/s10107-026-02409-2,Stochastic subgradient methods with guaranteed global stability in nonsmooth nonconvex optimization,2307.10053,True,tex_verified,parsed,False,
-math_program,2026,10.1007/s10107-026-02411-8,Carathéodory number of homogeneous convex cones,2511.17051,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-026-02411-8,Carathéodory number of homogeneous convex cones,2511.17051,True,tex_verified,parsed,True,2511.17051v2
 math_program,2026,10.1007/s10107-026-02412-7,Minimax-optimal Halpern iterations for Lipschitz maps,2601.15996,True,tex_verified,parsed,True,2601.15996v1
 math_program,2026,10.1007/s10107-026-02413-6,A Tight SDP Relaxation for the Cubic-Quartic Regularization Problem,2511.00168,True,tex_verified,parsed,True,2511.00168v2
 math_program,2026,10.1007/s10107-026-02414-5,H-invariance theory: a complete characterization of minimax optimal fixed-point algorithms,2511.14915,True,tex_verified,parsed,True,2511.14915v2
