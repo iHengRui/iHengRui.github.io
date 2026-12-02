@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1230,
+    "target_proofs_complete": 1234,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26898,6 +26898,95 @@
         "edges": 144
       },
       "url": "data/records/1811.01220v1.json"
+    },
+    {
+      "record_id": "2311.15346v2",
+      "paper": {
+        "title": "A Primal-Dual Extension of the Goemans--Williamson Algorithm for the Weighted Fractional Cut-Covering Problem",
+        "authors": [
+          "Nathan Benedetto Proença",
+          "Marcel K. de Carli Silva",
+          "Cristiane M. Sato",
+          "Levent Tunçel"
+        ],
+        "arxiv_id": "2311.15346",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02209-0",
+        "abstract_url": "https://arxiv.org/abs/2311.15346v2",
+        "pdf_url": "https://arxiv.org/pdf/2311.15346v2"
+      },
+      "counts": {
+        "nodes": 119,
+        "edges": 258
+      },
+      "url": "data/records/2311.15346v2.json"
+    },
+    {
+      "record_id": "1805.00298v1",
+      "paper": {
+        "title": "Existence of efficient and properly efficient solutions to problems of constrained vector optimization",
+        "authors": [
+          "Do Sang Kim",
+          "Boris S. Mordukhovich",
+          "Tien-Son Pham",
+          "Nguyen Van Tuyen"
+        ],
+        "arxiv_id": "1805.00298",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01532-y",
+        "abstract_url": "https://arxiv.org/abs/1805.00298v1",
+        "pdf_url": "https://arxiv.org/pdf/1805.00298v1"
+      },
+      "counts": {
+        "nodes": 51,
+        "edges": 132
+      },
+      "url": "data/records/1805.00298v1.json"
+    },
+    {
+      "record_id": "2509.22981v2",
+      "paper": {
+        "title": "MDP modeling for multi-stage stochastic programs",
+        "authors": [
+          "David P. Morton",
+          "Oscar Dowson",
+          "Bernardo K. Pagnoncelli"
+        ],
+        "arxiv_id": "2509.22981",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02368-8",
+        "abstract_url": "https://arxiv.org/abs/2509.22981v2",
+        "pdf_url": "https://arxiv.org/pdf/2509.22981v2"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 37
+      },
+      "url": "data/records/2509.22981v2.json"
+    },
+    {
+      "record_id": "2211.10234v4",
+      "paper": {
+        "title": "Iteration Complexity of Fixed-Step Methods by Nesterov and Polyak for Convex Quadratic Functions",
+        "authors": [
+          "Melinda Hagedorn",
+          "Florian Jarre"
+        ],
+        "arxiv_id": "2211.10234",
+        "version": "v4",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02261-w",
+        "abstract_url": "https://arxiv.org/abs/2211.10234v4",
+        "pdf_url": "https://arxiv.org/pdf/2211.10234v4"
+      },
+      "counts": {
+        "nodes": 49,
+        "edges": 103
+      },
+      "url": "data/records/2211.10234v4.json"
     }
   ]
 }
