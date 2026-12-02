@@ -163,11 +163,11 @@ jota,2023,10.1007/s10957-023-02296-z,A Prediction–Correction ADMM for Multista
 jota,2023,10.1007/s10957-023-02297-y,Unified Analysis of Stochastic Gradient Methods for Composite Convex and Smooth Optimization,2006.11573,True,tex_verified,parsed,True,2006.11573v1
 jota,2023,10.1007/s10957-023-02306-0,A Unifying Framework for Sparsity-Constrained Optimization,2104.13244,True,tex_verified,parsed,True,2104.13244v1
 jota,2023,10.1007/s10957-023-02320-2,Bregman-Golden Ratio Algorithms for Variational Inequalities,2208.05102,True,tex_verified,parsed,True,2208.05102v1
-jota,2023,10.1007/s10957-023-02330-0,Inertial Newton Algorithms Avoiding Strict Saddle Points,2111.04596,True,tex_verified,parsed,False,
+jota,2023,10.1007/s10957-023-02330-0,Inertial Newton Algorithms Avoiding Strict Saddle Points,2111.04596,True,tex_verified,parsed,True,2111.04596v2
 jota,2024,10.1007/s10957-022-02076-1,Computing Conjugate Barrier Information for Nonsymmetric Cones,2201.04121,True,tex_verified,parsed,False,
 jota,2024,10.1007/s10957-022-02105-z,Applications of Conic Programming in Non-smooth Mechanics,2202.00928,True,tex_verified,parsed,False,
 jota,2024,10.1007/s10957-022-02118-8,A Representation Theorem for the Lorentz Cone Automorphisms,2103.09989,True,tex_verified,parsed,True,2103.09989v1
-jota,2024,10.1007/s10957-023-02168-6,A Strengthened SDP Relaxation for Quadratic Optimization Over the Stiefel Manifold,2208.03125,True,tex_verified,parsed,False,
+jota,2024,10.1007/s10957-023-02168-6,A Strengthened SDP Relaxation for Quadratic Optimization Over the Stiefel Manifold,2208.03125,True,tex_verified,parsed,True,2208.03125v1
 jota,2024,10.1007/s10957-023-02199-z,On the Rate of Convergence of the Difference-of-Convex Algorithm (DCA),2109.13566,True,tex_verified,parsed,True,2109.13566v5
 jota,2024,10.1007/s10957-023-02261-w,Iteration Complexity of Fixed-Step Methods by Nesterov and Polyak for Convex Quadratic Functions,2211.10234,True,tex_verified,parsed,True,2211.10234v4
 jota,2024,10.1007/s10957-023-02319-9,Inexact Reduced Gradient Methods in Nonconvex Optimization,2204.01806,True,tex_verified,parsed,True,2204.01806v2
@@ -1365,7 +1365,7 @@ siopt,2024,10.1137/22m1515537,MIP Relaxations in Factorable Programming,2310.071
 siopt,2024,10.1137/22m1515689,A Correlatively Sparse Lagrange Multiplier Expression Relaxation for Polynomial Optimization,2208.03979,True,tex_verified,parsed,True,2208.03979v2
 siopt,2024,10.1137/22m151830x,Time Consistency for Multistage Stochastic Optimization Problems under Constraints in Expectation,2208.13522,True,tex_verified,parsed,True,2208.13522v1
 siopt,2024,10.1137/22m1519286,Using Taylor-Approximated Gradients to Improve the Frank–Wolfe Method for Empirical Risk Minimization,2208.13933,True,tex_verified,parsed,True,2208.13933v2
-siopt,2024,10.1137/22m1519444,Super-Universal Regularized Newton Method,2208.05888,True,tex_verified,parsed,False,
+siopt,2024,10.1137/22m1519444,Super-Universal Regularized Newton Method,2208.05888,True,tex_verified,parsed,True,2208.05888v1
 siopt,2024,10.1137/22m1520025,A Chain Rule for Strict Twice Epi-Differentiability and Its Applications,2209.01489,True,tex_verified,parsed,True,2209.01489v2
 siopt,2024,10.1137/22m1523509,Pragmatic Distributionally Robust Optimization for Simple Integer Recourse Models,2206.13250,True,tex_verified,parsed,True,2206.13250v1
 siopt,2024,10.1137/22m1523790,Shortest Paths in Graphs of Convex Sets,2101.11565,True,tex_verified,parsed,True,2101.11565v5

@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1262,
+    "target_proofs_complete": 1265,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27593,6 +27593,69 @@
         "edges": 51
       },
       "url": "data/records/2307.02941v2.json"
+    },
+    {
+      "record_id": "2111.04596v2",
+      "paper": {
+        "title": "Inertial Newton Algorithms Avoiding Strict Saddle Points",
+        "authors": [
+          "Camille Castera"
+        ],
+        "arxiv_id": "2111.04596",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02330-0",
+        "abstract_url": "https://arxiv.org/abs/2111.04596v2",
+        "pdf_url": "https://arxiv.org/pdf/2111.04596v2"
+      },
+      "counts": {
+        "nodes": 26,
+        "edges": 55
+      },
+      "url": "data/records/2111.04596v2.json"
+    },
+    {
+      "record_id": "2208.05888v1",
+      "paper": {
+        "title": "Super-Universal Regularized Newton Method",
+        "authors": [
+          "Nikita Doikov",
+          "Konstantin Mishchenko",
+          "Yurii Nesterov"
+        ],
+        "arxiv_id": "2208.05888",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1519444",
+        "abstract_url": "https://arxiv.org/abs/2208.05888v1",
+        "pdf_url": "https://arxiv.org/pdf/2208.05888v1"
+      },
+      "counts": {
+        "nodes": 69,
+        "edges": 138
+      },
+      "url": "data/records/2208.05888v1.json"
+    },
+    {
+      "record_id": "2208.03125v1",
+      "paper": {
+        "title": "A Strengthened SDP Relaxation for Quadratic Optimization Over the Stiefel Manifold",
+        "authors": [
+          "Samuel Burer",
+          "Kyungchan Park"
+        ],
+        "arxiv_id": "2208.03125",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02168-6",
+        "abstract_url": "https://arxiv.org/abs/2208.03125v1",
+        "pdf_url": "https://arxiv.org/pdf/2208.03125v1"
+      },
+      "counts": {
+        "nodes": 9,
+        "edges": 10
+      },
+      "url": "data/records/2208.03125v1.json"
     }
   ]
 }
