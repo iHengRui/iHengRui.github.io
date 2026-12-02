@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1083,
+    "target_proofs_complete": 1118,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -23710,6 +23710,763 @@
         "edges": 34
       },
       "url": "data/records/2203.07305v5.json"
+    },
+    {
+      "record_id": "2205.09040v1",
+      "paper": {
+        "title": "Strongly nonexpansive mappings revisited: uniform monotonicity and operator splitting",
+        "authors": [
+          "Leon Liu",
+          "Walaa M. Moursi",
+          "Jon Vanderwerff"
+        ],
+        "arxiv_id": "2205.09040",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1501696",
+        "abstract_url": "https://arxiv.org/abs/2205.09040v1",
+        "pdf_url": "https://arxiv.org/pdf/2205.09040v1"
+      },
+      "counts": {
+        "nodes": 51,
+        "edges": 88
+      },
+      "url": "data/records/2205.09040v1.json"
+    },
+    {
+      "record_id": "2203.09703v1",
+      "paper": {
+        "title": "Cutting plane algorithms for nonlinear binary optimization",
+        "authors": [
+          "Hoa T. Bui",
+          "Qun Lin",
+          "Ryan Loxton"
+        ],
+        "arxiv_id": "2203.09703",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1592493",
+        "abstract_url": "https://arxiv.org/abs/2203.09703v1",
+        "pdf_url": "https://arxiv.org/pdf/2203.09703v1"
+      },
+      "counts": {
+        "nodes": 24,
+        "edges": 39
+      },
+      "url": "data/records/2203.09703v1.json"
+    },
+    {
+      "record_id": "2407.13234v3",
+      "paper": {
+        "title": "Concrete convergence rates for common fixed point problems under Karamata regularity",
+        "authors": [
+          "Tianxiang Liu",
+          "Bruno F. Lourenço"
+        ],
+        "arxiv_id": "2407.13234",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02332-6",
+        "abstract_url": "https://arxiv.org/abs/2407.13234v3",
+        "pdf_url": "https://arxiv.org/pdf/2407.13234v3"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 105
+      },
+      "url": "data/records/2407.13234v3.json"
+    },
+    {
+      "record_id": "1803.08661v1",
+      "paper": {
+        "title": "Bayesian Optimization with Expensive Integrands",
+        "authors": [
+          "Saul Toscano-Palmerin",
+          "Peter I. Frazier"
+        ],
+        "arxiv_id": "1803.08661",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1303125",
+        "abstract_url": "https://arxiv.org/abs/1803.08661v1",
+        "pdf_url": "https://arxiv.org/pdf/1803.08661v1"
+      },
+      "counts": {
+        "nodes": 72,
+        "edges": 156
+      },
+      "url": "data/records/1803.08661v1.json"
+    },
+    {
+      "record_id": "2211.05205v2",
+      "paper": {
+        "title": "Maximum Entropy on the Mean and the Cramér Rate Function in Statistical Estimation and Inverse Problems: Properties, Models, and Algorithms",
+        "authors": [
+          "Yakov Vaisbourd",
+          "Rustum Choksi",
+          "Ariel Goodwin",
+          "Tim Hoheisel",
+          "Carola-Bibiane Schönlieb"
+        ],
+        "arxiv_id": "2211.05205",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02189-7",
+        "abstract_url": "https://arxiv.org/abs/2211.05205v2",
+        "pdf_url": "https://arxiv.org/pdf/2211.05205v2"
+      },
+      "counts": {
+        "nodes": 65,
+        "edges": 122
+      },
+      "url": "data/records/2211.05205v2.json"
+    },
+    {
+      "record_id": "2110.11496v2",
+      "paper": {
+        "title": "A Preconditioned Iterative Interior Point Approach to the Conic Bundle Subproblem",
+        "authors": [
+          "Christoph Helmberg"
+        ],
+        "arxiv_id": "2110.11496",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01986-w",
+        "abstract_url": "https://arxiv.org/abs/2110.11496v2",
+        "pdf_url": "https://arxiv.org/pdf/2110.11496v2"
+      },
+      "counts": {
+        "nodes": 37,
+        "edges": 62
+      },
+      "url": "data/records/2110.11496v2.json"
+    },
+    {
+      "record_id": "2307.08245v1",
+      "paper": {
+        "title": "Convex Bi-Level Optimization Problems with Non-smooth Outer Objective Function",
+        "authors": [
+          "Roey Merchav",
+          "Shoham Sabach"
+        ],
+        "arxiv_id": "2307.08245",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1533608",
+        "abstract_url": "https://arxiv.org/abs/2307.08245v1",
+        "pdf_url": "https://arxiv.org/pdf/2307.08245v1"
+      },
+      "counts": {
+        "nodes": 77,
+        "edges": 185
+      },
+      "url": "data/records/2307.08245v1.json"
+    },
+    {
+      "record_id": "2204.02364v4",
+      "paper": {
+        "title": "A New Complexity Metric for Nonconvex Rank-one Generalized Matrix Completion",
+        "authors": [
+          "Haixiang Zhang",
+          "Baturalp Yalcin",
+          "Javad Lavaei",
+          "Somayeh Sojoudi"
+        ],
+        "arxiv_id": "2204.02364",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02008-5",
+        "abstract_url": "https://arxiv.org/abs/2204.02364v4",
+        "pdf_url": "https://arxiv.org/pdf/2204.02364v4"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 61
+      },
+      "url": "data/records/2204.02364v4.json"
+    },
+    {
+      "record_id": "2202.06950v2",
+      "paper": {
+        "title": "Sion's Minimax Theorem in Geodesic Metric Spaces and a Riemannian Extragradient Algorithm",
+        "authors": [
+          "Peiyuan Zhang",
+          "Jingzhao Zhang",
+          "Suvrit Sra"
+        ],
+        "arxiv_id": "2202.06950",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1505475",
+        "abstract_url": "https://arxiv.org/abs/2202.06950v2",
+        "pdf_url": "https://arxiv.org/pdf/2202.06950v2"
+      },
+      "counts": {
+        "nodes": 54,
+        "edges": 90
+      },
+      "url": "data/records/2202.06950v2.json"
+    },
+    {
+      "record_id": "2104.08406v3",
+      "paper": {
+        "title": "Complexity guarantees for an implicit smoothing-enabled method for stochastic MPECs",
+        "authors": [
+          "Shisheng Cui",
+          "Uday V. Shanbhag",
+          "Farzad Yousefian"
+        ],
+        "arxiv_id": "2104.08406",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01893-6",
+        "abstract_url": "https://arxiv.org/abs/2104.08406v3",
+        "pdf_url": "https://arxiv.org/pdf/2104.08406v3"
+      },
+      "counts": {
+        "nodes": 63,
+        "edges": 133
+      },
+      "url": "data/records/2104.08406v3.json"
+    },
+    {
+      "record_id": "2602.00544v2",
+      "paper": {
+        "title": "Extending Meshulam's result on the boundedness of orbits of relaxed projections onto affine subspaces from finite to infinite-dimensional Hilbert spaces",
+        "authors": [
+          "Heinz H. Bauschke",
+          "Tran Thanh Tung"
+        ],
+        "arxiv_id": "2602.00544",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/26m1846826",
+        "abstract_url": "https://arxiv.org/abs/2602.00544v2",
+        "pdf_url": "https://arxiv.org/pdf/2602.00544v2"
+      },
+      "counts": {
+        "nodes": 84,
+        "edges": 175
+      },
+      "url": "data/records/2602.00544v2.json"
+    },
+    {
+      "record_id": "2207.03512v5",
+      "paper": {
+        "title": "The effect of smooth parametrizations on nonconvex optimization landscapes",
+        "authors": [
+          "Eitan Levin",
+          "Joe Kileel",
+          "Nicolas Boumal"
+        ],
+        "arxiv_id": "2207.03512",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02058-3",
+        "abstract_url": "https://arxiv.org/abs/2207.03512v5",
+        "pdf_url": "https://arxiv.org/pdf/2207.03512v5"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 104
+      },
+      "url": "data/records/2207.03512v5.json"
+    },
+    {
+      "record_id": "2203.14368v2",
+      "paper": {
+        "title": "Random coordinate descent methods for nonseparable composite optimization",
+        "authors": [
+          "Flavia Chorobura",
+          "Ion Necoara"
+        ],
+        "arxiv_id": "2203.14368",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m148700x",
+        "abstract_url": "https://arxiv.org/abs/2203.14368v2",
+        "pdf_url": "https://arxiv.org/pdf/2203.14368v2"
+      },
+      "counts": {
+        "nodes": 105,
+        "edges": 236
+      },
+      "url": "data/records/2203.14368v2.json"
+    },
+    {
+      "record_id": "2209.01489v2",
+      "paper": {
+        "title": "A Chain Rule for Strict Twice Epi-Differentiability and its Applications",
+        "authors": [
+          "N. T. V. Hang",
+          "M. E. Sarabi"
+        ],
+        "arxiv_id": "2209.01489",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1520025",
+        "abstract_url": "https://arxiv.org/abs/2209.01489v2",
+        "pdf_url": "https://arxiv.org/pdf/2209.01489v2"
+      },
+      "counts": {
+        "nodes": 81,
+        "edges": 177
+      },
+      "url": "data/records/2209.01489v2.json"
+    },
+    {
+      "record_id": "2206.13269v3",
+      "paper": {
+        "title": "Wasserstein Distributionally Robust Estimation in High Dimensions: Performance Analysis and Optimal Hyperparameter Tuning",
+        "authors": [
+          "Liviu Aolaritei",
+          "Soroosh Shafiee",
+          "Florian Dörfler"
+        ],
+        "arxiv_id": "2206.13269",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02281-6",
+        "abstract_url": "https://arxiv.org/abs/2206.13269v3",
+        "pdf_url": "https://arxiv.org/pdf/2206.13269v3"
+      },
+      "counts": {
+        "nodes": 109,
+        "edges": 276
+      },
+      "url": "data/records/2206.13269v3.json"
+    },
+    {
+      "record_id": "1909.06221v1",
+      "paper": {
+        "title": "A proximal average for prox-bounded functions",
+        "authors": [
+          "Jiawei Chen",
+          "Xianfu Wang",
+          "Chayne Planiden"
+        ],
+        "arxiv_id": "1909.06221",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1287419",
+        "abstract_url": "https://arxiv.org/abs/1909.06221v1",
+        "pdf_url": "https://arxiv.org/pdf/1909.06221v1"
+      },
+      "counts": {
+        "nodes": 63,
+        "edges": 136
+      },
+      "url": "data/records/1909.06221v1.json"
+    },
+    {
+      "record_id": "1902.09788v4",
+      "paper": {
+        "title": "Scaled Relative Graph: Nonexpansive operators via 2D Euclidean Geometry",
+        "authors": [
+          "Ernest K. Ryu",
+          "Robert Hannah",
+          "Wotao Yin"
+        ],
+        "arxiv_id": "1902.09788",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01639-w",
+        "abstract_url": "https://arxiv.org/abs/1902.09788v4",
+        "pdf_url": "https://arxiv.org/pdf/1902.09788v4"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 75
+      },
+      "url": "data/records/1902.09788v4.json"
+    },
+    {
+      "record_id": "2306.09694v2",
+      "paper": {
+        "title": "Linear convergence of forward-backward accelerated algorithms without knowledge of the modulus of strong convexity",
+        "authors": [
+          "Bowen Li",
+          "Bin Shi",
+          "Ya-xiang Yuan"
+        ],
+        "arxiv_id": "2306.09694",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m158111x",
+        "abstract_url": "https://arxiv.org/abs/2306.09694v2",
+        "pdf_url": "https://arxiv.org/pdf/2306.09694v2"
+      },
+      "counts": {
+        "nodes": 29,
+        "edges": 62
+      },
+      "url": "data/records/2306.09694v2.json"
+    },
+    {
+      "record_id": "1911.06199v1",
+      "paper": {
+        "title": "Facets, weak facets, and extreme functions of the Gomory-Johnson infinite group problem",
+        "authors": [
+          "Matthias Köppe",
+          "Yuan Zhou"
+        ],
+        "arxiv_id": "1911.06199",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01477-2",
+        "abstract_url": "https://arxiv.org/abs/1911.06199v1",
+        "pdf_url": "https://arxiv.org/pdf/1911.06199v1"
+      },
+      "counts": {
+        "nodes": 54,
+        "edges": 104
+      },
+      "url": "data/records/1911.06199v1.json"
+    },
+    {
+      "record_id": "2403.02912v2",
+      "paper": {
+        "title": "Mirror Descent Algorithms with Nearly Dimension-Independent Rates for Differentially-Private Stochastic Saddle-Point Problems",
+        "authors": [
+          "Tomás González",
+          "Cristóbal Guzmán",
+          "Courtney Paquette"
+        ],
+        "arxiv_id": "2403.02912",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1697268",
+        "abstract_url": "https://arxiv.org/abs/2403.02912v2",
+        "pdf_url": "https://arxiv.org/pdf/2403.02912v2"
+      },
+      "counts": {
+        "nodes": 55,
+        "edges": 93
+      },
+      "url": "data/records/2403.02912v2.json"
+    },
+    {
+      "record_id": "2004.01173v1",
+      "paper": {
+        "title": "Subdifferential of the supremum function: Moving back and forth between continuous and non-continuous settings",
+        "authors": [
+          "Rafael Correa",
+          "Abderrahim Hantoute",
+          "Marco Antonio López"
+        ],
+        "arxiv_id": "2004.01173",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01592-0",
+        "abstract_url": "https://arxiv.org/abs/2004.01173v1",
+        "pdf_url": "https://arxiv.org/pdf/2004.01173v1"
+      },
+      "counts": {
+        "nodes": 86,
+        "edges": 189
+      },
+      "url": "data/records/2004.01173v1.json"
+    },
+    {
+      "record_id": "2004.02345v2",
+      "paper": {
+        "title": "Generalized Newton Algorithms for Tilt-Stable Minimizers in Nonsmooth Optimization",
+        "authors": [
+          "Boris Mordukhovich",
+          "Ebrahim Sarabi"
+        ],
+        "arxiv_id": "2004.02345",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1329937",
+        "abstract_url": "https://arxiv.org/abs/2004.02345v2",
+        "pdf_url": "https://arxiv.org/pdf/2004.02345v2"
+      },
+      "counts": {
+        "nodes": 59,
+        "edges": 116
+      },
+      "url": "data/records/2004.02345v2.json"
+    },
+    {
+      "record_id": "2302.14219v1",
+      "paper": {
+        "title": "Approximating Tensor Norms via Sphere Covering: Bridging the Gap Between Primal and Dual",
+        "authors": [
+          "Simai He",
+          "Haodong Hu",
+          "Bo Jiang",
+          "Zhening Li"
+        ],
+        "arxiv_id": "2302.14219",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1482391",
+        "abstract_url": "https://arxiv.org/abs/2302.14219v1",
+        "pdf_url": "https://arxiv.org/pdf/2302.14219v1"
+      },
+      "counts": {
+        "nodes": 24,
+        "edges": 46
+      },
+      "url": "data/records/2302.14219v1.json"
+    },
+    {
+      "record_id": "1912.01467v2",
+      "paper": {
+        "title": "Linear Convergence of Frank-Wolfe for Rank-One Matrix Recovery Without Strong Convexity",
+        "authors": [
+          "Dan Garber"
+        ],
+        "arxiv_id": "1912.01467",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01821-8",
+        "abstract_url": "https://arxiv.org/abs/1912.01467v2",
+        "pdf_url": "https://arxiv.org/pdf/1912.01467v2"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 69
+      },
+      "url": "data/records/1912.01467v2.json"
+    },
+    {
+      "record_id": "1906.08922v2",
+      "paper": {
+        "title": "Several classes of stationary points for rank regularized minimization problems",
+        "authors": [
+          "Yulan Liu",
+          "Shaohua Pan"
+        ],
+        "arxiv_id": "1906.08922",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1270987",
+        "abstract_url": "https://arxiv.org/abs/1906.08922v2",
+        "pdf_url": "https://arxiv.org/pdf/1906.08922v2"
+      },
+      "counts": {
+        "nodes": 26,
+        "edges": 45
+      },
+      "url": "data/records/1906.08922v2.json"
+    },
+    {
+      "record_id": "2410.23874v1",
+      "paper": {
+        "title": "Optimization over convex polyhedra via Hadamard parametrizations",
+        "authors": [
+          "Tianyun Tang",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "2410.23874",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02172-2",
+        "abstract_url": "https://arxiv.org/abs/2410.23874v1",
+        "pdf_url": "https://arxiv.org/pdf/2410.23874v1"
+      },
+      "counts": {
+        "nodes": 52,
+        "edges": 114
+      },
+      "url": "data/records/2410.23874v1.json"
+    },
+    {
+      "record_id": "2012.03503v6",
+      "paper": {
+        "title": "Block majorization-minimization with diminishing radius for constrained nonsmooth nonconvex optimization",
+        "authors": [
+          "Hanbaek Lyu",
+          "Yuchen Li"
+        ],
+        "arxiv_id": "2012.03503",
+        "version": "v6",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1604515",
+        "abstract_url": "https://arxiv.org/abs/2012.03503v6",
+        "pdf_url": "https://arxiv.org/pdf/2012.03503v6"
+      },
+      "counts": {
+        "nodes": 91,
+        "edges": 244
+      },
+      "url": "data/records/2012.03503v6.json"
+    },
+    {
+      "record_id": "1606.00269v7",
+      "paper": {
+        "title": "New Analysis of Linear Convergence of Gradient-type Methods via Unifying Error Bound Conditions",
+        "authors": [
+          "Hui Zhang"
+        ],
+        "arxiv_id": "1606.00269",
+        "version": "v7",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-018-01360-1",
+        "abstract_url": "https://arxiv.org/abs/1606.00269v7",
+        "pdf_url": "https://arxiv.org/pdf/1606.00269v7"
+      },
+      "counts": {
+        "nodes": 20,
+        "edges": 41
+      },
+      "url": "data/records/1606.00269v7.json"
+    },
+    {
+      "record_id": "1912.13078v4",
+      "paper": {
+        "title": "On sample average approximation for two-stage stochastic programs without relatively complete recourse",
+        "authors": [
+          "Rui Chen",
+          "James Luedtke"
+        ],
+        "arxiv_id": "1912.13078",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01753-9",
+        "abstract_url": "https://arxiv.org/abs/1912.13078v4",
+        "pdf_url": "https://arxiv.org/pdf/1912.13078v4"
+      },
+      "counts": {
+        "nodes": 27,
+        "edges": 55
+      },
+      "url": "data/records/1912.13078v4.json"
+    },
+    {
+      "record_id": "2203.02204v1",
+      "paper": {
+        "title": "Sharper Bounds for Proximal Gradient Algorithms with Errors",
+        "authors": [
+          "Anis Hamadouche",
+          "Yun Wu",
+          "Andrew M. Wallace",
+          "Joao F. C. Mota"
+        ],
+        "arxiv_id": "2203.02204",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1480161",
+        "abstract_url": "https://arxiv.org/abs/2203.02204v1",
+        "pdf_url": "https://arxiv.org/pdf/2203.02204v1"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 86
+      },
+      "url": "data/records/2203.02204v1.json"
+    },
+    {
+      "record_id": "2502.10336v1",
+      "paper": {
+        "title": "Euclidean distance degree in manifold optimization",
+        "authors": [
+          "Zehua Lai",
+          "Lek-Heng Lim",
+          "Ke Ye"
+        ],
+        "arxiv_id": "2502.10336",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/25m1735032",
+        "abstract_url": "https://arxiv.org/abs/2502.10336v1",
+        "pdf_url": "https://arxiv.org/pdf/2502.10336v1"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 40
+      },
+      "url": "data/records/2502.10336v1.json"
+    },
+    {
+      "record_id": "2007.00950v1",
+      "paper": {
+        "title": "Distance-sparsity transference for vertices of corner polyhedra",
+        "authors": [
+          "Iskander Aliev",
+          "Marcel Celaya",
+          "Martin Henk",
+          "Aled Williams"
+        ],
+        "arxiv_id": "2007.00950",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1353228",
+        "abstract_url": "https://arxiv.org/abs/2007.00950v1",
+        "pdf_url": "https://arxiv.org/pdf/2007.00950v1"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 70
+      },
+      "url": "data/records/2007.00950v1.json"
+    },
+    {
+      "record_id": "1807.04428v2",
+      "paper": {
+        "title": "Convergence Rate of Block-Coordinate Maximization Burer-Monteiro Method for Solving Large SDPs",
+        "authors": [
+          "Murat A. Erdogdu",
+          "Asuman Ozdaglar",
+          "Pablo A. Parrilo",
+          "Nuri Denizcan Vanli"
+        ],
+        "arxiv_id": "1807.04428",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01686-3",
+        "abstract_url": "https://arxiv.org/abs/1807.04428v2",
+        "pdf_url": "https://arxiv.org/pdf/1807.04428v2"
+      },
+      "counts": {
+        "nodes": 37,
+        "edges": 79
+      },
+      "url": "data/records/1807.04428v2.json"
+    },
+    {
+      "record_id": "2004.02188v2",
+      "paper": {
+        "title": "Openness, Holder metric regularity and Holder continuity properties of semialgebraic set-valued maps",
+        "authors": [
+          "Jae Hyoung Lee",
+          "Tien-Son Pham"
+        ],
+        "arxiv_id": "2004.02188",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1331901",
+        "abstract_url": "https://arxiv.org/abs/2004.02188v2",
+        "pdf_url": "https://arxiv.org/pdf/2004.02188v2"
+      },
+      "counts": {
+        "nodes": 40,
+        "edges": 91
+      },
+      "url": "data/records/2004.02188v2.json"
+    },
+    {
+      "record_id": "1810.00353v1",
+      "paper": {
+        "title": "Primal-dual path following method for nonlinear semi-infinite programs with semi-definite constraints",
+        "authors": [
+          "Takayuki Okuno",
+          "Masao Fukushima"
+        ],
+        "arxiv_id": "1810.00353",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01827-2",
+        "abstract_url": "https://arxiv.org/abs/1810.00353v1",
+        "pdf_url": "https://arxiv.org/pdf/1810.00353v1"
+      },
+      "counts": {
+        "nodes": 39,
+        "edges": 70
+      },
+      "url": "data/records/1810.00353v1.json"
     }
   ]
 }
