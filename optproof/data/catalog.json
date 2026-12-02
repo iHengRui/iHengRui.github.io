@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1244,
+    "target_proofs_complete": 1247,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27202,6 +27202,74 @@
         "edges": 177
       },
       "url": "data/records/2003.07606v5.json"
+    },
+    {
+      "record_id": "2601.16683v3",
+      "paper": {
+        "title": "Projected Gradient Methods with Momentum",
+        "authors": [
+          "Matteo Lapucci",
+          "Giampaolo Liuzzi",
+          "Stefano Lucidi",
+          "Marco Sciandrone",
+          "Diego Scuppa"
+        ],
+        "arxiv_id": "2601.16683",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03054-7",
+        "abstract_url": "https://arxiv.org/abs/2601.16683v3",
+        "pdf_url": "https://arxiv.org/pdf/2601.16683v3"
+      },
+      "counts": {
+        "nodes": 88,
+        "edges": 179
+      },
+      "url": "data/records/2601.16683v3.json"
+    },
+    {
+      "record_id": "2305.15704v5",
+      "paper": {
+        "title": "Computer-Assisted Design of Accelerated Composite Optimization Methods: OptISTA",
+        "authors": [
+          "Uijeong Jang",
+          "Shuvomoy Das Gupta",
+          "Ernest K. Ryu"
+        ],
+        "arxiv_id": "2305.15704",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02258-5",
+        "abstract_url": "https://arxiv.org/abs/2305.15704v5",
+        "pdf_url": "https://arxiv.org/pdf/2305.15704v5"
+      },
+      "counts": {
+        "nodes": 147,
+        "edges": 311
+      },
+      "url": "data/records/2305.15704v5.json"
+    },
+    {
+      "record_id": "2201.05756v3",
+      "paper": {
+        "title": "Block Policy Mirror Descent",
+        "authors": [
+          "Guanghui Lan",
+          "Yan Li",
+          "Tuo Zhao"
+        ],
+        "arxiv_id": "2201.05756",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1480409",
+        "abstract_url": "https://arxiv.org/abs/2201.05756v3",
+        "pdf_url": "https://arxiv.org/pdf/2201.05756v3"
+      },
+      "counts": {
+        "nodes": 38,
+        "edges": 66
+      },
+      "url": "data/records/2201.05756v3.json"
     }
   ]
 }

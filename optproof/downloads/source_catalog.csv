@@ -399,7 +399,7 @@ jota,2026,10.1007/s10957-026-03042-x,A partitioned optimization framework for st
 jota,2026,10.1007/s10957-026-03044-9,Magnetization Control Problem for the 2D and 3D Evolutionary Landau-Lifshitz-Bloch Equation,2503.09266,True,tex_verified,parsed,True,2503.09266v1
 jota,2026,10.1007/s10957-026-03047-6,On Fundamental Properties of High-Order Forward-Backward Envelope,2511.10421,True,tex_verified,parsed,True,2511.10421v2
 jota,2026,10.1007/s10957-026-03050-x,The Golden Ratio Proximal ADMM with Norm Independent Step-Sizes for Separable Convex Optimization,2510.05779,True,tex_verified,parsed,True,2510.05779v3
-jota,2026,10.1007/s10957-026-03054-7,Projected Gradient Methods with Momentum,2601.16683,True,tex_verified,parsed,False,
+jota,2026,10.1007/s10957-026-03054-7,Projected Gradient Methods with Momentum,2601.16683,True,tex_verified,parsed,True,2601.16683v3
 jota,2026,10.1007/s10957-026-03055-6,Existence of Solutions for Non-monotone Variational Inequalities and Implications for Games,2512.16141,True,tex_verified,parsed,True,2512.16141v2
 jota,2026,10.1007/s10957-026-03059-2,Sharp Bounds in Perturbed Smooth Optimization,2505.02002,True,tex_verified,parsed,True,2505.02002v2
 jota,2026,10.1007/s10957-026-03065-4,Convergence Analysis of the ProbAbilistic Gradient Estimator Algorithm for Weakly Convex Finite-Sum Optimization,2509.00737,True,tex_verified,parsed,True,2509.00737v3
@@ -943,7 +943,7 @@ math_program,2026,10.1007/s10107-025-02250-z,A simple uniformly optimal method w
 math_program,2026,10.1007/s10107-025-02251-y,A hierarchy of eigencomputations for polynomial optimization on the sphere,2310.17827,True,tex_verified,parsed,False,
 math_program,2026,10.1007/s10107-025-02252-x,On covering Euclidean space with Q-arrangements of cones,2203.12333,True,tex_verified,parsed,True,2203.12333v3
 math_program,2026,10.1007/s10107-025-02256-7,Non-asymptotic global convergence rates of BFGS with exact line search,2404.01267,True,tex_verified,parsed,True,2404.01267v2
-math_program,2026,10.1007/s10107-025-02258-5,Computer-assisted design of accelerated composite optimization methods: OptISTA,2305.15704,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-025-02258-5,Computer-assisted design of accelerated composite optimization methods: OptISTA,2305.15704,True,tex_verified,parsed,True,2305.15704v5
 math_program,2026,10.1007/s10107-025-02259-4,Learning and decision-making with data : optimal formulations and phase transitions,2109.06911,True,tex_verified,parsed,False,
 math_program,2026,10.1007/s10107-025-02261-w,Verification of first-order methods for parametric quadratic optimization,2403.03331,True,tex_verified,parsed,True,2403.03331v2
 math_program,2026,10.1007/s10107-025-02262-9,Lipschitz minimization and the Goldstein modulus,2405.12655,True,tex_verified,parsed,True,2405.12655v1
@@ -1299,7 +1299,7 @@ siopt,2023,10.1137/22m147579x,The Bipartite Boolean Quadric Polytope with Multip
 siopt,2023,10.1137/22m147863x,Normal Cones Intersection Rule and Optimality Analysis for Low-Rank Matrix Optimization with Affine Manifolds,2202.08464,True,tex_verified,parsed,True,2202.08464v1
 siopt,2023,10.1137/22m1479178,Subgradient Sampling for Nonsmooth Nonconvex Minimization,2202.13744,True,tex_verified,parsed,True,2202.13744v5
 siopt,2023,10.1137/22m1479531,Certifying the Absence of Spurious Local Minima at Infinity,2303.03536,True,tex_verified,parsed,True,2303.03536v2
-siopt,2023,10.1137/22m1480409,Block Policy Mirror Descent,2201.05756,True,tex_verified,parsed,False,
+siopt,2023,10.1137/22m1480409,Block Policy Mirror Descent,2201.05756,True,tex_verified,parsed,True,2201.05756v3
 siopt,2023,10.1137/22m1480872,Adaptive Third-Order Methods for Composite Convex Optimization,2202.12730,True,tex_verified,parsed,True,2202.12730v1
 siopt,2023,10.1137/22m1482044,Discrete Optimal Transport with Independent Marginals is #P-Hard,2203.01161,True,tex_verified,parsed,True,2203.01161v2
 siopt,2023,10.1137/22m1482391,Approximating Tensor Norms via Sphere Covering: Bridging the Gap between Primal and Dual,2302.14219,True,tex_verified,parsed,True,2302.14219v1
