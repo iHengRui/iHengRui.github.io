@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1211,
+    "target_proofs_complete": 1219,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26485,6 +26485,178 @@
         "edges": 225
       },
       "url": "data/records/2007.09616v2.json"
+    },
+    {
+      "record_id": "1903.03579v3",
+      "paper": {
+        "title": "Complexity of packing common bases in matroids",
+        "authors": [
+          "Kristóf Bérczi",
+          "Tamás Schwarcz"
+        ],
+        "arxiv_id": "1903.03579",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01497-y",
+        "abstract_url": "https://arxiv.org/abs/1903.03579v3",
+        "pdf_url": "https://arxiv.org/pdf/1903.03579v3"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 87
+      },
+      "url": "data/records/1903.03579v3.json"
+    },
+    {
+      "record_id": "2207.14755v3",
+      "paper": {
+        "title": "Sample Size Estimates for Risk-Neutral Semilinear PDE-Constrained Optimization",
+        "authors": [
+          "Johannes Milz",
+          "Michael Ulbrich"
+        ],
+        "arxiv_id": "2207.14755",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1512636",
+        "abstract_url": "https://arxiv.org/abs/2207.14755v3",
+        "pdf_url": "https://arxiv.org/pdf/2207.14755v3"
+      },
+      "counts": {
+        "nodes": 142,
+        "edges": 349
+      },
+      "url": "data/records/2207.14755v3.json"
+    },
+    {
+      "record_id": "2102.10312v2",
+      "paper": {
+        "title": "Bregman Finito/MISO for nonconvex regularized finite sum minimization without Lipschitz gradient continuity",
+        "authors": [
+          "Puya Latafat",
+          "Andreas Themelis",
+          "Masoud Ahookhosh",
+          "Panagiotis Patrinos"
+        ],
+        "arxiv_id": "2102.10312",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m140376x",
+        "abstract_url": "https://arxiv.org/abs/2102.10312v2",
+        "pdf_url": "https://arxiv.org/pdf/2102.10312v2"
+      },
+      "counts": {
+        "nodes": 96,
+        "edges": 233
+      },
+      "url": "data/records/2102.10312v2.json"
+    },
+    {
+      "record_id": "2206.13250v1",
+      "paper": {
+        "title": "Pragmatic distributionally robust optimization for simple integer recourse models",
+        "authors": [
+          "E. Ruben van Beesten",
+          "Ward Romeijnders",
+          "David P. Morton"
+        ],
+        "arxiv_id": "2206.13250",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1523509",
+        "abstract_url": "https://arxiv.org/abs/2206.13250v1",
+        "pdf_url": "https://arxiv.org/pdf/2206.13250v1"
+      },
+      "counts": {
+        "nodes": 56,
+        "edges": 75
+      },
+      "url": "data/records/2206.13250v1.json"
+    },
+    {
+      "record_id": "2211.05185v2",
+      "paper": {
+        "title": "A characterization of maximal homogeneous-quadratic-free sets",
+        "authors": [
+          "Gonzalo Muñoz",
+          "Joseph Paat",
+          "Felipe Serrano"
+        ],
+        "arxiv_id": "2211.05185",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02092-1",
+        "abstract_url": "https://arxiv.org/abs/2211.05185v2",
+        "pdf_url": "https://arxiv.org/pdf/2211.05185v2"
+      },
+      "counts": {
+        "nodes": 71,
+        "edges": 138
+      },
+      "url": "data/records/2211.05185v2.json"
+    },
+    {
+      "record_id": "2506.08374v1",
+      "paper": {
+        "title": "Composite Optimization with Indicator Functions: Stationary Duality and a Semismooth Newton Method",
+        "authors": [
+          "Penghe Zhang",
+          "Naihua Xiu",
+          "Houduo Qi"
+        ],
+        "arxiv_id": "2506.08374",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02266-5",
+        "abstract_url": "https://arxiv.org/abs/2506.08374v1",
+        "pdf_url": "https://arxiv.org/pdf/2506.08374v1"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 139
+      },
+      "url": "data/records/2506.08374v1.json"
+    },
+    {
+      "record_id": "2201.05250v2",
+      "paper": {
+        "title": "Consistent Approximations in Composite Optimization",
+        "authors": [
+          "Johannes O. Royset"
+        ],
+        "arxiv_id": "2201.05250",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01909-1",
+        "abstract_url": "https://arxiv.org/abs/2201.05250v2",
+        "pdf_url": "https://arxiv.org/pdf/2201.05250v2"
+      },
+      "counts": {
+        "nodes": 43,
+        "edges": 105
+      },
+      "url": "data/records/2201.05250v2.json"
+    },
+    {
+      "record_id": "2110.10269v4",
+      "paper": {
+        "title": "Performance Bounds for PDE-Constrained Optimization under Uncertainty",
+        "authors": [
+          "Peng Chen",
+          "Johannes O. Royset"
+        ],
+        "arxiv_id": "2110.10269",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1457916",
+        "abstract_url": "https://arxiv.org/abs/2110.10269v4",
+        "pdf_url": "https://arxiv.org/pdf/2110.10269v4"
+      },
+      "counts": {
+        "nodes": 69,
+        "edges": 156
+      },
+      "url": "data/records/2110.10269v4.json"
     }
   ]
 }
