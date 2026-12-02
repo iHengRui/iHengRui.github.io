@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1118,
+    "target_proofs_complete": 1153,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -24467,6 +24467,761 @@
         "edges": 70
       },
       "url": "data/records/1810.00353v1.json"
+    },
+    {
+      "record_id": "2505.18580v4",
+      "paper": {
+        "title": "Convergence rates for polynomial optimization on set products",
+        "authors": [
+          "Victor Magron"
+        ],
+        "arxiv_id": "2505.18580",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/25m1773416",
+        "abstract_url": "https://arxiv.org/abs/2505.18580v4",
+        "pdf_url": "https://arxiv.org/pdf/2505.18580v4"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 76
+      },
+      "url": "data/records/2505.18580v4.json"
+    },
+    {
+      "record_id": "2002.00657v3",
+      "paper": {
+        "title": "Greedy Quasi-Newton Methods with Explicit Superlinear Convergence",
+        "authors": [
+          "Anton Rodomanov",
+          "Yurii Nesterov"
+        ],
+        "arxiv_id": "2002.00657",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1320651",
+        "abstract_url": "https://arxiv.org/abs/2002.00657v3",
+        "pdf_url": "https://arxiv.org/pdf/2002.00657v3"
+      },
+      "counts": {
+        "nodes": 82,
+        "edges": 189
+      },
+      "url": "data/records/2002.00657v3.json"
+    },
+    {
+      "record_id": "2402.13227v3",
+      "paper": {
+        "title": "Online Matching on $3$-Uniform Hypergraphs",
+        "authors": [
+          "Sander Borst",
+          "Danish Kashaev",
+          "Zhuan Khye Koh"
+        ],
+        "arxiv_id": "2402.13227",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02360-2",
+        "abstract_url": "https://arxiv.org/abs/2402.13227v3",
+        "pdf_url": "https://arxiv.org/pdf/2402.13227v3"
+      },
+      "counts": {
+        "nodes": 105,
+        "edges": 210
+      },
+      "url": "data/records/2402.13227v3.json"
+    },
+    {
+      "record_id": "1903.10803v3",
+      "paper": {
+        "title": "Convergence of proximal solutions for evolution inclusions with time-dependent maximal monotone operators",
+        "authors": [
+          "Kanat Camlibel",
+          "Luigi Iannelli",
+          "Aneel Tanwani"
+        ],
+        "arxiv_id": "1903.10803",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01666-7",
+        "abstract_url": "https://arxiv.org/abs/1903.10803v3",
+        "pdf_url": "https://arxiv.org/pdf/1903.10803v3"
+      },
+      "counts": {
+        "nodes": 80,
+        "edges": 159
+      },
+      "url": "data/records/1903.10803v3.json"
+    },
+    {
+      "record_id": "1912.04085v2",
+      "paper": {
+        "title": "Linear Convergence of an Alternating Polar Decomposition Method for Low Rank Orthogonal Tensor Approximations",
+        "authors": [
+          "Shenglong Hu",
+          "Ke Ye"
+        ],
+        "arxiv_id": "1912.04085",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01867-8",
+        "abstract_url": "https://arxiv.org/abs/1912.04085v2",
+        "pdf_url": "https://arxiv.org/pdf/1912.04085v2"
+      },
+      "counts": {
+        "nodes": 141,
+        "edges": 268
+      },
+      "url": "data/records/1912.04085v2.json"
+    },
+    {
+      "record_id": "2108.11911v2",
+      "paper": {
+        "title": "Efficient Joint Object Matching via Linear Programming",
+        "authors": [
+          "Antonio De Rosa",
+          "Aida Khajavirad"
+        ],
+        "arxiv_id": "2108.11911",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01932-w",
+        "abstract_url": "https://arxiv.org/abs/2108.11911v2",
+        "pdf_url": "https://arxiv.org/pdf/2108.11911v2"
+      },
+      "counts": {
+        "nodes": 76,
+        "edges": 182
+      },
+      "url": "data/records/2108.11911v2.json"
+    },
+    {
+      "record_id": "2207.04830v4",
+      "paper": {
+        "title": "Maximal monotonicity and cyclic involutivity of multi-conjugate convex functions",
+        "authors": [
+          "Tongseok Lim"
+        ],
+        "arxiv_id": "2207.04830",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1549201",
+        "abstract_url": "https://arxiv.org/abs/2207.04830v4",
+        "pdf_url": "https://arxiv.org/pdf/2207.04830v4"
+      },
+      "counts": {
+        "nodes": 50,
+        "edges": 119
+      },
+      "url": "data/records/2207.04830v4.json"
+    },
+    {
+      "record_id": "2303.08908v2",
+      "paper": {
+        "title": "Online Bipartite Matching in the Probe-Commit Model",
+        "authors": [
+          "Allan Borodin",
+          "Calum MacRury"
+        ],
+        "arxiv_id": "2303.08908",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02184-y",
+        "abstract_url": "https://arxiv.org/abs/2303.08908v2",
+        "pdf_url": "https://arxiv.org/pdf/2303.08908v2"
+      },
+      "counts": {
+        "nodes": 66,
+        "edges": 118
+      },
+      "url": "data/records/2303.08908v2.json"
+    },
+    {
+      "record_id": "2106.11538v3",
+      "paper": {
+        "title": "Optimizing for Strategy Diversity in the Design of Video Games",
+        "authors": [
+          "Oussama Hanguir",
+          "Will Ma",
+          "Christopher Thomas Ryan",
+          "Jiangze Han"
+        ],
+        "arxiv_id": "2106.11538",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02126-8",
+        "abstract_url": "https://arxiv.org/abs/2106.11538v3",
+        "pdf_url": "https://arxiv.org/pdf/2106.11538v3"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 97
+      },
+      "url": "data/records/2106.11538v3.json"
+    },
+    {
+      "record_id": "2009.04510v1",
+      "paper": {
+        "title": "Optimizing hypergraph-based polynomials modeling job-occupancy in queueing with redundancy scheduling",
+        "authors": [
+          "Daniel Brosch",
+          "Monique Laurent",
+          "Andries Steenkamp"
+        ],
+        "arxiv_id": "2009.04510",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1369592",
+        "abstract_url": "https://arxiv.org/abs/2009.04510v1",
+        "pdf_url": "https://arxiv.org/pdf/2009.04510v1"
+      },
+      "counts": {
+        "nodes": 53,
+        "edges": 87
+      },
+      "url": "data/records/2009.04510v1.json"
+    },
+    {
+      "record_id": "1703.09477v4",
+      "paper": {
+        "title": "Convergence of the Forward-Backward Algorithm: Beyond the Worst Case with the Help of Geometry",
+        "authors": [
+          "Guillaume Garrigos",
+          "Lorenzo Rosasco",
+          "Silvia Villa"
+        ],
+        "arxiv_id": "1703.09477",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01809-4",
+        "abstract_url": "https://arxiv.org/abs/1703.09477v4",
+        "pdf_url": "https://arxiv.org/pdf/1703.09477v4"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 78
+      },
+      "url": "data/records/1703.09477v4.json"
+    },
+    {
+      "record_id": "2203.05117v4",
+      "paper": {
+        "title": "Optimal Methods for Convex Risk Averse Distributed Optimization",
+        "authors": [
+          "Guanghui Lan",
+          "Zhe Zhang"
+        ],
+        "arxiv_id": "2203.05117",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1485309",
+        "abstract_url": "https://arxiv.org/abs/2203.05117v4",
+        "pdf_url": "https://arxiv.org/pdf/2203.05117v4"
+      },
+      "counts": {
+        "nodes": 73,
+        "edges": 164
+      },
+      "url": "data/records/2203.05117v4.json"
+    },
+    {
+      "record_id": "2404.05900v2",
+      "paper": {
+        "title": "Distributionally Robust Optimization with Decision-Dependent Information Discovery",
+        "authors": [
+          "Qing Jin",
+          "Angelos Georghiou",
+          "Phebe Vayanos",
+          "Grani A. Hanasusanto"
+        ],
+        "arxiv_id": "2404.05900",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02346-0",
+        "abstract_url": "https://arxiv.org/abs/2404.05900v2",
+        "pdf_url": "https://arxiv.org/pdf/2404.05900v2"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 83
+      },
+      "url": "data/records/2404.05900v2.json"
+    },
+    {
+      "record_id": "2102.08560v1",
+      "paper": {
+        "title": "Fair division of graphs and of tangled cakes",
+        "authors": [
+          "Ayumi Igarashi",
+          "William S. Zwicker"
+        ],
+        "arxiv_id": "2102.08560",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01945-5",
+        "abstract_url": "https://arxiv.org/abs/2102.08560v1",
+        "pdf_url": "https://arxiv.org/pdf/2102.08560v1"
+      },
+      "counts": {
+        "nodes": 56,
+        "edges": 134
+      },
+      "url": "data/records/2102.08560v1.json"
+    },
+    {
+      "record_id": "2012.11978v1",
+      "paper": {
+        "title": "Finding Global Minima via Kernel Approximations",
+        "authors": [
+          "Alessandro Rudi",
+          "Ulysse Marteau-Ferey",
+          "Francis Bach"
+        ],
+        "arxiv_id": "2012.11978",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02081-4",
+        "abstract_url": "https://arxiv.org/abs/2012.11978v1",
+        "pdf_url": "https://arxiv.org/pdf/2012.11978v1"
+      },
+      "counts": {
+        "nodes": 172,
+        "edges": 340
+      },
+      "url": "data/records/2012.11978v1.json"
+    },
+    {
+      "record_id": "2103.01574v3",
+      "paper": {
+        "title": "Finite convergence of sum-of-squares hierarchies for the stability number of a graph",
+        "authors": [
+          "Monique Laurent",
+          "Luis Felipe Vargas"
+        ],
+        "arxiv_id": "2103.01574",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m140345x",
+        "abstract_url": "https://arxiv.org/abs/2103.01574v3",
+        "pdf_url": "https://arxiv.org/pdf/2103.01574v3"
+      },
+      "counts": {
+        "nodes": 63,
+        "edges": 111
+      },
+      "url": "data/records/2103.01574v3.json"
+    },
+    {
+      "record_id": "2112.02952v1",
+      "paper": {
+        "title": "Gradient Regularization of Newton Method with Bregman Distances",
+        "authors": [
+          "Nikita Doikov",
+          "Yurii Nesterov"
+        ],
+        "arxiv_id": "2112.02952",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01943-7",
+        "abstract_url": "https://arxiv.org/abs/2112.02952v1",
+        "pdf_url": "https://arxiv.org/pdf/2112.02952v1"
+      },
+      "counts": {
+        "nodes": 47,
+        "edges": 86
+      },
+      "url": "data/records/2112.02952v1.json"
+    },
+    {
+      "record_id": "1909.10935v2",
+      "paper": {
+        "title": "Nonnegative forms with sublevel sets of minimal volume",
+        "authors": [
+          "Khazhgali Kozhasov",
+          "Jean-Bernard Lasserre"
+        ],
+        "arxiv_id": "1909.10935",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01584-0",
+        "abstract_url": "https://arxiv.org/abs/1909.10935v2",
+        "pdf_url": "https://arxiv.org/pdf/1909.10935v2"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 41
+      },
+      "url": "data/records/1909.10935v2.json"
+    },
+    {
+      "record_id": "2003.09174v3",
+      "paper": {
+        "title": "Rates of superlinear convergence for classical quasi-Newton methods",
+        "authors": [
+          "Anton Rodomanov",
+          "Yurii Nesterov"
+        ],
+        "arxiv_id": "2003.09174",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01622-5",
+        "abstract_url": "https://arxiv.org/abs/2003.09174v3",
+        "pdf_url": "https://arxiv.org/pdf/2003.09174v3"
+      },
+      "counts": {
+        "nodes": 113,
+        "edges": 272
+      },
+      "url": "data/records/2003.09174v3.json"
+    },
+    {
+      "record_id": "1805.04592v1",
+      "paper": {
+        "title": "Distances to Lattice Points in Knapsack Polyhedra",
+        "authors": [
+          "Iskander Aliev",
+          "Martin Henk",
+          "Timm Oertel"
+        ],
+        "arxiv_id": "1805.04592",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01392-1",
+        "abstract_url": "https://arxiv.org/abs/1805.04592v1",
+        "pdf_url": "https://arxiv.org/pdf/1805.04592v1"
+      },
+      "counts": {
+        "nodes": 70,
+        "edges": 147
+      },
+      "url": "data/records/1805.04592v1.json"
+    },
+    {
+      "record_id": "1912.07702v9",
+      "paper": {
+        "title": "Complexity of Stochastic Dual Dynamic Programming",
+        "authors": [
+          "Guanghui Lan"
+        ],
+        "arxiv_id": "1912.07702",
+        "version": "v9",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01567-1",
+        "abstract_url": "https://arxiv.org/abs/1912.07702v9",
+        "pdf_url": "https://arxiv.org/pdf/1912.07702v9"
+      },
+      "counts": {
+        "nodes": 98,
+        "edges": 217
+      },
+      "url": "data/records/1912.07702v9.json"
+    },
+    {
+      "record_id": "1810.10169v1",
+      "paper": {
+        "title": "Exploiting Partial Correlations in Distributionally Robust Optimization",
+        "authors": [
+          "Divya Padmanabhan",
+          "Karthik Natarajan",
+          "Karthyek R. A. Murthy"
+        ],
+        "arxiv_id": "1810.10169",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01453-5",
+        "abstract_url": "https://arxiv.org/abs/1810.10169v1",
+        "pdf_url": "https://arxiv.org/pdf/1810.10169v1"
+      },
+      "counts": {
+        "nodes": 33,
+        "edges": 59
+      },
+      "url": "data/records/1810.10169v1.json"
+    },
+    {
+      "record_id": "2209.09573v2",
+      "paper": {
+        "title": "Exploiting ideal-sparsity in the generalized moment problem with application to matrix factorization ranks",
+        "authors": [
+          "Milan Korda",
+          "Monique Laurent",
+          "Victor Magron",
+          "Andries Steenkamp"
+        ],
+        "arxiv_id": "2209.09573",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01993-x",
+        "abstract_url": "https://arxiv.org/abs/2209.09573v2",
+        "pdf_url": "https://arxiv.org/pdf/2209.09573v2"
+      },
+      "counts": {
+        "nodes": 23,
+        "edges": 47
+      },
+      "url": "data/records/2209.09573v2.json"
+    },
+    {
+      "record_id": "2211.01295v3",
+      "paper": {
+        "title": "A Unified Framework for Symmetry Handling",
+        "authors": [
+          "Jasper van Doornmalen",
+          "Christopher Hojny"
+        ],
+        "arxiv_id": "2211.01295",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02102-2",
+        "abstract_url": "https://arxiv.org/abs/2211.01295v3",
+        "pdf_url": "https://arxiv.org/pdf/2211.01295v3"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 49
+      },
+      "url": "data/records/2211.01295v3.json"
+    },
+    {
+      "record_id": "2112.04160v3",
+      "paper": {
+        "title": "A Cutting-plane and Benders' Decomposition Algorithm for Two-Stage Distributionally Robust Convex programs",
+        "authors": [
+          "Fengqiao Luo",
+          "Shibshankar Dey",
+          "Sanjay Mehrotra"
+        ],
+        "arxiv_id": "2112.04160",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02288-z",
+        "abstract_url": "https://arxiv.org/abs/2112.04160v3",
+        "pdf_url": "https://arxiv.org/pdf/2112.04160v3"
+      },
+      "counts": {
+        "nodes": 83,
+        "edges": 144
+      },
+      "url": "data/records/2112.04160v3.json"
+    },
+    {
+      "record_id": "1904.08828v1",
+      "paper": {
+        "title": "Convergence analysis of a Lasserre hierarchy of upper bounds for polynomial minimization on the sphere",
+        "authors": [
+          "Etienne de Klerk",
+          "Monique Laurent"
+        ],
+        "arxiv_id": "1904.08828",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01465-1",
+        "abstract_url": "https://arxiv.org/abs/1904.08828v1",
+        "pdf_url": "https://arxiv.org/pdf/1904.08828v1"
+      },
+      "counts": {
+        "nodes": 31,
+        "edges": 49
+      },
+      "url": "data/records/1904.08828v1.json"
+    },
+    {
+      "record_id": "2206.09865v4",
+      "paper": {
+        "title": "The exact worst-case convergence rate of the alternating direction method of multipliers",
+        "authors": [
+          "Moslem Zamani",
+          "Hadi Abbaszadehpeivasti",
+          "Etienne de Klerk"
+        ],
+        "arxiv_id": "2206.09865",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02037-0",
+        "abstract_url": "https://arxiv.org/abs/2206.09865v4",
+        "pdf_url": "https://arxiv.org/pdf/2206.09865v4"
+      },
+      "counts": {
+        "nodes": 42,
+        "edges": 75
+      },
+      "url": "data/records/2206.09865v4.json"
+    },
+    {
+      "record_id": "2403.09927v3",
+      "paper": {
+        "title": "Integer Points in Arbitrary Convex Cones: The Case of the PSD and SOC Cones",
+        "authors": [
+          "Jesús A. De Loera",
+          "Brittney Marsters",
+          "Luze Xu",
+          "Shixuan Zhang"
+        ],
+        "arxiv_id": "2403.09927",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02188-8",
+        "abstract_url": "https://arxiv.org/abs/2403.09927v3",
+        "pdf_url": "https://arxiv.org/pdf/2403.09927v3"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 86
+      },
+      "url": "data/records/2403.09927v3.json"
+    },
+    {
+      "record_id": "2111.09907v3",
+      "paper": {
+        "title": "An Abstract Model for Branch and Cut",
+        "authors": [
+          "Aleksandr M. Kazachkov",
+          "Pierre Le Bodic",
+          "Sriram Sankaranarayanan"
+        ],
+        "arxiv_id": "2111.09907",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01991-z",
+        "abstract_url": "https://arxiv.org/abs/2111.09907v3",
+        "pdf_url": "https://arxiv.org/pdf/2111.09907v3"
+      },
+      "counts": {
+        "nodes": 61,
+        "edges": 120
+      },
+      "url": "data/records/2111.09907v3.json"
+    },
+    {
+      "record_id": "2004.14718v1",
+      "paper": {
+        "title": "Characterizing the Universal Rigidity of Generic Tensegrities",
+        "authors": [
+          "Ryoshun Oba",
+          "Shin-ichi Tanigawa"
+        ],
+        "arxiv_id": "2004.14718",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01730-2",
+        "abstract_url": "https://arxiv.org/abs/2004.14718v1",
+        "pdf_url": "https://arxiv.org/pdf/2004.14718v1"
+      },
+      "counts": {
+        "nodes": 42,
+        "edges": 69
+      },
+      "url": "data/records/2004.14718v1.json"
+    },
+    {
+      "record_id": "1912.13278v5",
+      "paper": {
+        "title": "Stochastic Dual Dynamic Programming for Multistage Stochastic Mixed-Integer Nonlinear Optimization",
+        "authors": [
+          "Shixuan Zhang",
+          "Xu Andy Sun"
+        ],
+        "arxiv_id": "1912.13278",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01875-8",
+        "abstract_url": "https://arxiv.org/abs/1912.13278v5",
+        "pdf_url": "https://arxiv.org/pdf/1912.13278v5"
+      },
+      "counts": {
+        "nodes": 95,
+        "edges": 195
+      },
+      "url": "data/records/1912.13278v5.json"
+    },
+    {
+      "record_id": "2107.03877v3",
+      "paper": {
+        "title": "Finding stationary points on bounded-rank matrices: A geometric hurdle and a smooth remedy",
+        "authors": [
+          "Eitan Levin",
+          "Joe Kileel",
+          "Nicolas Boumal"
+        ],
+        "arxiv_id": "2107.03877",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01851-2",
+        "abstract_url": "https://arxiv.org/abs/2107.03877v3",
+        "pdf_url": "https://arxiv.org/pdf/2107.03877v3"
+      },
+      "counts": {
+        "nodes": 40,
+        "edges": 66
+      },
+      "url": "data/records/2107.03877v3.json"
+    },
+    {
+      "record_id": "1407.1746v2",
+      "paper": {
+        "title": "Sum-of-squares hierarchy lower bounds for symmetric formulations",
+        "authors": [
+          "Adam Kurpisz",
+          "Samuli Leppänen",
+          "Monaldo Mastrolilli"
+        ],
+        "arxiv_id": "1407.1746",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01398-9",
+        "abstract_url": "https://arxiv.org/abs/1407.1746v2",
+        "pdf_url": "https://arxiv.org/pdf/1407.1746v2"
+      },
+      "counts": {
+        "nodes": 62,
+        "edges": 109
+      },
+      "url": "data/records/1407.1746v2.json"
+    },
+    {
+      "record_id": "2107.03941v2",
+      "paper": {
+        "title": "Zeroth order optimization with orthogonal random directions",
+        "authors": [
+          "David Kozak",
+          "Cesare Molinari",
+          "Lorenzo Rosasco",
+          "Luis Tenorio",
+          "Silvia Villa"
+        ],
+        "arxiv_id": "2107.03941",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01866-9",
+        "abstract_url": "https://arxiv.org/abs/2107.03941v2",
+        "pdf_url": "https://arxiv.org/pdf/2107.03941v2"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 76
+      },
+      "url": "data/records/2107.03941v2.json"
+    },
+    {
+      "record_id": "1912.13238v3",
+      "paper": {
+        "title": "Submodular Function Minimization and Polarity",
+        "authors": [
+          "Alper Atamturk",
+          "Vishnu Narayanan"
+        ],
+        "arxiv_id": "1912.13238",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01607-w",
+        "abstract_url": "https://arxiv.org/abs/1912.13238v3",
+        "pdf_url": "https://arxiv.org/pdf/1912.13238v3"
+      },
+      "counts": {
+        "nodes": 30,
+        "edges": 52
+      },
+      "url": "data/records/1912.13238v3.json"
     }
   ]
 }
