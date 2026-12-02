@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1252,
+    "target_proofs_complete": 1255,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27377,6 +27377,73 @@
         "edges": 267
       },
       "url": "data/records/2311.10849v1.json"
+    },
+    {
+      "record_id": "2104.10282v2",
+      "paper": {
+        "title": "A norm minimization-based convex vector optimization algorithm",
+        "authors": [
+          "Çağın Ararat",
+          "Firdevs Ulus",
+          "Muhammad Umer"
+        ],
+        "arxiv_id": "2104.10282",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-022-02045-8",
+        "abstract_url": "https://arxiv.org/abs/2104.10282v2",
+        "pdf_url": "https://arxiv.org/pdf/2104.10282v2"
+      },
+      "counts": {
+        "nodes": 112,
+        "edges": 226
+      },
+      "url": "data/records/2104.10282v2.json"
+    },
+    {
+      "record_id": "2404.10987v2",
+      "paper": {
+        "title": "A Relative Inexact Proximal Gradient Method with an Explicit Linesearch",
+        "authors": [
+          "Yunier Bello-Cruz",
+          "Max L. N. Gonçalves",
+          "Jefferson G. Melo",
+          "Cassandra Mohr"
+        ],
+        "arxiv_id": "2404.10987",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02684-7",
+        "abstract_url": "https://arxiv.org/abs/2404.10987v2",
+        "pdf_url": "https://arxiv.org/pdf/2404.10987v2"
+      },
+      "counts": {
+        "nodes": 40,
+        "edges": 78
+      },
+      "url": "data/records/2404.10987v2.json"
+    },
+    {
+      "record_id": "2505.19724v2",
+      "paper": {
+        "title": "Local near-quadratic convergence of Riemannian interior point methods",
+        "authors": [
+          "Mitsuaki Obara",
+          "Takayuki Okuno",
+          "Akiko Takeda"
+        ],
+        "arxiv_id": "2505.19724",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02885-0",
+        "abstract_url": "https://arxiv.org/abs/2505.19724v2",
+        "pdf_url": "https://arxiv.org/pdf/2505.19724v2"
+      },
+      "counts": {
+        "nodes": 141,
+        "edges": 275
+      },
+      "url": "data/records/2505.19724v2.json"
     }
   ]
 }
