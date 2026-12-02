@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1290,
+    "target_proofs_complete": 1294,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -28198,6 +28198,96 @@
         "edges": 46
       },
       "url": "data/records/2006.04571v1.json"
+    },
+    {
+      "record_id": "2402.00377v2",
+      "paper": {
+        "title": "Kurdyka-Łojasiewicz exponent via Hadamard parametrization",
+        "authors": [
+          "Wenqing Ouyang",
+          "Yuncheng Liu",
+          "Ting Kei Pong",
+          "Hao Wang"
+        ],
+        "arxiv_id": "2402.00377",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1636186",
+        "abstract_url": "https://arxiv.org/abs/2402.00377v2",
+        "pdf_url": "https://arxiv.org/pdf/2402.00377v2"
+      },
+      "counts": {
+        "nodes": 76,
+        "edges": 174
+      },
+      "url": "data/records/2402.00377v2.json"
+    },
+    {
+      "record_id": "1711.00987v3",
+      "paper": {
+        "title": "Analysis of Biased Stochastic Gradient Descent Using Sequential Semidefinite Programs",
+        "authors": [
+          "Bin Hu",
+          "Peter Seiler",
+          "Laurent Lessard"
+        ],
+        "arxiv_id": "1711.00987",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01486-1",
+        "abstract_url": "https://arxiv.org/abs/1711.00987v3",
+        "pdf_url": "https://arxiv.org/pdf/1711.00987v3"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 120
+      },
+      "url": "data/records/1711.00987v3.json"
+    },
+    {
+      "record_id": "2307.10053v5",
+      "paper": {
+        "title": "Stochastic Subgradient Methods with Guaranteed Global Stability in Nonsmooth Nonconvex Optimization",
+        "authors": [
+          "Nachuan Xiao",
+          "Xiaoyin Hu",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "2307.10053",
+        "version": "v5",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02409-2",
+        "abstract_url": "https://arxiv.org/abs/2307.10053v5",
+        "pdf_url": "https://arxiv.org/pdf/2307.10053v5"
+      },
+      "counts": {
+        "nodes": 88,
+        "edges": 183
+      },
+      "url": "data/records/2307.10053v5.json"
+    },
+    {
+      "record_id": "2007.10525v1",
+      "paper": {
+        "title": "Sequential Quadratic Optimization for Nonlinear Equality Constrained Stochastic Optimization",
+        "authors": [
+          "Albert Berahas",
+          "Frank E. Curtis",
+          "Daniel P. Robinson",
+          "Baoyu Zhou"
+        ],
+        "arxiv_id": "2007.10525",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1354556",
+        "abstract_url": "https://arxiv.org/abs/2007.10525v1",
+        "pdf_url": "https://arxiv.org/pdf/2007.10525v1"
+      },
+      "counts": {
+        "nodes": 104,
+        "edges": 236
+      },
+      "url": "data/records/2007.10525v1.json"
     }
   ]
 }

@@ -501,7 +501,7 @@ math_program,2021,10.1007/s10107-020-01473-6,New characterizations of Hoffman co
 math_program,2021,10.1007/s10107-020-01477-2,"Facets, weak facets, and extreme functions of the Gomory–Johnson infinite group problem",1911.06199,True,tex_verified,parsed,True,1911.06199v1
 math_program,2021,10.1007/s10107-020-01479-0,"Chebyshev center of the intersection of balls: complexity, relaxation and approximation",1901.07645,True,tex_verified,parsed,True,1901.07645v1
 math_program,2021,10.1007/s10107-020-01480-7,Generalized stochastic Frank–Wolfe algorithm with stochastic “substitute” gradient for structured convex optimization,1807.07680,True,tex_verified,parsed,True,1807.07680v5
-math_program,2021,10.1007/s10107-020-01486-1,Analysis of biased stochastic gradient descent using sequential semidefinite programs,1711.00987,True,tex_verified,parsed,False,
+math_program,2021,10.1007/s10107-020-01486-1,Analysis of biased stochastic gradient descent using sequential semidefinite programs,1711.00987,True,tex_verified,parsed,True,1711.00987v3
 math_program,2021,10.1007/s10107-020-01487-0,Distributed stochastic gradient tracking methods,1805.11454,True,tex_verified,parsed,True,1805.11454v5
 math_program,2021,10.1007/s10107-020-01488-z,A sequential homotopy method for mathematical programming problems,1902.06984,True,tex_verified,parsed,True,1902.06984v4
 math_program,2021,10.1007/s10107-020-01489-y,Dynamic stochastic approximation for multi-stage stochastic optimization,1707.03324,True,tex_verified,parsed,True,1707.03324v2
@@ -1021,7 +1021,7 @@ math_program,2026,10.1007/s10107-026-02402-9,Algebraic characterization of equiv
 math_program,2026,10.1007/s10107-026-02403-8,A Bayesian composite risk approach for stochastic optimal control and Markov decision processes,2412.16488,True,tex_verified,parsed,True,2412.16488v3
 math_program,2026,10.1007/s10107-026-02404-7,"Direct search for stochastic optimization in random subspaces with zeroth-, first-, and second-order convergence and expected complexity",2403.13320,True,tex_verified,parsed,True,2403.13320v2
 math_program,2026,10.1007/s10107-026-02407-4,On the Bidirected Cut Relaxation for Steiner Forest,2412.06518,True,tex_verified,parsed,True,2412.06518v1
-math_program,2026,10.1007/s10107-026-02409-2,Stochastic subgradient methods with guaranteed global stability in nonsmooth nonconvex optimization,2307.10053,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-026-02409-2,Stochastic subgradient methods with guaranteed global stability in nonsmooth nonconvex optimization,2307.10053,True,tex_verified,parsed,True,2307.10053v5
 math_program,2026,10.1007/s10107-026-02411-8,Carathéodory number of homogeneous convex cones,2511.17051,True,tex_verified,parsed,True,2511.17051v2
 math_program,2026,10.1007/s10107-026-02412-7,Minimax-optimal Halpern iterations for Lipschitz maps,2601.15996,True,tex_verified,parsed,True,2601.15996v1
 math_program,2026,10.1007/s10107-026-02413-6,A Tight SDP Relaxation for the Cubic-Quartic Regularization Problem,2511.00168,True,tex_verified,parsed,True,2511.00168v2
@@ -1165,7 +1165,7 @@ siopt,2021,10.1137/20m1351692,Exact Semidefinite Programming Bounds for Packing 
 siopt,2021,10.1137/20m1352375,A Lagrange Multiplier Expression Method for Bilevel Polynomial Optimization,2007.07933,True,tex_verified,parsed,True,2007.07933v2
 siopt,2021,10.1137/20m1352788,Conditional Gradient Methods for Convex Optimization with General Affine and Nonlinear Constraints,2007.00153,True,tex_verified,parsed,True,2007.00153v3
 siopt,2021,10.1137/20m1353228,Distance-Sparsity Transference for Vertices of Corner Polyhedra,2007.00950,True,tex_verified,parsed,True,2007.00950v1
-siopt,2021,10.1137/20m1354556,Sequential Quadratic Optimization for Nonlinear Equality Constrained Stochastic Optimization,2007.10525,True,tex_verified,parsed,False,
+siopt,2021,10.1137/20m1354556,Sequential Quadratic Optimization for Nonlinear Equality Constrained Stochastic Optimization,2007.10525,True,tex_verified,parsed,True,2007.10525v1
 siopt,2021,10.1137/20m1355380,Analysis and Algorithms for Some Compressed Sensing Models Based on L1/L2 Minimization,2007.12821,True,tex_verified,parsed,True,2007.12821v2
 siopt,2021,10.1137/20m1357226,A Newton Algorithm for Semidiscrete Optimal Transport with Storage Fees,1908.11533,True,tex_verified,parsed,True,1908.11533v4
 siopt,2021,10.1137/20m1357378,A Method with Convergence Rates for Optimization Problems with Variational Inequality Constraints,2007.15845,True,tex_verified,parsed,True,2007.15845v2
@@ -1468,7 +1468,7 @@ siopt,2025,10.1137/24m163133x,Solving Moment and Polynomial Optimization Problem
 siopt,2025,10.1137/24m1632772,Adaptive Partitioning for Chance-Constrained Problems with Finite Support,2312.13180,True,tex_verified,parsed,True,2312.13180v3
 siopt,2025,10.1137/24m1635296,Refined TSSOS,2402.05444,True,tex_verified,parsed,True,2402.05444v1
 siopt,2025,10.1137/24m1636010,Sparse Polynomial Optimization with Unbounded Sets,2401.15837,True,tex_verified,parsed,True,2401.15837v1
-siopt,2025,10.1137/24m1636186,Kurdyka–Łojasiewicz Exponent via Hadamard Parametrization,2402.00377,True,tex_verified,parsed,False,
+siopt,2025,10.1137/24m1636186,Kurdyka–Łojasiewicz Exponent via Hadamard Parametrization,2402.00377,True,tex_verified,parsed,True,2402.00377v2
 siopt,2025,10.1137/24m1636782,Convex Quadratic Sets and the Complexity of Mixed Integer Convex Quadratic Programming,2311.00099,True,tex_verified,parsed,False,
 siopt,2025,10.1137/24m1637532,Geometric Characterizations of Lipschitz Stability for Convex Optimization Problems,2402.05215,True,tex_verified,parsed,True,2402.05215v2
 siopt,2025,10.1137/24m1638008,Splitting the Conditional Gradient Algorithm,2311.05381,True,tex_verified,parsed,True,2311.05381v4

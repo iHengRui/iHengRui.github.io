@@ -3,28 +3,28 @@
   "raw_download_threshold_bytes": 100000000,
   "files": {
     "optproof.json": {
-      "uncompressed_bytes": 191225558,
-      "uncompressed_sha256": "69eb28bd113f3abd383474b168cdababf86f298451d1710eb7992efe5153f145",
+      "uncompressed_bytes": 192140773,
+      "uncompressed_sha256": "3f71cb8c223818e92b2b16424ffc03900d85dc3704de146f8b140870aa2111fa",
       "direct_url": null,
       "gzip": {
         "url": "optproof.json.gz",
-        "bytes": 34047044,
-        "sha256": "986e7fb0a8163fb3ce6473220fa674f9502a0f22e30b814feccb4dabc5737981"
+        "bytes": 34223378,
+        "sha256": "48699ed9f8e5bbe026b4bf829d6e8e3b55a165749c9bbd72a69862cb95232989"
       }
     },
     "optproof.jsonl": {
-      "uncompressed_bytes": 191225556,
-      "uncompressed_sha256": "6e72b901637f6406335b09adf213c2af7f6a180a6f1f179169a01c69963a1e92",
+      "uncompressed_bytes": 192140771,
+      "uncompressed_sha256": "7376bf3b96c592629a43f2883e047102e88f7fc72332f4020d9921bb1c6459d1",
       "direct_url": null,
       "gzip": {
         "url": "optproof.jsonl.gz",
-        "bytes": 34054184,
-        "sha256": "ac7d941ed1d87b9b3cdfa2aa34892d01ec3426b28aaa6a00689aeca356034308"
+        "bytes": 34230518,
+        "sha256": "181d4f24a1026accab1744f131bf6d60c60437e3256f3333e65f767e06a3e28c"
       }
     },
     "source_catalog.csv": {
-      "uncompressed_bytes": 269441,
-      "uncompressed_sha256": "2eaf4cf3feec84dc4ab253e799c8c5bdb8c33c8e03d7640a0abccb8c9af71c0e",
+      "uncompressed_bytes": 269485,
+      "uncompressed_sha256": "c2910047ed50a184a3ec3171d6c3f6078cb2a9ec45d3e017ec8c0f4fa26d88d3",
       "direct_url": "source_catalog.csv",
       "gzip": null
     }
