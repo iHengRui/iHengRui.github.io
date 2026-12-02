@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1196,
+    "target_proofs_complete": 1199,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26164,6 +26164,69 @@
         "edges": 88
       },
       "url": "data/records/2509.16113v2.json"
+    },
+    {
+      "record_id": "2308.08093v1",
+      "paper": {
+        "title": "Catching-up Algorithm with Approximate Projections for Moreau's Sweeping Processes",
+        "authors": [
+          "Juan Guillermo Garrido",
+          "Emilio Vilches"
+        ],
+        "arxiv_id": "2308.08093",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02407-4",
+        "abstract_url": "https://arxiv.org/abs/2308.08093v1",
+        "pdf_url": "https://arxiv.org/pdf/2308.08093v1"
+      },
+      "counts": {
+        "nodes": 60,
+        "edges": 114
+      },
+      "url": "data/records/2308.08093v1.json"
+    },
+    {
+      "record_id": "2107.08341v1",
+      "paper": {
+        "title": "New First-Order Algorithms for Stochastic Variational Inequalities",
+        "authors": [
+          "Kevin Huang",
+          "Shuzhong Zhang"
+        ],
+        "arxiv_id": "2107.08341",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1441778",
+        "abstract_url": "https://arxiv.org/abs/2107.08341v1",
+        "pdf_url": "https://arxiv.org/pdf/2107.08341v1"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 85
+      },
+      "url": "data/records/2107.08341v1.json"
+    },
+    {
+      "record_id": "2401.14824v2",
+      "paper": {
+        "title": "Shape optimization of harmonic helicity in toroidal domains",
+        "authors": [
+          "Remi Robin",
+          "Robin Roussel"
+        ],
+        "arxiv_id": "2401.14824",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02588-y",
+        "abstract_url": "https://arxiv.org/abs/2401.14824v2",
+        "pdf_url": "https://arxiv.org/pdf/2401.14824v2"
+      },
+      "counts": {
+        "nodes": 102,
+        "edges": 209
+      },
+      "url": "data/records/2401.14824v2.json"
     }
   ]
 }

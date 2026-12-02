@@ -193,7 +193,7 @@ jota,2024,10.1007/s10957-024-02397-3,Cardinality-Constrained Multi-objective Opt
 jota,2024,10.1007/s10957-024-02398-2,Stochastic Maximum Principle for Generalized Mean-Field Delay Control Problem,1708.03622,True,tex_verified,parsed,True,1708.03622v1
 jota,2024,10.1007/s10957-024-02403-8,Riemannian Interior Point Methods for Constrained Optimization on Manifolds,2203.09762,True,tex_verified,parsed,True,2203.09762v4
 jota,2024,10.1007/s10957-024-02404-7,The Inexact Cyclic Block Proximal Gradient Method and Properties of Inexact Proximal Maps,2201.00896,True,tex_verified,parsed,False,
-jota,2024,10.1007/s10957-024-02407-4,Catching-Up Algorithm with Approximate Projections for Moreau’s Sweeping Processes,2308.08093,True,tex_verified,parsed,False,
+jota,2024,10.1007/s10957-024-02407-4,Catching-Up Algorithm with Approximate Projections for Moreau’s Sweeping Processes,2308.08093,True,tex_verified,parsed,True,2308.08093v1
 jota,2024,10.1007/s10957-024-02408-3,Nonsmooth Nonconvex Stochastic Heavy Ball,2304.13328,True,tex_verified,parsed,True,2304.13328v3
 jota,2024,10.1007/s10957-024-02409-2,A Short Note on Super-Hedging an Arbitrary Number of European Options with Integer-Valued Strategies,2311.08871,True,tex_verified,parsed,True,2311.08871v1
 jota,2024,10.1007/s10957-024-02412-7,Polyak Minorant Method for Convex Optimization,2310.07922,True,tex_verified,parsed,False,
@@ -250,7 +250,7 @@ jota,2025,10.1007/s10957-024-02575-3,Soft-Constrained Output Feedback Guaranteed
 jota,2025,10.1007/s10957-024-02580-6,Global Convergence and Acceleration of Projection Methods for Feasibility Problems Involving Union Convex Sets,2202.10052,True,tex_verified,parsed,False,
 jota,2025,10.1007/s10957-024-02582-4,Nonconvex Quasi-Variational Inequalities: Stability Analysis and Application to Numerical Optimization,2210.02531,True,tex_verified,parsed,True,2210.02531v2
 jota,2025,10.1007/s10957-024-02583-3,Variational Properties of the Abstract Subdifferential Operator,2206.02565,True,tex_verified,parsed,True,2206.02565v3
-jota,2025,10.1007/s10957-024-02588-y,Shape Optimization of Harmonic Helicity in Toroidal Domains,2401.14824,True,tex_verified,parsed,False,
+jota,2025,10.1007/s10957-024-02588-y,Shape Optimization of Harmonic Helicity in Toroidal Domains,2401.14824,True,tex_verified,parsed,True,2401.14824v2
 jota,2025,10.1007/s10957-024-02592-2,An Accelerated Proximal Alternating Direction Method of Multipliers for Optimal Decentralized Control of Uncertain Systems,2304.11037,True,tex_verified,parsed,True,2304.11037v2
 jota,2025,10.1007/s10957-024-02593-1,On Tractable Convex Relaxations of Standard Quadratic Optimization Problems under Sparsity Constraints,2310.04340,True,tex_verified,parsed,True,2310.04340v1
 jota,2025,10.1007/s10957-024-02596-y,Global and Preference-Based Optimization with Mixed Variables Using Piecewise Affine Surrogates,2302.04686,True,tex_verified,parsed,False,
@@ -1250,7 +1250,7 @@ siopt,2022,10.1137/21m143666x,MINRES: From Negative Curvature Detection to Monot
 siopt,2022,10.1137/21m143683x,A Vectorization Scheme for Nonconvex Set Optimization Problems,2107.12274,True,tex_verified,parsed,True,2107.12274v1
 siopt,2022,10.1137/21m1439390,Approximating Min-Mean-Cycle for Low-Diameter Graphs in Near-Optimal Time and Memory,2004.03114,True,tex_verified,parsed,False,
 siopt,2022,10.1137/21m1441080,A Dimension Reduction Technique for Large-Scale Structured Sparse Optimization Problems with Application to Convex Clustering,2108.07462,True,tex_verified,parsed,True,2108.07462v1
-siopt,2022,10.1137/21m1441778,New First-Order Algorithms for Stochastic Variational Inequalities,2107.08341,True,tex_verified,parsed,False,
+siopt,2022,10.1137/21m1441778,New First-Order Algorithms for Stochastic Variational Inequalities,2107.08341,True,tex_verified,parsed,True,2107.08341v1
 siopt,2022,10.1137/21m1442474,The Bregman Proximal Average,2108.11440,True,tex_verified,parsed,False,
 siopt,2022,10.1137/21m1442504,Extremal Probability Bounds in Combinatorial Optimization,2109.01591,True,tex_verified,parsed,False,
 siopt,2022,10.1137/21m1446484,Effective Scenarios in Multistage Distributionally Robust Optimization with a Focus on Total Variation Distance,2109.06791,True,tex_verified,parsed,True,2109.06791v1
