@@ -745,7 +745,7 @@ math_program,2024,10.1007/s10107-023-01943-7,Gradient regularization of Newton m
 math_program,2024,10.1007/s10107-023-01945-5,Fair division of graphs and of tangled cakes,2102.08560,True,tex_verified,parsed,True,2102.08560v1
 math_program,2024,10.1007/s10107-023-01946-4,Shapes and recession cones in mixed-integer convex representability,2103.03379,True,tex_verified,parsed,True,2103.03379v1
 math_program,2024,10.1007/s10107-023-01949-1,A combinatorial algorithm for computing the entire sequence of the maximum degree of minors of a generic partitioned polynomial matrix with $$2 \times 2$$ submatrices,2104.14841,True,tex_verified,parsed,True,2104.14841v2
-math_program,2024,10.1007/s10107-023-01952-6,Solving graph equipartition SDPs on an algebraic variety,2112.04256,True,tex_verified,parsed,False,
+math_program,2024,10.1007/s10107-023-01952-6,Solving graph equipartition SDPs on an algebraic variety,2112.04256,True,tex_verified,parsed,True,2112.04256v2
 math_program,2024,10.1007/s10107-023-01953-5,Optimal algorithms for differentially private stochastic monotone variational inequalities and saddle-point problems,2104.02988,True,tex_verified,parsed,True,2104.02988v3
 math_program,2024,10.1007/s10107-023-01954-4,Geometry of vectorial martingale optimal transportations and duality,1611.01496,True,tex_verified,parsed,True,1611.01496v4
 math_program,2024,10.1007/s10107-023-01955-3,Modeling combinatorial disjunctive constraints via junction trees,2205.06916,True,tex_verified,parsed,True,2205.06916v1
@@ -1059,7 +1059,7 @@ siopt,2020,10.1137/18m1222235,Spectral Operators of Matrices: Semismoothness and
 siopt,2020,10.1137/18m1224568,"Sharpness, Restart, and Acceleration",1702.03828,True,tex_verified,parsed,True,1702.03828v2
 siopt,2020,10.1137/18m122457x,Proximal Gradient Method for Nonsmooth Optimization over the Stiefel Manifold,1811.00980,True,tex_verified,parsed,True,1811.00980v2
 siopt,2020,10.1137/18m1224738,Nonconvex Robust Low-Rank Matrix Recovery,1809.09237,True,tex_verified,parsed,False,
-siopt,2020,10.1137/18m122902x,Revisiting EXTRA for Smooth Distributed Optimization,2002.10110,True,tex_verified,parsed,False,
+siopt,2020,10.1137/18m122902x,Revisiting EXTRA for Smooth Distributed Optimization,2002.10110,True,tex_verified,parsed,True,2002.10110v2
 siopt,2020,10.1137/18m1229638,Convergence Analysis of the Relaxed Douglas--Rachford Algorithm,1811.11590,True,tex_verified,parsed,False,
 siopt,2020,10.1137/18m1229869,Primal-Dual Stochastic Gradient Method for Convex Programs with Many Functional Constraints,1802.02724,True,tex_verified,parsed,False,
 siopt,2020,10.1137/18m1230049,Payoffs-Beliefs Duality and the Value of Information,1908.01633,True,tex_verified,parsed,True,1908.01633v2
@@ -1328,7 +1328,7 @@ siopt,2023,10.1137/22m151296x,Relative Lipschitz-like Property of Parametric Sys
 siopt,2023,10.1137/22m1513034,An Improved Unconstrained Approach for Bilevel Optimization,2208.00732,True,tex_verified,parsed,True,2208.00732v2
 siopt,2023,10.1137/22m1515665,Space Mapping for PDE Constrained Shape Optimization,2208.05747,True,tex_verified,parsed,False,
 siopt,2023,10.1137/22m1516208,Low-Rank Univariate Sum of Squares Has No Spurious Local Minima,2205.11466,True,tex_verified,parsed,False,
-siopt,2023,10.1137/22m1519250,Variational Convexity of Functions and Variational Sufficiency in Optimization,2208.14399,True,tex_verified,parsed,False,
+siopt,2023,10.1137/22m1519250,Variational Convexity of Functions and Variational Sufficiency in Optimization,2208.14399,True,tex_verified,parsed,True,2208.14399v2
 siopt,2023,10.1137/22m1523030,Locating Theorems of Differential Inclusions Governed by Maximally Monotone Operators,2210.08950,True,tex_verified,parsed,True,2210.08950v3
 siopt,2023,10.1137/22m1530161,Strong Variational Sufficiency for Nonlinear Semidefinite Programming and Its Implications,2210.04448,True,tex_verified,parsed,True,2210.04448v4
 siopt,2023,10.1137/22m1533608,Convex Bi-level Optimization Problems with Nonsmooth Outer Objective Function,2307.08245,True,tex_verified,parsed,True,2307.08245v1

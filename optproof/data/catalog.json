@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1272,
+    "target_proofs_complete": 1275,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27810,6 +27810,70 @@
         "edges": 138
       },
       "url": "data/records/2401.00601v1.json"
+    },
+    {
+      "record_id": "2208.14399v2",
+      "paper": {
+        "title": "Variational Convexity of Functions and Variational Sufficiency in Optimization",
+        "authors": [
+          "Pham Duy Khanh",
+          "Boris S. Mordukhovich",
+          "Vo Thanh Phat"
+        ],
+        "arxiv_id": "2208.14399",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1519250",
+        "abstract_url": "https://arxiv.org/abs/2208.14399v2",
+        "pdf_url": "https://arxiv.org/pdf/2208.14399v2"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 55
+      },
+      "url": "data/records/2208.14399v2.json"
+    },
+    {
+      "record_id": "2112.04256v2",
+      "paper": {
+        "title": "Solving graph equipartition SDPs on an algebraic variety",
+        "authors": [
+          "Tianyun Tang",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "2112.04256",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01952-6",
+        "abstract_url": "https://arxiv.org/abs/2112.04256v2",
+        "pdf_url": "https://arxiv.org/pdf/2112.04256v2"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 87
+      },
+      "url": "data/records/2112.04256v2.json"
+    },
+    {
+      "record_id": "2002.10110v2",
+      "paper": {
+        "title": "Revisiting EXTRA for Smooth Distributed Optimization",
+        "authors": [
+          "Huan Li",
+          "Zhouchen Lin"
+        ],
+        "arxiv_id": "2002.10110",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/18m122902x",
+        "abstract_url": "https://arxiv.org/abs/2002.10110v2",
+        "pdf_url": "https://arxiv.org/pdf/2002.10110v2"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 83
+      },
+      "url": "data/records/2002.10110v2.json"
     }
   ]
 }
