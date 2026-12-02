@@ -837,7 +837,7 @@ math_program,2025,10.1007/s10107-024-02102-2,A unified framework for symmetry ha
 math_program,2025,10.1007/s10107-024-02103-1,On solving a rank regularized minimization problem via equivalent factorized column-sparse regularized models,2308.16690,True,tex_verified,parsed,True,2308.16690v2
 math_program,2025,10.1007/s10107-024-02104-0,Efficient separation of RLT cuts for implicit and explicit bilinear terms,2211.13545,True,tex_verified,parsed,True,2211.13545v3
 math_program,2025,10.1007/s10107-024-02105-z,On the tightness of an SDP relaxation for homogeneous QCQP with three real or four complex homogeneous constraints,2304.04174,True,tex_verified,parsed,True,2304.04174v1
-math_program,2025,10.1007/s10107-024-02108-w,A slope generalization of Attouch theorem,2311.10849,True,tex_verified,parsed,False,
+math_program,2025,10.1007/s10107-024-02108-w,A slope generalization of Attouch theorem,2311.10849,True,tex_verified,parsed,True,2311.10849v1
 math_program,2025,10.1007/s10107-024-02109-9,On the geometry and refined rate of primal–dual hybrid gradient for linear programming,2307.03664,True,tex_verified,parsed,True,2307.03664v2
 math_program,2025,10.1007/s10107-024-02110-2,A trust region-type normal map-based semismooth Newton method for nonsmooth nonconvex composite optimization,2106.09340,True,tex_verified,parsed,True,2106.09340v2
 math_program,2025,10.1007/s10107-024-02113-z,Unified smoothing approach for best hyperparameter selection problem using a bilevel optimization strategy,2110.12630,True,tex_verified,parsed,True,2110.12630v2
@@ -966,7 +966,7 @@ math_program,2026,10.1007/s10107-025-02317-x,"Quantitative indicators for streng
 math_program,2026,10.1007/s10107-025-02319-9,Stochastic algorithms for large-scale composite optimization: the case of likelihood maximization for X-FEL imaging,2401.13454,True,tex_verified,parsed,False,
 math_program,2026,10.1007/s10107-025-02321-1,On the connected (sub)partition polytope,2401.01716,True,tex_verified,parsed,True,2401.01716v2
 math_program,2026,10.1007/s10107-025-02322-0,A Lyapunov analysis of Korpelevich’s extragradient method with fast and flexible extensions,2502.00119,True,tex_verified,parsed,True,2502.00119v2
-math_program,2026,10.1007/s10107-026-02326-4,"New finite relaxation hierarchies for concavo-convex, disjoint bilinear programs, and facial disjunctions",2405.11068,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-026-02326-4,"New finite relaxation hierarchies for concavo-convex, disjoint bilinear programs, and facial disjunctions",2405.11068,True,tex_verified,parsed,True,2405.11068v2
 math_program,2026,10.1007/s10107-026-02328-2,Finding almost tight witness trees,2211.12431,True,tex_verified,parsed,True,2211.12431v3
 math_program,2026,10.1007/s10107-026-02329-1,Bounding the optimal number of policies for robust K-Adaptability,2409.12630,True,tex_verified,parsed,True,2409.12630v3
 math_program,2026,10.1007/s10107-026-02331-7,A space-decoupling framework for optimization on bounded-rank matrices with orthogonally invariant constraints,2501.13830,True,tex_verified,parsed,False,

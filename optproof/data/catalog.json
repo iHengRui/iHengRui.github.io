@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1250,
+    "target_proofs_complete": 1252,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27335,6 +27335,48 @@
         "edges": 483
       },
       "url": "data/records/1902.07698v2.json"
+    },
+    {
+      "record_id": "2405.11068v2",
+      "paper": {
+        "title": "New finite relaxation hierarchies for concavo-convex, disjoint bilinear programs, and facial disjunctions",
+        "authors": [
+          "Mohit Tawarmalani"
+        ],
+        "arxiv_id": "2405.11068",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02326-4",
+        "abstract_url": "https://arxiv.org/abs/2405.11068v2",
+        "pdf_url": "https://arxiv.org/pdf/2405.11068v2"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 84
+      },
+      "url": "data/records/2405.11068v2.json"
+    },
+    {
+      "record_id": "2311.10849v1",
+      "paper": {
+        "title": "A slope generalization of Attouch theorem",
+        "authors": [
+          "Aris Daniilidis",
+          "David Salas",
+          "Sebastián Tapia-García"
+        ],
+        "arxiv_id": "2311.10849",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02108-w",
+        "abstract_url": "https://arxiv.org/abs/2311.10849v1",
+        "pdf_url": "https://arxiv.org/pdf/2311.10849v1"
+      },
+      "counts": {
+        "nodes": 119,
+        "edges": 267
+      },
+      "url": "data/records/2311.10849v1.json"
     }
   ]
 }
