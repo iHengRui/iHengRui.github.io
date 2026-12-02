@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1275,
+    "target_proofs_complete": 1278,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27874,6 +27874,70 @@
         "edges": 83
       },
       "url": "data/records/2002.10110v2.json"
+    },
+    {
+      "record_id": "2411.11639v4",
+      "paper": {
+        "title": "Trade-off Invariance Principle for minimizers of regularized functionals",
+        "authors": [
+          "Massimo Fornasier",
+          "Jona Klemenc",
+          "Alessandro Scagliotti"
+        ],
+        "arxiv_id": "2411.11639",
+        "version": "v4",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02912-0",
+        "abstract_url": "https://arxiv.org/abs/2411.11639v4",
+        "pdf_url": "https://arxiv.org/pdf/2411.11639v4"
+      },
+      "counts": {
+        "nodes": 30,
+        "edges": 55
+      },
+      "url": "data/records/2411.11639v4.json"
+    },
+    {
+      "record_id": "2303.18158v2",
+      "paper": {
+        "title": "Constrained Optimization of Rank-One Functions with Indicator Variables",
+        "authors": [
+          "Soroosh Shafiee",
+          "Fatma Kılınç-Karzan"
+        ],
+        "arxiv_id": "2303.18158",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02047-y",
+        "abstract_url": "https://arxiv.org/abs/2303.18158v2",
+        "pdf_url": "https://arxiv.org/pdf/2303.18158v2"
+      },
+      "counts": {
+        "nodes": 77,
+        "edges": 147
+      },
+      "url": "data/records/2303.18158v2.json"
+    },
+    {
+      "record_id": "2309.08693v2",
+      "paper": {
+        "title": "The pseudo-Boolean polytope and polynomial-size extended formulations for binary polynomial optimization",
+        "authors": [
+          "Alberto Del Pia",
+          "Aida Khajavirad"
+        ],
+        "arxiv_id": "2309.08693",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02122-y",
+        "abstract_url": "https://arxiv.org/abs/2309.08693v2",
+        "pdf_url": "https://arxiv.org/pdf/2309.08693v2"
+      },
+      "counts": {
+        "nodes": 96,
+        "edges": 235
+      },
+      "url": "data/records/2309.08693v2.json"
     }
   ]
 }

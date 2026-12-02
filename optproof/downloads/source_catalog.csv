@@ -353,7 +353,7 @@ jota,2026,10.1007/s10957-025-02894-z,Separating path systems in trees,2306.00843
 jota,2026,10.1007/s10957-025-02895-y,An Inexact Boosted Difference of Convex Algorithm for Nondifferentiable Functions,2412.05697,True,tex_verified,parsed,True,2412.05697v1
 jota,2026,10.1007/s10957-025-02898-9,Seierstad Sufficient Conditions for Stochastic Optimal Control Problems with Infinite Horizon,2504.12728,True,tex_verified,parsed,False,
 jota,2026,10.1007/s10957-025-02900-4,"Convex Cones, Assessment Functions, Balanced Attributes",2403.07829,True,tex_verified,parsed,False,
-jota,2026,10.1007/s10957-025-02912-0,Trade-off Invariance Principle for Minimizers of Regularized Functionals,2411.11639,True,tex_verified,parsed,False,
+jota,2026,10.1007/s10957-025-02912-0,Trade-off Invariance Principle for Minimizers of Regularized Functionals,2411.11639,True,tex_verified,parsed,True,2411.11639v4
 jota,2026,10.1007/s10957-025-02914-y,A Stochastic Quasi-Newton Method in the Absence of Common Random Numbers,2302.09128,True,tex_verified,parsed,True,2302.09128v2
 jota,2026,10.1007/s10957-025-02915-x,On Degenerate Preconditioned Proximal Point Methods under Restricted Monotonicity,2401.08431,True,tex_verified,parsed,True,2401.08431v5
 jota,2026,10.1007/s10957-025-02916-w,Optimality Conditions and Subdifferential Calculus for Infinite Sums of Functions,2409.00573,True,tex_verified,parsed,True,2409.00573v2
@@ -799,7 +799,7 @@ math_program,2024,10.1007/s10107-023-02037-0,The exact worst-case convergence ra
 math_program,2024,10.1007/s10107-023-02038-z,Hardness and approximation of submodular minimum linear ordering problems,2108.00914,True,tex_verified,parsed,True,2108.00914v2
 math_program,2024,10.1007/s10107-023-02040-5,"Complementary composite minimization, small gradients in general norms, and applications",2101.11041,True,tex_verified,parsed,True,2101.11041v2
 math_program,2024,10.1007/s10107-023-02043-2,Asymmetry in the complexity of the multi-commodity network pricing problem,2212.10673,True,tex_verified,parsed,False,
-math_program,2024,10.1007/s10107-023-02047-y,Constrained optimization of rank-one functions with indicator variables,2303.18158,True,tex_verified,parsed,False,
+math_program,2024,10.1007/s10107-023-02047-y,Constrained optimization of rank-one functions with indicator variables,2303.18158,True,tex_verified,parsed,True,2303.18158v2
 math_program,2024,10.1007/s10107-023-02048-x,Characterization of matrices with bounded Graver bases and depth parameters and applications to integer programming,2202.05299,True,tex_verified,parsed,True,2202.05299v4
 math_program,2024,10.1007/s10107-023-02054-z,A constant-factor approximation for generalized malleable scheduling under $$M ^{\natural }$$-concave processing speeds,2111.06733,True,tex_verified,parsed,True,2111.06733v3
 math_program,2024,10.1007/s10107-023-02055-y,Frank–Wolfe-type methods for a class of nonconvex inequality-constrained problems,2112.14404,True,tex_verified,parsed,True,2112.14404v4
@@ -845,7 +845,7 @@ math_program,2025,10.1007/s10107-024-02116-w,On the correlation gap of matroids,
 math_program,2025,10.1007/s10107-024-02118-8,Competitive kill-and-restart and preemptive strategies for non-clairvoyant scheduling,2211.02044,True,tex_verified,parsed,True,2211.02044v3
 math_program,2025,10.1007/s10107-024-02119-7,Structural iterative rounding for generalized k-median problems,2009.00808,True,tex_verified,parsed,True,2009.00808v1
 math_program,2025,10.1007/s10107-024-02120-0,New notions of simultaneous diagonalizability of quadratic forms with applications to QCQPs,2101.12141,True,tex_verified,parsed,True,2101.12141v2
-math_program,2025,10.1007/s10107-024-02122-y,The pseudo-Boolean polytope and polynomial-size extended formulations for binary polynomial optimization,2309.08693,True,tex_verified,parsed,False,
+math_program,2025,10.1007/s10107-024-02122-y,The pseudo-Boolean polytope and polynomial-size extended formulations for binary polynomial optimization,2309.08693,True,tex_verified,parsed,True,2309.08693v2
 math_program,2025,10.1007/s10107-024-02124-w,Convergence in distribution of randomized algorithms: the case of partially separable optimization,2310.20397,True,tex_verified,parsed,True,2310.20397v1
 math_program,2025,10.1007/s10107-024-02126-8,Optimizing for strategy diversity in the design of video games,2106.11538,True,tex_verified,parsed,True,2106.11538v3
 math_program,2025,10.1007/s10107-024-02127-7,Nonlinear conjugate gradient methods: worst-case convergence rates via computer-assisted analyses,2301.01530,True,tex_verified,parsed,True,2301.01530v5
