@@ -15,6 +15,7 @@ ASSET_FIELDS = {
     'archive_path', 'archive_sha256', 'source_line', 'source_tex', 'media_type',
     'image_sha256', 'width', 'height', 'base64_png',
 }
+INLINE_FIELDS = {'source_end_line', 'source_block_sha256', 'pdf_page', 'author_figure'}
 
 
 def _require(condition, message):
@@ -73,10 +74,12 @@ def validate_proof_figures(proof, record_id):
         return
     figures = proof['figures']
     _require(isinstance(figures, list) and 1 <= len(figures) <= 8, f'Invalid figure list at {record_id}')
-    previous_line = 0
+    previous_end = 0
     total = 0
     for asset in figures:
-        _require(isinstance(asset, dict) and set(asset) == ASSET_FIELDS, f'Invalid proof figure at {record_id}')
+        _require(isinstance(asset, dict) and set(asset) in (ASSET_FIELDS, ASSET_FIELDS | INLINE_FIELDS),
+                 f'Invalid proof figure at {record_id}')
+        inline = 'source_end_line' in asset
         archive = asset['archive_path']
         _require(isinstance(archive, str) and len(archive) <= 200
                  and all(re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*', part) for part in archive.split('/'))
@@ -85,20 +88,35 @@ def validate_proof_figures(proof, record_id):
             _require(isinstance(asset[field], str) and re.fullmatch(r'[0-9a-f]{64}', asset[field]),
                      f'Invalid digest at {record_id}.{field}')
         line = asset['source_line']
-        _require(type(line) is int and line > previous_line, 'Proof figures require distinct ascending source lines')
-        previous_line = line
+        end = asset.get('source_end_line', line)
+        _require(type(line) is int and type(end) is int and previous_end < line <= end,
+                 'Proof figures require nonoverlapping ascending source ranges')
+        previous_end = end
         owners = [unit for unit in proof['units'] if unit.get('start_line', 0) <= line <= unit.get('end_line', -1)]
         _require(len(owners) == 1, 'Figure does not resolve to exactly one proof unit')
         owner = owners[0]
-        source_lines = owner['raw_tex'].splitlines()
+        source_lines = owner['raw_tex'].splitlines(keepends=True)
         position = line - owner['start_line']
         source_tex = asset['source_tex']
-        literal_tikz = re.fullmatch(r'\s*\\includetikz\{([A-Za-z0-9][A-Za-z0-9_./-]*)\}\s*', source_tex) if isinstance(source_tex, str) else None
-        paths_match = isinstance(source_tex, str) and (
-            ('\\includegraphics' in source_tex and archive.rsplit('/', 1)[-1].rsplit('.', 1)[0] in source_tex)
-            or (literal_tikz is not None and archive == f'Pics/Tikz/{literal_tikz[1]}.pdf'))
-        _require(position < len(source_lines) and source_tex == source_lines[position] and paths_match,
-                 'Figure source is not the exact matching include command line')
+        _require(position < len(source_lines) and source_tex == source_lines[position].rstrip('\r\n'),
+                 'Figure source does not match the preserved author line')
+        if inline:
+            end_position = end - owner['start_line']
+            _require(archive == f'{record_id}.pdf' and position < end_position < len(source_lines)
+                     and end <= owner['end_line'], 'Inline figure must resolve to one preserved author source unit')
+            _require(all(type(asset[key]) is int and asset[key] > 0 for key in ('pdf_page', 'author_figure')),
+                     'Inline figure requires a positive author figure number and PDF page')
+            block = ''.join(source_lines[position:end_position + 1])
+            _require(re.match(r'\s*\\begin\{tikzpicture\}', source_tex)
+                     and source_lines[end_position].strip() == r'\end{tikzpicture}'
+                     and block.count(r'\begin{tikzpicture}') == block.count(r'\end{tikzpicture}') == 1
+                     and sha256(block.encode('utf-8')).hexdigest() == asset['source_block_sha256'],
+                     'Inline figure must preserve one complete TikZ picture')
+        else:
+            literal_tikz = re.fullmatch(r'\s*\\includetikz\{([A-Za-z0-9][A-Za-z0-9_./-]*)\}\s*', source_tex)
+            paths_match = ('\\includegraphics' in source_tex and archive.rsplit('/', 1)[-1].rsplit('.', 1)[0] in source_tex
+                           or literal_tikz is not None and archive == f'Pics/Tikz/{literal_tikz[1]}.pdf')
+            _require(paths_match, 'Figure source is not the exact matching include command line')
         width, height = asset['width'], asset['height']
         _require(type(width) is int and type(height) is int and asset['media_type'] == 'image/png', 'Figures require an RGB PNG')
         encoded = asset['base64_png']

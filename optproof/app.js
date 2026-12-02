@@ -58,15 +58,24 @@ function appendUnits(parent,part){
     const lines=(unit.raw_tex||'').match(/[^\n]*\n|[^\n]+$/g)||[];
     let nextLine=0;
     for(const figure of figures){
-      const endLine=figure.source_line-unit.start_line+1;
-      section.append(text('pre',lines.slice(nextLine,endLine).join('')));
-      nextLine=endLine;
+      const startLine=figure.source_line-unit.start_line;
+      const inline=Number.isInteger(figure.source_end_line);
+      const endLine=inline?figure.source_end_line-unit.start_line+1:startLine+1;
+      const before=inline?startLine:endLine;
+      if(nextLine<before)section.append(text('pre',lines.slice(nextLine,before).join('')));
       const element=text('figure'),image=document.createElement('img');
+      const caption=inline?'Figure '+figure.author_figure:figure.archive_path;
       image.src='data:image/png;base64,'+figure.base64_png;
-      image.alt='Original author diagram from '+figure.archive_path;
+      image.alt=inline?'Original author diagram, '+caption:'Original author diagram from '+caption;
       image.width=figure.width;image.height=figure.height;
       image.style.maxWidth='100%';image.style.height='auto';
-      element.append(image,text('figcaption',figure.archive_path));section.append(element);
+      element.append(image,text('figcaption',caption));section.append(element);
+      if(inline){
+        const source=text('details');
+        source.append(text('summary','Original TikZ source'),text('pre',lines.slice(startLine,endLine).join('')));
+        section.append(source);
+      }
+      nextLine=endLine;
     }
     if(nextLine<lines.length)section.append(text('pre',lines.slice(nextLine).join('')));
     parent.append(section);
