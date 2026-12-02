@@ -51,7 +51,26 @@ async function selectRecord(id,section=tab,historyMode='replace'){
 }
 function appendUnits(parent,part){
   if(!part?.units?.length){parent.append(text('pre',raw(part)));return;}
-  for(const unit of part.units){const section=text('section','','unit');section.append(text('pre',unit.raw_tex||''));parent.append(section);}
+  for(const unit of part.units){
+    const section=text('section','','unit');
+    const figures=(part.figures||[]).filter(figure=>unit.start_line<=figure.source_line&&figure.source_line<=unit.end_line);
+    if(!figures.length){section.append(text('pre',unit.raw_tex||''));parent.append(section);continue;}
+    const lines=(unit.raw_tex||'').match(/[^\n]*\n|[^\n]+$/g)||[];
+    let nextLine=0;
+    for(const figure of figures){
+      const endLine=figure.source_line-unit.start_line+1;
+      section.append(text('pre',lines.slice(nextLine,endLine).join('')));
+      nextLine=endLine;
+      const element=text('figure'),image=document.createElement('img');
+      image.src='data:image/png;base64,'+figure.base64_png;
+      image.alt='Original author diagram from '+figure.archive_path;
+      image.width=figure.width;image.height=figure.height;
+      image.style.maxWidth='100%';image.style.height='auto';
+      element.append(image,text('figcaption',figure.archive_path));section.append(element);
+    }
+    if(nextLine<lines.length)section.append(text('pre',lines.slice(nextLine).join('')));
+    parent.append(section);
+  }
 }
 function sourceToolbar(parent,value){
   const toolbar=text('div','','source-toolbar'),copy=text('button','Copy LaTeX','copy-button');copy.type='button';copy.setAttribute('aria-label','Copy original LaTeX source');
