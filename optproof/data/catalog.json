@@ -6,7 +6,7 @@
     "target_articles": 1575,
     "source_articles_collected": 1571,
     "target_proofs_complete": 1299,
-    "earlier_sample_records": 9,
+    "earlier_sample_records": 0,
     "target_publication_years": {
       "minimum": 2020,
       "maximum": 2026
@@ -248,27 +248,6 @@
       "url": "data/records/2012.02522v5.json"
     },
     {
-      "record_id": "1408.4685v3",
-      "paper": {
-        "title": "Partial facial reduction: simplified, equivalent SDPs via approximations of the PSD cone",
-        "authors": [
-          "Permenter, Frank",
-          "Parrilo, Pablo"
-        ],
-        "arxiv_id": "1408.4685",
-        "version": "v3",
-        "journal": "Mathematical Programming",
-        "abstract_url": "https://arxiv.org/abs/1408.4685v3",
-        "pdf_url": "https://arxiv.org/pdf/1408.4685v3",
-        "doi": "10.1007/s10107-017-1169-9"
-      },
-      "counts": {
-        "nodes": 44,
-        "edges": 85
-      },
-      "url": "data/records/1408.4685v3.json"
-    },
-    {
       "record_id": "1810.12197v3",
       "paper": {
         "title": "Semidefinite programming hierarchies for constrained bilinear optimization",
@@ -377,48 +356,6 @@
       "url": "data/records/2401.02635v3.json"
     },
     {
-      "record_id": "1303.1859v4",
-      "paper": {
-        "title": "A Cyclic Douglas-Rachford Iteration Scheme",
-        "authors": [
-          "Borwein, Jonathan M.",
-          "Tam, Matthew K."
-        ],
-        "arxiv_id": "1303.1859",
-        "version": "v4",
-        "journal": "Journal of Optimization Theory and Applications",
-        "abstract_url": "https://arxiv.org/abs/1303.1859v4",
-        "pdf_url": "https://arxiv.org/pdf/1303.1859v4",
-        "doi": "10.1007/s10957-013-0381-x"
-      },
-      "counts": {
-        "nodes": 52,
-        "edges": 100
-      },
-      "url": "data/records/1303.1859v4.json"
-    },
-    {
-      "record_id": "1807.05810v2",
-      "paper": {
-        "title": "Union Averaged Operators with Applications to Proximal Algorithms for Min-Convex Functions",
-        "authors": [
-          "Dao, Minh N.",
-          "Tam, Matthew K."
-        ],
-        "arxiv_id": "1807.05810",
-        "version": "v2",
-        "journal": "Journal of Optimization Theory and Applications",
-        "abstract_url": "https://arxiv.org/abs/1807.05810v2",
-        "pdf_url": "https://arxiv.org/pdf/1807.05810v2",
-        "doi": "10.1007/s10957-018-1443-x"
-      },
-      "counts": {
-        "nodes": 69,
-        "edges": 153
-      },
-      "url": "data/records/1807.05810v2.json"
-    },
-    {
       "record_id": "2207.06750v2",
       "paper": {
         "title": "On the Approximation of Unbounded Convex Sets by Polyhedra",
@@ -503,49 +440,6 @@
       "url": "data/records/1905.02671v3.json"
     },
     {
-      "record_id": "1309.7002v3",
-      "paper": {
-        "title": "Quantitative Characterizations of Regularity Properties of Collections of Sets",
-        "authors": [
-          "Kruger, Alexander",
-          "Thao, Nguyen Hieu"
-        ],
-        "arxiv_id": "1309.7002",
-        "version": "v3",
-        "journal": "Journal of Optimization Theory and Applications",
-        "abstract_url": "https://arxiv.org/abs/1309.7002v3",
-        "pdf_url": "https://arxiv.org/pdf/1309.7002v3",
-        "doi": "10.1007/s10957-014-0556-0"
-      },
-      "counts": {
-        "nodes": 79,
-        "edges": 141
-      },
-      "url": "data/records/1309.7002v3.json"
-    },
-    {
-      "record_id": "1209.0652v2",
-      "paper": {
-        "title": "Necessary and sufficient conditions of solution uniqueness in $\\ell_1$ minimization",
-        "authors": [
-          "Zhang, Hui",
-          "Yin, Wotao",
-          "Cheng, Lizhi"
-        ],
-        "arxiv_id": "1209.0652",
-        "version": "v2",
-        "journal": "Journal of Optimization Theory and Applications",
-        "abstract_url": "https://arxiv.org/abs/1209.0652v2",
-        "pdf_url": "https://arxiv.org/pdf/1209.0652v2",
-        "doi": "10.1007/s10957-014-0581-z"
-      },
-      "counts": {
-        "nodes": 74,
-        "edges": 178
-      },
-      "url": "data/records/1209.0652v2.json"
-    },
-    {
       "record_id": "1912.12153v1",
       "paper": {
         "title": "Accelerated iterative regularization via dual diagonal descent",
@@ -567,28 +461,6 @@
         "edges": 174
       },
       "url": "data/records/1912.12153v1.json"
-    },
-    {
-      "record_id": "1705.06019v2",
-      "paper": {
-        "title": "Regularizing with Bregman-Moreau envelopes",
-        "authors": [
-          "Bauschke, Heinz H.",
-          "Dao, Minh N.",
-          "Lindstrom, Scott B."
-        ],
-        "arxiv_id": "1705.06019",
-        "version": "v2",
-        "journal": "SIAM Journal on Optimization",
-        "abstract_url": "https://arxiv.org/abs/1705.06019v2",
-        "pdf_url": "https://arxiv.org/pdf/1705.06019v2",
-        "doi": "10.1137/17M1130745"
-      },
-      "counts": {
-        "nodes": 80,
-        "edges": 140
-      },
-      "url": "data/records/1705.06019v2.json"
     },
     {
       "record_id": "2205.11093v2",
@@ -698,70 +570,6 @@
         "edges": 140
       },
       "url": "data/records/2011.09782v4.json"
-    },
-    {
-      "record_id": "1809.00761v3",
-      "paper": {
-        "title": "Adaptive Douglas-Rachford splitting algorithm for the sum of two operators",
-        "authors": [
-          "Dao, Minh N.",
-          "Phan, Hung M."
-        ],
-        "arxiv_id": "1809.00761",
-        "version": "v3",
-        "journal": "SIAM Journal on Optimization",
-        "abstract_url": "https://arxiv.org/abs/1809.00761v3",
-        "pdf_url": "https://arxiv.org/pdf/1809.00761v3",
-        "doi": "10.1137/18M121160X"
-      },
-      "counts": {
-        "nodes": 87,
-        "edges": 178
-      },
-      "url": "data/records/1809.00761v3.json"
-    },
-    {
-      "record_id": "1512.02549v4",
-      "paper": {
-        "title": "Facial Reduction and Partial Polyhedrality",
-        "authors": [
-          "Lourenço, Bruno F.",
-          "Muramatsu, Masakazu",
-          "Tsuchiya, Takashi"
-        ],
-        "arxiv_id": "1512.02549",
-        "version": "v4",
-        "journal": "SIAM Journal on Optimization",
-        "abstract_url": "https://arxiv.org/abs/1512.02549v4",
-        "pdf_url": "https://arxiv.org/pdf/1512.02549v4",
-        "doi": "10.1137/15M1051634"
-      },
-      "counts": {
-        "nodes": 84,
-        "edges": 179
-      },
-      "url": "data/records/1512.02549v4.json"
-    },
-    {
-      "record_id": "1810.05633v2",
-      "paper": {
-        "title": "Stochastic (Approximate) Proximal Point Methods: Convergence, Optimality, and Adaptivity",
-        "authors": [
-          "Asi, Hilal",
-          "Duchi, John C."
-        ],
-        "arxiv_id": "1810.05633",
-        "version": "v2",
-        "journal": "SIAM Journal on Optimization",
-        "abstract_url": "https://arxiv.org/abs/1810.05633v2",
-        "pdf_url": "https://arxiv.org/pdf/1810.05633v2",
-        "doi": "10.1137/18M1230323"
-      },
-      "counts": {
-        "nodes": 56,
-        "edges": 124
-      },
-      "url": "data/records/1810.05633v2.json"
     },
     {
       "record_id": "2412.18929v5",

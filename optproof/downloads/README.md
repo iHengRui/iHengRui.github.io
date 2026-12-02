@@ -1,8 +1,8 @@
 # OptProof
 
-An optimization-journal proof dataset containing 1,308 proof records from Mathematical Programming, SIAM Journal on Optimization, and Journal of Optimization Theory and Applications.
+An optimization-journal proof dataset containing 1,299 proof records from Mathematical Programming, SIAM Journal on Optimization, and Journal of Optimization Theory and Applications.
 
-The release contains 1,299 completed records from a target catalog of 1,575 articles published in 2020–2026, plus 9 earlier sample records. TeX sources are available for 1,571 target articles. The 1,308 records contain 74,828 nodes and 154,482 directed support edges.
+The release contains 1,299 completed records from a target catalog of 1,575 articles published in 2020–2026. TeX sources are available for 1,571 target articles. The 1,299 records contain 74,203 nodes and 153,204 directed support edges.
 
 - `optproof.json`: an array of all records.
 - `optproof.jsonl`: one record per line, in the same order.
