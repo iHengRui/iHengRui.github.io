@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1237,
+    "target_proofs_complete": 1244,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27051,6 +27051,157 @@
         "edges": 194
       },
       "url": "data/records/2111.09370v3.json"
+    },
+    {
+      "record_id": "2006.01718v2",
+      "paper": {
+        "title": "Proximity in Concave Integer Quadratic Programming",
+        "authors": [
+          "Alberto Del Pia",
+          "Mingchen Ma"
+        ],
+        "arxiv_id": "2006.01718",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01655-w",
+        "abstract_url": "https://arxiv.org/abs/2006.01718v2",
+        "pdf_url": "https://arxiv.org/pdf/2006.01718v2"
+      },
+      "counts": {
+        "nodes": 131,
+        "edges": 296
+      },
+      "url": "data/records/2006.01718v2.json"
+    },
+    {
+      "record_id": "2012.00470v3",
+      "paper": {
+        "title": "Improved Performance Guarantees for Orthogonal Group Synchronization via Generalized Power Method",
+        "authors": [
+          "Shuyang Ling"
+        ],
+        "arxiv_id": "2012.00470",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1389571",
+        "abstract_url": "https://arxiv.org/abs/2012.00470v3",
+        "pdf_url": "https://arxiv.org/pdf/2012.00470v3"
+      },
+      "counts": {
+        "nodes": 113,
+        "edges": 254
+      },
+      "url": "data/records/2012.00470v3.json"
+    },
+    {
+      "record_id": "1905.13433v4",
+      "paper": {
+        "title": "An accelerated inexact proximal point method for solving nonconvex-concave min-max problems",
+        "authors": [
+          "Weiwei Kong",
+          "Renato D. C. Monteiro"
+        ],
+        "arxiv_id": "1905.13433",
+        "version": "v4",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1313222",
+        "abstract_url": "https://arxiv.org/abs/1905.13433v4",
+        "pdf_url": "https://arxiv.org/pdf/1905.13433v4"
+      },
+      "counts": {
+        "nodes": 53,
+        "edges": 92
+      },
+      "url": "data/records/1905.13433v4.json"
+    },
+    {
+      "record_id": "1803.10803v2",
+      "paper": {
+        "title": "On the Equivalence of Inexact Proximal ALM and ADMM for a Class of Convex Composite Programming",
+        "authors": [
+          "Liang Chen",
+          "Xudong Li",
+          "Defeng Sun",
+          "Kim-Chuan Toh"
+        ],
+        "arxiv_id": "1803.10803",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01423-x",
+        "abstract_url": "https://arxiv.org/abs/1803.10803v2",
+        "pdf_url": "https://arxiv.org/pdf/1803.10803v2"
+      },
+      "counts": {
+        "nodes": 52,
+        "edges": 112
+      },
+      "url": "data/records/1803.10803v2.json"
+    },
+    {
+      "record_id": "2403.04262v3",
+      "paper": {
+        "title": "Coderivative-Based Newton Methods in Structured Nonconvex and Nonsmooth Optimization",
+        "authors": [
+          "Pham Duy Khanh",
+          "Boris S. Mordukhovich",
+          "Vo Thanh Phat"
+        ],
+        "arxiv_id": "2403.04262",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02420-7",
+        "abstract_url": "https://arxiv.org/abs/2403.04262v3",
+        "pdf_url": "https://arxiv.org/pdf/2403.04262v3"
+      },
+      "counts": {
+        "nodes": 171,
+        "edges": 390
+      },
+      "url": "data/records/2403.04262v3.json"
+    },
+    {
+      "record_id": "2212.12100v1",
+      "paper": {
+        "title": "Relationships between Polyhedral Convex Sets and Generalized Polyhedral Convex Sets",
+        "authors": [
+          "Nguyen Ngoc Luan",
+          "Nguyen Mau Nam",
+          "Nguyen Nang Thieu",
+          "Nguyen Dong Yen"
+        ],
+        "arxiv_id": "2212.12100",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02269-2",
+        "abstract_url": "https://arxiv.org/abs/2212.12100v1",
+        "pdf_url": "https://arxiv.org/pdf/2212.12100v1"
+      },
+      "counts": {
+        "nodes": 31,
+        "edges": 52
+      },
+      "url": "data/records/2212.12100v1.json"
+    },
+    {
+      "record_id": "2003.07606v5",
+      "paper": {
+        "title": "Perturbed Iterate SGD for Lipschitz Continuous Loss Functions",
+        "authors": [
+          "Michael R. Metel",
+          "Akiko Takeda"
+        ],
+        "arxiv_id": "2003.07606",
+        "version": "v5",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-022-02093-0",
+        "abstract_url": "https://arxiv.org/abs/2003.07606v5",
+        "pdf_url": "https://arxiv.org/pdf/2003.07606v5"
+      },
+      "counts": {
+        "nodes": 78,
+        "edges": 177
+      },
+      "url": "data/records/2003.07606v5.json"
     }
   ]
 }
