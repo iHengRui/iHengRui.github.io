@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1265,
+    "target_proofs_complete": 1272,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27656,6 +27656,160 @@
         "edges": 10
       },
       "url": "data/records/2208.03125v1.json"
+    },
+    {
+      "record_id": "2304.02369v1",
+      "paper": {
+        "title": "Cardinality-Constrained Multi-Objective Optimization: Novel Optimality Conditions and Algorithms",
+        "authors": [
+          "Matteo Lapucci",
+          "Pierluigi Mansueto"
+        ],
+        "arxiv_id": "2304.02369",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02397-3",
+        "abstract_url": "https://arxiv.org/abs/2304.02369v1",
+        "pdf_url": "https://arxiv.org/pdf/2304.02369v1"
+      },
+      "counts": {
+        "nodes": 43,
+        "edges": 96
+      },
+      "url": "data/records/2304.02369v1.json"
+    },
+    {
+      "record_id": "2505.14389v1",
+      "paper": {
+        "title": "Accelerating Diagonal Methods for Bilevel Optimization: Unified Convergence via Continuous-Time Dynamics",
+        "authors": [
+          "Radu Ioan Boţ",
+          "Enis Chenchene",
+          "Ernö Robert Csetnek",
+          "David Alexander Hulett"
+        ],
+        "arxiv_id": "2505.14389",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02376-8",
+        "abstract_url": "https://arxiv.org/abs/2505.14389v1",
+        "pdf_url": "https://arxiv.org/pdf/2505.14389v1"
+      },
+      "counts": {
+        "nodes": 101,
+        "edges": 232
+      },
+      "url": "data/records/2505.14389v1.json"
+    },
+    {
+      "record_id": "2110.05282v4",
+      "paper": {
+        "title": "Optimal Gradient Tracking for Decentralized Optimization",
+        "authors": [
+          "Zhuoqing Song",
+          "Lei Shi",
+          "Shi Pu",
+          "Ming Yan"
+        ],
+        "arxiv_id": "2110.05282",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01997-7",
+        "abstract_url": "https://arxiv.org/abs/2110.05282v4",
+        "pdf_url": "https://arxiv.org/pdf/2110.05282v4"
+      },
+      "counts": {
+        "nodes": 127,
+        "edges": 288
+      },
+      "url": "data/records/2110.05282v4.json"
+    },
+    {
+      "record_id": "2308.05922v2",
+      "paper": {
+        "title": "Further Development in Convex Conic Reformulation of Geometric Nonconvex Conic Optimization Problems",
+        "authors": [
+          "Naohiko Arima",
+          "Sunyoung Kim",
+          "Masakazu Kojima"
+        ],
+        "arxiv_id": "2308.05922",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1593346",
+        "abstract_url": "https://arxiv.org/abs/2308.05922v2",
+        "pdf_url": "https://arxiv.org/pdf/2308.05922v2"
+      },
+      "counts": {
+        "nodes": 60,
+        "edges": 108
+      },
+      "url": "data/records/2308.05922v2.json"
+    },
+    {
+      "record_id": "2408.13323v3",
+      "paper": {
+        "title": "On Stability in Optimistic Bilevel Optimization",
+        "authors": [
+          "Johannes O. Royset"
+        ],
+        "arxiv_id": "2408.13323",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1687662",
+        "abstract_url": "https://arxiv.org/abs/2408.13323v3",
+        "pdf_url": "https://arxiv.org/pdf/2408.13323v3"
+      },
+      "counts": {
+        "nodes": 62,
+        "edges": 147
+      },
+      "url": "data/records/2408.13323v3.json"
+    },
+    {
+      "record_id": "1801.08243v1",
+      "paper": {
+        "title": "Vector Coloring the Categorical Product of Graphs",
+        "authors": [
+          "Chris Godsil",
+          "David E. Roberson",
+          "Brendan Rooney",
+          "Robert Šámal",
+          "Antonios Varvitsiotis"
+        ],
+        "arxiv_id": "1801.08243",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01393-0",
+        "abstract_url": "https://arxiv.org/abs/1801.08243v1",
+        "pdf_url": "https://arxiv.org/pdf/1801.08243v1"
+      },
+      "counts": {
+        "nodes": 102,
+        "edges": 204
+      },
+      "url": "data/records/1801.08243v1.json"
+    },
+    {
+      "record_id": "2401.00601v1",
+      "paper": {
+        "title": "Primal-Dual Stability in Local Optimality",
+        "authors": [
+          "Matus Benko",
+          "R. Tyrrell Rockafellar"
+        ],
+        "arxiv_id": "2401.00601",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02467-6",
+        "abstract_url": "https://arxiv.org/abs/2401.00601v1",
+        "pdf_url": "https://arxiv.org/pdf/2401.00601v1"
+      },
+      "counts": {
+        "nodes": 71,
+        "edges": 138
+      },
+      "url": "data/records/2401.00601v1.json"
     }
   ]
 }
