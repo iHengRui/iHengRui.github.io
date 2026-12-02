@@ -219,7 +219,7 @@ jota,2024,10.1007/s10957-024-02470-x,Numerical Method for a Controlled Sweeping 
 jota,2024,10.1007/s10957-024-02487-2,Computing the Minimum-Time Interception of a Moving Target,2210.03439,True,tex_verified,parsed,True,2210.03439v2
 jota,2024,10.1007/s10957-024-02488-1,Stochastic Augmented Lagrangian Method in Riemannian Shape Manifolds,2303.17404,True,tex_verified,parsed,True,2303.17404v2
 jota,2024,10.1007/s10957-024-02490-7,The Synthesis of Optimal Control Laws Using Isaacs’ Method for the Solution of Differential Games,2112.10849,True,tex_verified,parsed,False,
-jota,2024,10.1007/s10957-024-02491-6,Specifying and Solving Robust Empirical Risk Minimization Problems Using CVXPY,2306.05649,True,tex_verified,parsed,False,
+jota,2024,10.1007/s10957-024-02491-6,Specifying and Solving Robust Empirical Risk Minimization Problems Using CVXPY,2306.05649,True,tex_verified,parsed,True,2306.05649v3
 jota,2024,10.1007/s10957-024-02493-4,Variational and Quasi-Variational Inequalities Under Local Reproducibility: Solution Concept and Applications,2402.02115,True,tex_verified,parsed,False,
 jota,2024,10.1007/s10957-024-02498-z,Optimal Actuator Location of the Norm Optimal Controls for Degenerate Parabolic Equations,2308.08748,True,tex_verified,parsed,True,2308.08748v1
 jota,2024,10.1007/s10957-024-02502-6,Variance Reduction Techniques for Stochastic Proximal Point Algorithms,2308.09310,True,tex_verified,parsed,True,2308.09310v3
@@ -1227,7 +1227,7 @@ siopt,2022,10.1137/21m1395764,Higher-Order Methods for Convex-Concave Min-Max Op
 siopt,2022,10.1137/21m139788x,Sketched Newton--Raphson,2006.12120,True,tex_verified,parsed,True,2006.12120v5
 siopt,2022,10.1137/21m1400699,Fenchel Duality and a Separation Theorem on Hadamard Manifolds,2102.11155,True,tex_verified,parsed,True,2102.11155v3
 siopt,2022,10.1137/21m140211x,General Feasibility Bounds for Sample Average Approximation via Vapnik--Chervonenkis Dimension,2103.01324,True,tex_verified,parsed,True,2103.01324v3
-siopt,2022,10.1137/21m1402364,Interior Point Methods Can Exploit Structure of Convex Piecewise Linear Functions with Application in Radiation Therapy,2112.00748,True,tex_verified,parsed,False,
+siopt,2022,10.1137/21m1402364,Interior Point Methods Can Exploit Structure of Convex Piecewise Linear Functions with Application in Radiation Therapy,2112.00748,True,tex_verified,parsed,True,2112.00748v2
 siopt,2022,10.1137/21m140345x,Finite Convergence of Sum-of-Squares Hierarchies for the Stability Number of a Graph,2103.01574,True,tex_verified,parsed,True,2103.01574v3
 siopt,2022,10.1137/21m140376x,Bregman Finito/MISO for Nonconvex Regularized Finite Sum Minimization without Lipschitz Gradient Continuity,2102.10312,True,tex_verified,parsed,True,2102.10312v2
 siopt,2022,10.1137/21m1405691,Symmetry Reduction in AM/GM-Based Optimization,2102.12913,True,tex_verified,parsed,True,2102.12913v2
@@ -1527,7 +1527,7 @@ siopt,2026,10.1137/24m1687662,On Stability in Optimistic Bilevel Optimization,24
 siopt,2026,10.1137/24m1687959,On the Growth of Nonconvex Functionals at Strict Local Minimizers,2409.01833,True,tex_verified,parsed,True,2409.01833v5
 siopt,2026,10.1137/24m1689727,A Minimization Approach for Minimax Optimization with Coupled Constraints,2408.17213,True,tex_verified,parsed,False,
 siopt,2026,10.1137/24m1692277,AGDA+: Proximal Alternating Gradient Descent Ascent Method with a Nonmonotone Adaptive Step-Size Search for Nonconvex Minimax Problems,2406.14371,True,tex_verified,parsed,False,
-siopt,2026,10.1137/24m1692745,Exact SDP Relaxations for a Class of Quadratic Programs with Finite and Infinite Quadratic Constraints,2409.07213,True,tex_verified,parsed,False,
+siopt,2026,10.1137/24m1692745,Exact SDP Relaxations for a Class of Quadratic Programs with Finite and Infinite Quadratic Constraints,2409.07213,True,tex_verified,parsed,True,2409.07213v3
 siopt,2026,10.1137/24m1693933,Variance-Reduced First-Order Methods for Deterministically Constrained Stochastic Nonconvex Optimization with Strong Convergence Guarantees,2409.09906,True,tex_verified,parsed,True,2409.09906v4
 siopt,2026,10.1137/24m1694112,Exploring Chordal Sparsity in Semidefinite Programming with Sparse plus Low-Rank Data Matrices,2410.23849,True,tex_verified,parsed,False,
 siopt,2026,10.1137/24m1695129,Uniform Exponential Convergence of SAA with AMIS and Asymptotics of Its Optimal Value,2409.18818,True,tex_verified,parsed,False,

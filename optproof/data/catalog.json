@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1280,
+    "target_proofs_complete": 1283,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27982,6 +27982,72 @@
         "edges": 65
       },
       "url": "data/records/1709.05758v2.json"
+    },
+    {
+      "record_id": "2409.07213v3",
+      "paper": {
+        "title": "Exact SDP relaxations for a class of quadratic programs with finite and infinite quadratic constraints",
+        "authors": [
+          "Naohiko Arima",
+          "Sunyoung Kim",
+          "Masakazu Kojima"
+        ],
+        "arxiv_id": "2409.07213",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1692745",
+        "abstract_url": "https://arxiv.org/abs/2409.07213v3",
+        "pdf_url": "https://arxiv.org/pdf/2409.07213v3"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 90
+      },
+      "url": "data/records/2409.07213v3.json"
+    },
+    {
+      "record_id": "2112.00748v2",
+      "paper": {
+        "title": "Interior point methods can exploit structure of convex piecewise linear functions with application in radiation therapy",
+        "authors": [
+          "Bram L. Gorissen"
+        ],
+        "arxiv_id": "2112.00748",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1402364",
+        "abstract_url": "https://arxiv.org/abs/2112.00748v2",
+        "pdf_url": "https://arxiv.org/pdf/2112.00748v2"
+      },
+      "counts": {
+        "nodes": 10,
+        "edges": 14
+      },
+      "url": "data/records/2112.00748v2.json"
+    },
+    {
+      "record_id": "2306.05649v3",
+      "paper": {
+        "title": "Specifying and Solving Robust Empirical Risk Minimization Problems Using CVXPY",
+        "authors": [
+          "Eric Luxenberg",
+          "Dhruv Malik",
+          "Yuanzhi Li",
+          "Aarti Singh",
+          "Stephen Boyd"
+        ],
+        "arxiv_id": "2306.05649",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-024-02491-6",
+        "abstract_url": "https://arxiv.org/abs/2306.05649v3",
+        "pdf_url": "https://arxiv.org/pdf/2306.05649v3"
+      },
+      "counts": {
+        "nodes": 9,
+        "edges": 12
+      },
+      "url": "data/records/2306.05649v3.json"
     }
   ]
 }
