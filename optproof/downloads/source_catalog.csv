@@ -107,7 +107,7 @@ jota,2022,10.1007/s10957-022-02032-z,A Note on the Optimal Convergence Rate of D
 jota,2022,10.1007/s10957-022-02037-8,The Stochastic Bilevel Continuous Knapsack Problem with Uncertain Follower’s Objective,2108.12303,True,tex_verified,parsed,True,2108.12303v2
 jota,2022,10.1007/s10957-022-02039-6,A Posteriori Error Estimates for an Optimal Control Problem with a Bilinear State Equation,2203.16036,True,tex_verified,parsed,True,2203.16036v1
 jota,2022,10.1007/s10957-022-02041-y,Shape Derivative for Penalty-Constrained Nonsmooth–Nonconvex Optimization: Cohesive Crack Problem,2204.04569,True,tex_verified,parsed,False,
-jota,2022,10.1007/s10957-022-02043-w,Cyclic Projections in Hadamard Spaces,2104.09026,True,tex_verified,parsed,False,
+jota,2022,10.1007/s10957-022-02043-w,Cyclic Projections in Hadamard Spaces,2104.09026,True,tex_verified,parsed,True,2104.09026v2
 jota,2022,10.1007/s10957-022-02045-8,A Norm Minimization-Based Convex Vector Optimization Algorithm,2104.10282,True,tex_verified,parsed,False,
 jota,2022,10.1007/s10957-022-02048-5,Proximal Gradient Algorithms Under Local Lipschitz Gradient Continuity,2112.13000,True,tex_verified,parsed,True,2112.13000v2
 jota,2022,10.1007/s10957-022-02050-x,On Approximation Algorithm for Orthogonal Low-Rank Tensor Approximation,2012.14594,True,tex_verified,parsed,True,2012.14594v1
@@ -316,7 +316,7 @@ jota,2025,10.1007/s10957-025-02766-6,Tikhonov Regularization of Second-order plu
 jota,2025,10.1007/s10957-025-02768-4,"Isometries of Almost-Riemannian Structures on Non-nilpotent, Solvable 3D Lie Groups",2309.01896,True,tex_verified,parsed,True,2309.01896v1
 jota,2025,10.1007/s10957-025-02769-3,Generalized Polyhedral DC Optimization Problems,2411.19272,True,tex_verified,parsed,True,2411.19272v1
 jota,2025,10.1007/s10957-025-02775-5,On second-order weak sharp minima of general nonconvex set-constrained optimization problems,2507.12682,True,tex_verified,parsed,False,
-jota,2025,10.1007/s10957-025-02780-8,Flow Methods for Cooperative Games with Generalized Coalition Configuration,2411.13684,True,tex_verified,parsed,False,
+jota,2025,10.1007/s10957-025-02780-8,Flow Methods for Cooperative Games with Generalized Coalition Configuration,2411.13684,True,tex_verified,parsed,True,2411.13684v1
 jota,2025,10.1007/s10957-025-02781-7,An Optimal Transport Perspective on Unpaired Image Super-Resolution,2202.01116,True,tex_verified,parsed,True,2202.01116v3
 jota,2025,10.1007/s10957-025-02788-0,Univariate Representations of Solutions to Generic Polynomial Complementarity Problems,2410.21810,True,tex_verified,parsed,True,2410.21810v3
 jota,2025,10.1007/s10957-025-02789-z,Optimal Investment with Insider Information Using Skorokhod &amp; Russo-Vallois Integration,2211.07471,True,tex_verified,parsed,True,2211.07471v4

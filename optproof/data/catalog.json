@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1199,
+    "target_proofs_complete": 1201,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -26227,6 +26227,49 @@
         "edges": 209
       },
       "url": "data/records/2401.14824v2.json"
+    },
+    {
+      "record_id": "2104.09026v2",
+      "paper": {
+        "title": "Cyclic projections in Hadamard spaces",
+        "authors": [
+          "Alexander Lytchak",
+          "Anton Petrunin"
+        ],
+        "arxiv_id": "2104.09026",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-022-02043-w",
+        "abstract_url": "https://arxiv.org/abs/2104.09026v2",
+        "pdf_url": "https://arxiv.org/pdf/2104.09026v2"
+      },
+      "counts": {
+        "nodes": 16,
+        "edges": 20
+      },
+      "url": "data/records/2104.09026v2.json"
+    },
+    {
+      "record_id": "2411.13684v1",
+      "paper": {
+        "title": "Flow methods for cooperative games with generalized coalition configuration",
+        "authors": [
+          "Encarnacion Algaba",
+          "Eric Remila",
+          "Philippe Solal"
+        ],
+        "arxiv_id": "2411.13684",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02780-8",
+        "abstract_url": "https://arxiv.org/abs/2411.13684v1",
+        "pdf_url": "https://arxiv.org/pdf/2411.13684v1"
+      },
+      "counts": {
+        "nodes": 19,
+        "edges": 41
+      },
+      "url": "data/records/2411.13684v1.json"
     }
   ]
 }

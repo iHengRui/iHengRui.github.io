@@ -1,8 +1,8 @@
 # OptProof
 
-An optimization-journal proof dataset containing 1,208 proof records from Mathematical Programming, SIAM Journal on Optimization, and Journal of Optimization Theory and Applications.
+An optimization-journal proof dataset containing 1,210 proof records from Mathematical Programming, SIAM Journal on Optimization, and Journal of Optimization Theory and Applications.
 
-The release contains 1,199 completed records from a target catalog of 1,575 articles published in 2020–2026, plus 9 earlier sample records. TeX sources are available for 1,573 target articles. The 1,208 records contain 67,676 nodes and 139,039 directed support edges.
+The release contains 1,201 completed records from a target catalog of 1,575 articles published in 2020–2026, plus 9 earlier sample records. TeX sources are available for 1,573 target articles. The 1,210 records contain 67,711 nodes and 139,100 directed support edges.
 
 - `optproof.json`: an array of all records.
 - `optproof.jsonl`: one record per line, in the same order.
@@ -10,7 +10,7 @@ The release contains 1,199 completed records from a target catalog of 1,575 arti
 - `source_catalog.csv`: bibliographic information and source availability for the target catalog. A nonempty `record_id` identifies a released record.
 - `summary.json`: aggregate dataset and collection counts.
 
-Each record contains `record_id`, `paper`, `context`, `statement`, `proof`, `nodes`, and `dependency_graph`. Text is preserved as `raw_tex` with source units. Edges use `source_id`, `target_id`, and `kind`; their direction runs from supporter to supported. Some records also include an overview graph. Node order, edge order, and the original record fields are preserved. Paper metadata includes links to the original publications and arXiv versions.
+Each record contains `record_id`, `paper`, `context`, `statement`, `proof`, `nodes`, and `dependency_graph`. Text is preserved as `raw_tex` with source units. An optional `proof.figures` array stores essential author diagrams as inline base64 PNGs with source-line anchors, archive paths, and SHA-256 digests. Edges use `source_id`, `target_id`, and `kind`; their direction runs from supporter to supported. Some records also include an overview graph. Node order, edge order, and the original record fields are preserved. Paper metadata includes links to the original publications and arXiv versions.
 
 Browse the dataset at [OptProof](https://zhr.xyz/optproof/).
 
