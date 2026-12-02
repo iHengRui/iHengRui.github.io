@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1153,
+    "target_proofs_complete": 1188,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -25222,6 +25222,768 @@
         "edges": 52
       },
       "url": "data/records/1912.13238v3.json"
+    },
+    {
+      "record_id": "2307.11291v2",
+      "paper": {
+        "title": "Provable non-accelerations of the heavy-ball method",
+        "authors": [
+          "Baptiste Goujaud",
+          "Adrien Taylor",
+          "Aymeric Dieuleveut"
+        ],
+        "arxiv_id": "2307.11291",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02269-2",
+        "abstract_url": "https://arxiv.org/abs/2307.11291v2",
+        "pdf_url": "https://arxiv.org/pdf/2307.11291v2"
+      },
+      "counts": {
+        "nodes": 115,
+        "edges": 234
+      },
+      "url": "data/records/2307.11291v2.json"
+    },
+    {
+      "record_id": "2203.17158v2",
+      "paper": {
+        "title": "The maximum measure of non-trivial 3-wise intersecting families",
+        "authors": [
+          "Norihide Tokushige"
+        ],
+        "arxiv_id": "2203.17158",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01969-x",
+        "abstract_url": "https://arxiv.org/abs/2203.17158v2",
+        "pdf_url": "https://arxiv.org/pdf/2203.17158v2"
+      },
+      "counts": {
+        "nodes": 166,
+        "edges": 343
+      },
+      "url": "data/records/2203.17158v2.json"
+    },
+    {
+      "record_id": "1711.00841v1",
+      "paper": {
+        "title": "Lower Bounds for Finding Stationary Points II: First-Order Methods",
+        "authors": [
+          "Yair Carmon",
+          "John C. Duchi",
+          "Oliver Hinder",
+          "Aaron Sidford"
+        ],
+        "arxiv_id": "1711.00841",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01431-x",
+        "abstract_url": "https://arxiv.org/abs/1711.00841v1",
+        "pdf_url": "https://arxiv.org/pdf/1711.00841v1"
+      },
+      "counts": {
+        "nodes": 75,
+        "edges": 147
+      },
+      "url": "data/records/1711.00841v1.json"
+    },
+    {
+      "record_id": "2107.12102v1",
+      "paper": {
+        "title": "Global optimization using random embeddings",
+        "authors": [
+          "Coralia Cartis",
+          "Estelle Massart",
+          "Adilet Otemissov"
+        ],
+        "arxiv_id": "2107.12102",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01871-y",
+        "abstract_url": "https://arxiv.org/abs/2107.12102v1",
+        "pdf_url": "https://arxiv.org/pdf/2107.12102v1"
+      },
+      "counts": {
+        "nodes": 117,
+        "edges": 201
+      },
+      "url": "data/records/2107.12102v1.json"
+    },
+    {
+      "record_id": "1707.03324v2",
+      "paper": {
+        "title": "Dynamic Stochastic Approximation for Multi-stage Stochastic Optimization",
+        "authors": [
+          "Guanghui Lan",
+          "Zhiqiang Zhou"
+        ],
+        "arxiv_id": "1707.03324",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01489-y",
+        "abstract_url": "https://arxiv.org/abs/1707.03324v2",
+        "pdf_url": "https://arxiv.org/pdf/1707.03324v2"
+      },
+      "counts": {
+        "nodes": 92,
+        "edges": 195
+      },
+      "url": "data/records/1707.03324v2.json"
+    },
+    {
+      "record_id": "2104.07860v2",
+      "paper": {
+        "title": "On the computation of equilibria in monotone and potential stochastic hierarchical games",
+        "authors": [
+          "Shisheng Cui",
+          "Uday V. Shanbhag"
+        ],
+        "arxiv_id": "2104.07860",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01897-2",
+        "abstract_url": "https://arxiv.org/abs/2104.07860v2",
+        "pdf_url": "https://arxiv.org/pdf/2104.07860v2"
+      },
+      "counts": {
+        "nodes": 64,
+        "edges": 148
+      },
+      "url": "data/records/2104.07860v2.json"
+    },
+    {
+      "record_id": "2011.04889v2",
+      "paper": {
+        "title": "Optimizing distortion riskmetrics with distributional uncertainty",
+        "authors": [
+          "Silvana Pesenti",
+          "Qiuqi Wang",
+          "Ruodu Wang"
+        ],
+        "arxiv_id": "2011.04889",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02128-6",
+        "abstract_url": "https://arxiv.org/abs/2011.04889v2",
+        "pdf_url": "https://arxiv.org/pdf/2011.04889v2"
+      },
+      "counts": {
+        "nodes": 50,
+        "edges": 110
+      },
+      "url": "data/records/2011.04889v2.json"
+    },
+    {
+      "record_id": "2102.11686v2",
+      "paper": {
+        "title": "New Characterizations of Strategy-Proofness under Single-Peakedness",
+        "authors": [
+          "Andrew Jennings",
+          "Rida Laraki",
+          "Clemens Puppe",
+          "Estelle Varloot"
+        ],
+        "arxiv_id": "2102.11686",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-02010-x",
+        "abstract_url": "https://arxiv.org/abs/2102.11686v2",
+        "pdf_url": "https://arxiv.org/pdf/2102.11686v2"
+      },
+      "counts": {
+        "nodes": 95,
+        "edges": 232
+      },
+      "url": "data/records/2102.11686v2.json"
+    },
+    {
+      "record_id": "1904.09216v3",
+      "paper": {
+        "title": "Beyond Submodular Maximization via One-Sided Smoothness",
+        "authors": [
+          "Mehrdad Ghadiri",
+          "Richard Santiago",
+          "Bruce Shepherd"
+        ],
+        "arxiv_id": "1904.09216",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02301-5",
+        "abstract_url": "https://arxiv.org/abs/1904.09216v3",
+        "pdf_url": "https://arxiv.org/pdf/1904.09216v3"
+      },
+      "counts": {
+        "nodes": 22,
+        "edges": 44
+      },
+      "url": "data/records/1904.09216v3.json"
+    },
+    {
+      "record_id": "1909.06065v4",
+      "paper": {
+        "title": "Riemannian Proximal Gradient Methods (extended version)",
+        "authors": [
+          "Wen Huang",
+          "Ke Wei"
+        ],
+        "arxiv_id": "1909.06065",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01632-3",
+        "abstract_url": "https://arxiv.org/abs/1909.06065v4",
+        "pdf_url": "https://arxiv.org/pdf/1909.06065v4"
+      },
+      "counts": {
+        "nodes": 31,
+        "edges": 60
+      },
+      "url": "data/records/1909.06065v4.json"
+    },
+    {
+      "record_id": "2201.00387v2",
+      "paper": {
+        "title": "On the convex hull of convex quadratic optimization problems with indicators",
+        "authors": [
+          "Linchuan Wei",
+          "Alper Atamtürk",
+          "Andrés Gómez",
+          "Simge Küçükyavuz"
+        ],
+        "arxiv_id": "2201.00387",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01982-0",
+        "abstract_url": "https://arxiv.org/abs/2201.00387v2",
+        "pdf_url": "https://arxiv.org/pdf/2201.00387v2"
+      },
+      "counts": {
+        "nodes": 25,
+        "edges": 44
+      },
+      "url": "data/records/2201.00387v2.json"
+    },
+    {
+      "record_id": "1805.11732v3",
+      "paper": {
+        "title": "Inexact Stochastic Mirror Descent for two-stage nonlinear stochastic programs",
+        "authors": [
+          "Vincent Guigues"
+        ],
+        "arxiv_id": "1805.11732",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01490-5",
+        "abstract_url": "https://arxiv.org/abs/1805.11732v3",
+        "pdf_url": "https://arxiv.org/pdf/1805.11732v3"
+      },
+      "counts": {
+        "nodes": 71,
+        "edges": 152
+      },
+      "url": "data/records/1805.11732v3.json"
+    },
+    {
+      "record_id": "2303.14824v1",
+      "paper": {
+        "title": "Convergence rates for sums-of-squares hierarchies with correlative sparsity",
+        "authors": [
+          "Milan Korda",
+          "Victor Magron",
+          "Rodolfo Rios-Zertuche"
+        ],
+        "arxiv_id": "2303.14824",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02071-6",
+        "abstract_url": "https://arxiv.org/abs/2303.14824v1",
+        "pdf_url": "https://arxiv.org/pdf/2303.14824v1"
+      },
+      "counts": {
+        "nodes": 71,
+        "edges": 128
+      },
+      "url": "data/records/2303.14824v1.json"
+    },
+    {
+      "record_id": "2107.04693v1",
+      "paper": {
+        "title": "First- and second-order optimality conditions for second-order cone and semidefinite programming under a constant rank condition",
+        "authors": [
+          "Roberto Andreani",
+          "Gabriel Haeser",
+          "Leonardo M. Mito",
+          "Héctor Ramírez C.",
+          "Thiago P. Silveira"
+        ],
+        "arxiv_id": "2107.04693",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01942-8",
+        "abstract_url": "https://arxiv.org/abs/2107.04693v1",
+        "pdf_url": "https://arxiv.org/pdf/2107.04693v1"
+      },
+      "counts": {
+        "nodes": 45,
+        "edges": 93
+      },
+      "url": "data/records/2107.04693v1.json"
+    },
+    {
+      "record_id": "2111.11309v3",
+      "paper": {
+        "title": "No-Regret Dynamics in the Fenchel Game: A Unified Framework for Algorithmic Convex Optimization",
+        "authors": [
+          "Jun-Kun Wang",
+          "Jacob Abernethy",
+          "Kfir Y. Levy"
+        ],
+        "arxiv_id": "2111.11309",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01976-y",
+        "abstract_url": "https://arxiv.org/abs/2111.11309v3",
+        "pdf_url": "https://arxiv.org/pdf/2111.11309v3"
+      },
+      "counts": {
+        "nodes": 65,
+        "edges": 119
+      },
+      "url": "data/records/2111.11309v3.json"
+    },
+    {
+      "record_id": "1701.06096v1",
+      "paper": {
+        "title": "Two-stage Stochastic Programming under Multivariate Risk Constraints with an Application to Humanitarian Relief Network Design",
+        "authors": [
+          "Nilay Noyan",
+          "Merve Merakli",
+          "Simge Kucukyavuz"
+        ],
+        "arxiv_id": "1701.06096",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-019-01373-4",
+        "abstract_url": "https://arxiv.org/abs/1701.06096v1",
+        "pdf_url": "https://arxiv.org/pdf/1701.06096v1"
+      },
+      "counts": {
+        "nodes": 29,
+        "edges": 60
+      },
+      "url": "data/records/1701.06096v1.json"
+    },
+    {
+      "record_id": "2006.00902v1",
+      "paper": {
+        "title": "Solving Orthogonal Group Synchronization via Convex and Low-Rank Optimization: Tightness and Landscape Analysis",
+        "authors": [
+          "Shuyang Ling"
+        ],
+        "arxiv_id": "2006.00902",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-022-01896-3",
+        "abstract_url": "https://arxiv.org/abs/2006.00902v1",
+        "pdf_url": "https://arxiv.org/pdf/2006.00902v1"
+      },
+      "counts": {
+        "nodes": 93,
+        "edges": 200
+      },
+      "url": "data/records/2006.00902v1.json"
+    },
+    {
+      "record_id": "1906.04022v2",
+      "paper": {
+        "title": "An active-set algorithm for norm constrained quadratic problems",
+        "authors": [
+          "Nikitas Rontsis",
+          "Paul J. Goulart",
+          "Yuji Nakatsukasa"
+        ],
+        "arxiv_id": "1906.04022",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01617-2",
+        "abstract_url": "https://arxiv.org/abs/1906.04022v2",
+        "pdf_url": "https://arxiv.org/pdf/1906.04022v2"
+      },
+      "counts": {
+        "nodes": 47,
+        "edges": 89
+      },
+      "url": "data/records/1906.04022v2.json"
+    },
+    {
+      "record_id": "2405.18373v3",
+      "paper": {
+        "title": "A Hessian-Aware Stochastic Differential Equation for Modelling SGD",
+        "authors": [
+          "Xiang Li",
+          "Zebang Shen",
+          "Liang Zhang",
+          "Niao He"
+        ],
+        "arxiv_id": "2405.18373",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02333-5",
+        "abstract_url": "https://arxiv.org/abs/2405.18373v3",
+        "pdf_url": "https://arxiv.org/pdf/2405.18373v3"
+      },
+      "counts": {
+        "nodes": 82,
+        "edges": 168
+      },
+      "url": "data/records/2405.18373v3.json"
+    },
+    {
+      "record_id": "2004.10893v1",
+      "paper": {
+        "title": "Graph isomorphism: Physical resources, optimization models, and algebraic characterizations",
+        "authors": [
+          "Laura Mančinska",
+          "David E. Roberson",
+          "Antonios Varvitsiotis"
+        ],
+        "arxiv_id": "2004.10893",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01989-7",
+        "abstract_url": "https://arxiv.org/abs/2004.10893v1",
+        "pdf_url": "https://arxiv.org/pdf/2004.10893v1"
+      },
+      "counts": {
+        "nodes": 66,
+        "edges": 127
+      },
+      "url": "data/records/2004.10893v1.json"
+    },
+    {
+      "record_id": "1805.02632v1",
+      "paper": {
+        "title": "Stochastic Quasi-Gradient Methods: Variance Reduction via Jacobian Sketching",
+        "authors": [
+          "Robert M. Gower",
+          "Peter Richtárik",
+          "Francis Bach"
+        ],
+        "arxiv_id": "1805.02632",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01506-0",
+        "abstract_url": "https://arxiv.org/abs/1805.02632v1",
+        "pdf_url": "https://arxiv.org/pdf/1805.02632v1"
+      },
+      "counts": {
+        "nodes": 62,
+        "edges": 107
+      },
+      "url": "data/records/1805.02632v1.json"
+    },
+    {
+      "record_id": "1905.13554v4",
+      "paper": {
+        "title": "Penalty alternating direction methods for mixed-integer optimal control with combinatorial constraints",
+        "authors": [
+          "Simone Göttlich",
+          "Falk M. Hante",
+          "Andreas Potschka",
+          "Lars Schewe"
+        ],
+        "arxiv_id": "1905.13554",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01656-9",
+        "abstract_url": "https://arxiv.org/abs/1905.13554v4",
+        "pdf_url": "https://arxiv.org/pdf/1905.13554v4"
+      },
+      "counts": {
+        "nodes": 27,
+        "edges": 46
+      },
+      "url": "data/records/1905.13554v4.json"
+    },
+    {
+      "record_id": "1908.00745v1",
+      "paper": {
+        "title": "On The Geometric Analysis of A Quartic-quadratic Optimization Problem under A Spherical Constraint",
+        "authors": [
+          "Haixiang Zhang",
+          "Andre Milzarek",
+          "Zaiwen Wen",
+          "Wotao Yin"
+        ],
+        "arxiv_id": "1908.00745",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01702-6",
+        "abstract_url": "https://arxiv.org/abs/1908.00745v1",
+        "pdf_url": "https://arxiv.org/pdf/1908.00745v1"
+      },
+      "counts": {
+        "nodes": 36,
+        "edges": 53
+      },
+      "url": "data/records/1908.00745v1.json"
+    },
+    {
+      "record_id": "2302.00316v3",
+      "paper": {
+        "title": "Accelerated First-Order Optimization under Nonlinear Constraints",
+        "authors": [
+          "Michael Muehlebach",
+          "Michael I. Jordan"
+        ],
+        "arxiv_id": "2302.00316",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02224-1",
+        "abstract_url": "https://arxiv.org/abs/2302.00316v3",
+        "pdf_url": "https://arxiv.org/pdf/2302.00316v3"
+      },
+      "counts": {
+        "nodes": 24,
+        "edges": 49
+      },
+      "url": "data/records/2302.00316v3.json"
+    },
+    {
+      "record_id": "2207.13619v2",
+      "paper": {
+        "title": "$\\mathcal{V}$-Polyhedral Disjunctive Cuts",
+        "authors": [
+          "Egon Balas",
+          "Aleksandr M. Kazachkov"
+        ],
+        "arxiv_id": "2207.13619",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02227-y",
+        "abstract_url": "https://arxiv.org/abs/2207.13619v2",
+        "pdf_url": "https://arxiv.org/pdf/2207.13619v2"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 60
+      },
+      "url": "data/records/2207.13619v2.json"
+    },
+    {
+      "record_id": "2401.00664v7",
+      "paper": {
+        "title": "Metric Entropy-Free Sample Complexity Bounds for Sample Average Approximation in Convex Stochastic Programming",
+        "authors": [
+          "Hongcheng Liu",
+          "Jindong Tong"
+        ],
+        "arxiv_id": "2401.00664",
+        "version": "v7",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02335-3",
+        "abstract_url": "https://arxiv.org/abs/2401.00664v7",
+        "pdf_url": "https://arxiv.org/pdf/2401.00664v7"
+      },
+      "counts": {
+        "nodes": 28,
+        "edges": 61
+      },
+      "url": "data/records/2401.00664v7.json"
+    },
+    {
+      "record_id": "1810.08907v3",
+      "paper": {
+        "title": "Understanding the Acceleration Phenomenon via High-Resolution Differential Equations",
+        "authors": [
+          "Bin Shi",
+          "Simon S. Du",
+          "Michael I. Jordan",
+          "Weijie J. Su"
+        ],
+        "arxiv_id": "1810.08907",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01681-8",
+        "abstract_url": "https://arxiv.org/abs/1810.08907v3",
+        "pdf_url": "https://arxiv.org/pdf/1810.08907v3"
+      },
+      "counts": {
+        "nodes": 36,
+        "edges": 96
+      },
+      "url": "data/records/1810.08907v3.json"
+    },
+    {
+      "record_id": "2402.16530v1",
+      "paper": {
+        "title": "On the directional asymptotic approach in optimization theory",
+        "authors": [
+          "Matúš Benko",
+          "Patrick Mehlitz"
+        ],
+        "arxiv_id": "2402.16530",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02089-w",
+        "abstract_url": "https://arxiv.org/abs/2402.16530v1",
+        "pdf_url": "https://arxiv.org/pdf/2402.16530v1"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 92
+      },
+      "url": "data/records/2402.16530v1.json"
+    },
+    {
+      "record_id": "1802.01062v2",
+      "paper": {
+        "title": "Regional Complexity Analysis of Algorithms for Nonconvex Smooth Optimization",
+        "authors": [
+          "Frank E. Curtis",
+          "Daniel P. Robinson"
+        ],
+        "arxiv_id": "1802.01062",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01492-3",
+        "abstract_url": "https://arxiv.org/abs/1802.01062v2",
+        "pdf_url": "https://arxiv.org/pdf/1802.01062v2"
+      },
+      "counts": {
+        "nodes": 67,
+        "edges": 162
+      },
+      "url": "data/records/1802.01062v2.json"
+    },
+    {
+      "record_id": "2204.11322v1",
+      "paper": {
+        "title": "Worst-Case Complexity of TRACE with Inexact Subproblem Solutions for Nonconvex Smooth Optimization",
+        "authors": [
+          "Frank E. Curtis",
+          "Qi Wang"
+        ],
+        "arxiv_id": "2204.11322",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/22m1492428",
+        "abstract_url": "https://arxiv.org/abs/2204.11322v1",
+        "pdf_url": "https://arxiv.org/pdf/2204.11322v1"
+      },
+      "counts": {
+        "nodes": 108,
+        "edges": 240
+      },
+      "url": "data/records/2204.11322v1.json"
+    },
+    {
+      "record_id": "2302.14790v1",
+      "paper": {
+        "title": "Sequential Quadratic Optimization for Stochastic Optimization with Deterministic Nonlinear Inequality and Equality Constraints",
+        "authors": [
+          "Frank E. Curtis",
+          "Daniel P. Robinson",
+          "Baoyu Zhou"
+        ],
+        "arxiv_id": "2302.14790",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1556149",
+        "abstract_url": "https://arxiv.org/abs/2302.14790v1",
+        "pdf_url": "https://arxiv.org/pdf/2302.14790v1"
+      },
+      "counts": {
+        "nodes": 96,
+        "edges": 206
+      },
+      "url": "data/records/2302.14790v1.json"
+    },
+    {
+      "record_id": "2101.00699v1",
+      "paper": {
+        "title": "The structure of conservative gradient fields",
+        "authors": [
+          "Adrian Lewis",
+          "Tonghua Tian"
+        ],
+        "arxiv_id": "2101.00699",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1393637",
+        "abstract_url": "https://arxiv.org/abs/2101.00699v1",
+        "pdf_url": "https://arxiv.org/pdf/2101.00699v1"
+      },
+      "counts": {
+        "nodes": 21,
+        "edges": 41
+      },
+      "url": "data/records/2101.00699v1.json"
+    },
+    {
+      "record_id": "2301.01506v1",
+      "paper": {
+        "title": "Impulse control of conditional McKean-Vlasov jump diffusions",
+        "authors": [
+          "Nacira Agram",
+          "Giulia Pucci",
+          "Bernt Oksendal"
+        ],
+        "arxiv_id": "2301.01506",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-023-02370-6",
+        "abstract_url": "https://arxiv.org/abs/2301.01506v1",
+        "pdf_url": "https://arxiv.org/pdf/2301.01506v1"
+      },
+      "counts": {
+        "nodes": 35,
+        "edges": 66
+      },
+      "url": "data/records/2301.01506v1.json"
+    },
+    {
+      "record_id": "1903.03471v3",
+      "paper": {
+        "title": "Limited-Memory BFGS with Displacement Aggregation",
+        "authors": [
+          "Albert S. Berahas",
+          "Frank E. Curtis",
+          "Baoyu Zhou"
+        ],
+        "arxiv_id": "1903.03471",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-021-01621-6",
+        "abstract_url": "https://arxiv.org/abs/1903.03471v3",
+        "pdf_url": "https://arxiv.org/pdf/1903.03471v3"
+      },
+      "counts": {
+        "nodes": 51,
+        "edges": 122
+      },
+      "url": "data/records/1903.03471v3.json"
+    },
+    {
+      "record_id": "2405.12655v1",
+      "paper": {
+        "title": "Lipschitz minimization and the Goldstein modulus",
+        "authors": [
+          "Siyu Kong",
+          "Adrian S. Lewis"
+        ],
+        "arxiv_id": "2405.12655",
+        "version": "v1",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02262-9",
+        "abstract_url": "https://arxiv.org/abs/2405.12655v1",
+        "pdf_url": "https://arxiv.org/pdf/2405.12655v1"
+      },
+      "counts": {
+        "nodes": 66,
+        "edges": 131
+      },
+      "url": "data/records/2405.12655v1.json"
     }
   ]
 }
