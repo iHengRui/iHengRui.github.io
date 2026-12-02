@@ -72,6 +72,24 @@ function appendUnits(parent,part){
     parent.append(section);
   }
 }
+function appendAuthorFiles(parent,files){
+  if(!files?.length)return;
+  const list=text('ul');
+  for(const file of files){
+    const name=file.archive_path.split('/').pop();
+    const action=text('button',name,'copy-button');action.type='button';
+    action.setAttribute('aria-label','Download author file '+name);
+    action.addEventListener('click',()=>{
+      const bytes=Uint8Array.from(atob(file.base64_data),char=>char.charCodeAt(0));
+      const url=URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
+      const download=document.createElement('a');download.href=url;download.download=name;
+      document.body.append(download);download.click();download.remove();
+      window.setTimeout(()=>URL.revokeObjectURL(url),5000);
+    });
+    const item=text('li');item.append(action);list.append(item);
+  }
+  const section=text('section');section.append(text('h3','Author files'),list);parent.append(section);
+}
 function sourceToolbar(parent,value){
   const toolbar=text('div','','source-toolbar'),copy=text('button','Copy LaTeX','copy-button');copy.type='button';copy.setAttribute('aria-label','Copy original LaTeX source');
   copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(value);copy.textContent='Copied';setTimeout(()=>{copy.textContent='Copy LaTeX';},1800);}catch(_){copy.textContent='Select source to copy';setTimeout(()=>{copy.textContent='Copy LaTeX';},2200);}});
@@ -91,7 +109,12 @@ function renderDetail(record){
     button.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const index=TABS.findIndex(([name])=>name===key);const next=event.key==='Home'?0:event.key==='End'?TABS.length-1:(index+(event.key==='ArrowRight'?1:-1)+TABS.length)%TABS.length;selectRecord(active,TABS[next][0],'push').then(()=>document.getElementById('tab-'+TABS[next][0])?.focus());});nav.append(button);
   }host.append(nav);
   const body=text('div');body.id='tabbody';body.dataset.section=tab;body.setAttribute('role','tabpanel');body.setAttribute('aria-labelledby','tab-'+tab);host.append(body);
-  if(['context','statement','proof'].includes(tab)){sourceToolbar(body,raw(record[tab]));if(tab==='statement')body.append(text('pre',raw(record.statement)));else appendUnits(body,record[tab]);}
+  if(['context','statement','proof'].includes(tab)){
+    sourceToolbar(body,raw(record[tab]));
+    if(tab==='statement')body.append(text('pre',raw(record.statement)));
+    else appendUnits(body,record[tab]);
+    if(tab==='proof')appendAuthorFiles(body,record.proof?.supplements);
+  }
   else if(tab==='nodes')appendSemanticNodeList(body,record);
   else appendSemanticGraphView(body,record);
 }

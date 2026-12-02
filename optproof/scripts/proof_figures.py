@@ -93,9 +93,12 @@ def validate_proof_figures(proof, record_id):
         source_lines = owner['raw_tex'].splitlines()
         position = line - owner['start_line']
         source_tex = asset['source_tex']
-        _require(position < len(source_lines) and source_tex == source_lines[position] and '\\includegraphics' in source_tex
-                 and archive.rsplit('/', 1)[-1].rsplit('.', 1)[0] in source_tex,
-                 'Figure source is not the exact matching includegraphics line')
+        literal_tikz = re.fullmatch(r'\s*\\includetikz\{([A-Za-z0-9][A-Za-z0-9_./-]*)\}\s*', source_tex) if isinstance(source_tex, str) else None
+        paths_match = isinstance(source_tex, str) and (
+            ('\\includegraphics' in source_tex and archive.rsplit('/', 1)[-1].rsplit('.', 1)[0] in source_tex)
+            or (literal_tikz is not None and archive == f'Pics/Tikz/{literal_tikz[1]}.pdf'))
+        _require(position < len(source_lines) and source_tex == source_lines[position] and paths_match,
+                 'Figure source is not the exact matching include command line')
         width, height = asset['width'], asset['height']
         _require(type(width) is int and type(height) is int and asset['media_type'] == 'image/png', 'Figures require an RGB PNG')
         encoded = asset['base64_png']

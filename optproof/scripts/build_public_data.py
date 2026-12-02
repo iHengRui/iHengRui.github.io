@@ -15,6 +15,7 @@ from collections import Counter
 from pathlib import Path
 
 from proof_figures import validate_proof_figures
+from author_supplements import validate_author_supplements
 
 from download_support import (PUBLIC_FILE_LIMIT, omitted_downloads, write_downloads,
                               delivered_bytes, adapt_index, readme_suffix)
@@ -193,11 +194,15 @@ def validate_record(record: dict) -> int:
     require(re.fullmatch(r"[A-Za-z0-9._-]+", location) is not None, "Unsafe record ID")
     for section in ("context", "statement", "proof"):
         keys = {"raw_tex", "units", "unit_separator"}
-        if section == "proof":
+        if section in ("context", "proof"):
             keys.add("figures")
+        if section == "proof":
+            keys.add("supplements")
         require(set(record[section]) <= keys, f"Unexpected section keys at {location}")
         validate_units(record[section]["units"], f"{location}.{section}")
+    validate_proof_figures(record["context"], location)
     validate_proof_figures(record["proof"], location)
+    validate_author_supplements(record["proof"], location)
     graph = record["dependency_graph"]
     require(set(graph) <= {"direction_convention", "main_result_id", "edges", "overview"}, f"Unexpected graph keys at {location}")
     validate_graph(graph, record["nodes"], location)
@@ -361,8 +366,9 @@ def build(source: Path, site_root: Path, validation_report: Path | None,
         "- `summary.json`: aggregate dataset and collection counts.\n\n"
         "Each record contains `record_id`, `paper`, `context`, `statement`, "
         "`proof`, `nodes`, and `dependency_graph`. Text is preserved as `raw_tex` "
-        "with source units. An optional `proof.figures` array stores essential author diagrams as "
+        "with source units. Optional `context.figures` and `proof.figures` arrays store author tables and diagrams as "
         "inline base64 PNGs with source-line anchors, archive paths, and SHA-256 digests. "
+        "Optional `proof.supplements` stores required author files as base64-encoded original bytes. "
         "Edges use `source_id`, `target_id`, and `kind`; "
         "their direction runs from supporter to supported. Some records also "
         "include an overview graph. Node order, edge order, and the original "
