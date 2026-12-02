@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1294,
+    "target_proofs_complete": 1298,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -28288,6 +28288,92 @@
         "edges": 236
       },
       "url": "data/records/2007.10525v1.json"
+    },
+    {
+      "record_id": "2405.14637v3",
+      "paper": {
+        "title": "On the role of semismoothness in nonsmooth numerical analysis: Theory",
+        "authors": [
+          "H. Gfrerer",
+          "J. V. Outrata"
+        ],
+        "arxiv_id": "2405.14637",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1663892",
+        "abstract_url": "https://arxiv.org/abs/2405.14637v3",
+        "pdf_url": "https://arxiv.org/pdf/2405.14637v3"
+      },
+      "counts": {
+        "nodes": 37,
+        "edges": 61
+      },
+      "url": "data/records/2405.14637v3.json"
+    },
+    {
+      "record_id": "1811.07381v4",
+      "paper": {
+        "title": "Dynamic Flows with Adaptive Route Choice",
+        "authors": [
+          "Lukas Graf",
+          "Tobias Harks",
+          "Leon Sering"
+        ],
+        "arxiv_id": "1811.07381",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01504-2",
+        "abstract_url": "https://arxiv.org/abs/1811.07381v4",
+        "pdf_url": "https://arxiv.org/pdf/1811.07381v4"
+      },
+      "counts": {
+        "nodes": 49,
+        "edges": 96
+      },
+      "url": "data/records/1811.07381v4.json"
+    },
+    {
+      "record_id": "2204.12016v3",
+      "paper": {
+        "title": "Accelerated-gradient-based generalized Levenberg--Marquardt method with oracle complexity bound and local quadratic convergence",
+        "authors": [
+          "Naoki Marumo",
+          "Takayuki Okuno",
+          "Akiko Takeda"
+        ],
+        "arxiv_id": "2204.12016",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-024-02154-4",
+        "abstract_url": "https://arxiv.org/abs/2204.12016v3",
+        "pdf_url": "https://arxiv.org/pdf/2204.12016v3"
+      },
+      "counts": {
+        "nodes": 99,
+        "edges": 254
+      },
+      "url": "data/records/2204.12016v3.json"
+    },
+    {
+      "record_id": "1910.13604v1",
+      "paper": {
+        "title": "Pathological subgradient dynamics",
+        "authors": [
+          "Aris Daniilidis",
+          "Dmitriy Drusvyatskiy"
+        ],
+        "arxiv_id": "1910.13604",
+        "version": "v1",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1298147",
+        "abstract_url": "https://arxiv.org/abs/1910.13604v1",
+        "pdf_url": "https://arxiv.org/pdf/1910.13604v1"
+      },
+      "counts": {
+        "nodes": 23,
+        "edges": 44
+      },
+      "url": "data/records/1910.13604v1.json"
     }
   ]
 }

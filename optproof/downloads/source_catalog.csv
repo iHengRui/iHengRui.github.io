@@ -472,7 +472,7 @@ math_program,2020,10.1007/s10107-019-01444-6,Linear programming using limited-pr
 math_program,2020,10.1007/s10107-019-01463-3,On compact representations of Voronoi cells of lattices,1811.08532,True,tex_verified,parsed,True,1811.08532v3
 math_program,2020,10.1007/s10107-020-01471-8,"Risk minimization, regret minimization and progressive hedging algorithms",1705.00340,True,tex_verified,parsed,False,
 math_program,2020,10.1007/s10107-020-01484-3,Outer-product-free sets for polynomial optimization and oracle-based cuts,1610.04604,True,tex_verified,parsed,True,1610.04604v7
-math_program,2020,10.1007/s10107-020-01504-2,Dynamic flows with adaptive route choice,1811.07381,True,tex_verified,parsed,False,
+math_program,2020,10.1007/s10107-020-01504-2,Dynamic flows with adaptive route choice,1811.07381,True,tex_verified,parsed,True,1811.07381v4
 math_program,2020,10.1007/s10107-020-01512-2,"A computational study of exact subgraph based SDP bounds for Max-Cut, stable set and coloring",2006.04571,True,tex_verified,parsed,True,2006.04571v1
 math_program,2021,10.1007/s10107-019-01420-0,Lower complexity bounds of first-order methods for convex-concave bilinear saddle-point problems,1808.02901,True,tex_verified,parsed,True,1808.02901v1
 math_program,2021,10.1007/s10107-019-01423-x,On the equivalence of inexact proximal ALM and ADMM for a class of convex composite programming,1803.10803,True,tex_verified,parsed,True,1803.10803v2
@@ -862,7 +862,7 @@ math_program,2025,10.1007/s10107-024-02149-1,Optimization of trigonometric polyn
 math_program,2025,10.1007/s10107-024-02150-8,ALSO-X#: better convex approximations for distributionally robust chance constrained programs,2302.01737,True,tex_verified,parsed,False,
 math_program,2025,10.1007/s10107-024-02151-7,Nonlinear distributionally robust optimization,2306.03202,True,tex_verified,parsed,True,2306.03202v3
 math_program,2025,10.1007/s10107-024-02152-6,The mixed integer trust region problem,2402.08827,True,tex_verified,parsed,False,
-math_program,2025,10.1007/s10107-024-02154-4,Accelerated-gradient-based generalized Levenberg–Marquardt method with oracle complexity bound and local quadratic convergence,2204.12016,True,tex_verified,parsed,False,
+math_program,2025,10.1007/s10107-024-02154-4,Accelerated-gradient-based generalized Levenberg–Marquardt method with oracle complexity bound and local quadratic convergence,2204.12016,True,tex_verified,parsed,True,2204.12016v3
 math_program,2025,10.1007/s10107-024-02155-3,From coordinate subspaces over finite fields to ideal multipartite uniform clutters,2306.03613,True,tex_verified,parsed,True,2306.03613v1
 math_program,2025,10.1007/s10107-024-02156-2,Riemannian trust-region methods for strict saddle functions with complexity guarantees,2402.07614,True,tex_verified,parsed,True,2402.07614v2
 math_program,2025,10.1007/s10107-024-02157-1,A projection-free method for solving convex bilevel optimization problems,2311.09738,True,tex_verified,parsed,True,2311.09738v4
@@ -1105,7 +1105,7 @@ siopt,2020,10.1137/19m1288516,Fair Packing and Covering on a Relative Scale,1808
 siopt,2020,10.1137/19m1290000,Noisy Matrix Completion: Understanding Statistical Guarantees for Convex Relaxation via Nonconvex Optimization,1902.07698,True,tex_verified,parsed,True,1902.07698v2
 siopt,2020,10.1137/19m1293478,A New Constraint Qualification and Sharp Optimality Conditions for Nonsmooth Mathematical Programming Problems in Terms of Quasidifferentials,1910.06050,True,tex_verified,parsed,True,1910.06050v3
 siopt,2020,10.1137/19m1293855,Non-stationary First-Order Primal-Dual Algorithms with Faster Convergence Rates,1903.05282,True,tex_verified,parsed,True,1903.05282v6
-siopt,2020,10.1137/19m1298147,Pathological Subgradient Dynamics,1910.13604,True,tex_verified,parsed,False,
+siopt,2020,10.1137/19m1298147,Pathological Subgradient Dynamics,1910.13604,True,tex_verified,parsed,True,1910.13604v1
 siopt,2020,10.1137/19m1300066,Twice Epi-Differentiability of Extended-Real-Valued Functions with Applications in Composite Optimization,1911.05236,True,tex_verified,parsed,True,1911.05236v2
 siopt,2020,10.1137/19m1304854,Operator Splitting Performance Estimation: Tight Contraction Factors and Optimal Parameter Selection,1812.00146,True,tex_verified,parsed,False,
 siopt,2020,10.1137/19m1306804,New Constraint Qualifications for Optimization Problems in Banach Spaces Based on Asymptotic KKT Conditions,1912.06531,True,tex_verified,parsed,True,1912.06531v2
@@ -1517,7 +1517,7 @@ siopt,2026,10.1137/23m1626724,Zeroth-Order Gradient and Quasi-Newton Methods for
 siopt,2026,10.1137/24m1635624,Partial Lagrange Multiplier Expressions and Disjunctive Decompositions for Bilevel Optimization,2304.00695,True,tex_verified,parsed,True,2304.00695v2
 siopt,2026,10.1137/24m1642160,Stratified Monge–Kantorovich Optimal Transport Problems,2404.13616,True,tex_verified,parsed,True,2404.13616v1
 siopt,2026,10.1137/24m1659510,Optimization on a Finer Scale: Bounded Local Subgradient Variation Perspective,2403.16317,True,tex_verified,parsed,True,2403.16317v2
-siopt,2026,10.1137/24m1663892,On the Role of Semismoothness in Nonsmooth Numerical Analysis: Theory,2405.14637,True,tex_verified,parsed,False,
+siopt,2026,10.1137/24m1663892,On the Role of Semismoothness in Nonsmooth Numerical Analysis: Theory,2405.14637,True,tex_verified,parsed,True,2405.14637v3
 siopt,2026,10.1137/24m1666537,On the Convergence of Interior-Point Methods for Bound-Constrained Nonlinear Optimization Problems with Noise,2405.11400,True,tex_verified,parsed,True,2405.11400v1
 siopt,2026,10.1137/24m1672742,Optimization over Bounded-Rank Matrices through a Desingularization Enables Joint Global and Local Guarantees,2406.14211,True,tex_verified,parsed,True,2406.14211v2
 siopt,2026,10.1137/24m168372x,Two-Norm Discrepancy and Convergence of the Stochastic Gradient Method with Application to Shape Optimization,2408.05021,True,tex_verified,parsed,True,2408.05021v1
