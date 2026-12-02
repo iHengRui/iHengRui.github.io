@@ -54,7 +54,7 @@ jota,2021,10.1007/s10957-020-01803-w,An Efficient Descent Method for Locally Lip
 jota,2021,10.1007/s10957-020-01805-8,New Results on Superlinear Convergence of Classical Quasi-Newton Methods,2004.14866,True,tex_verified,parsed,True,2004.14866v3
 jota,2021,10.1007/s10957-020-01806-7,Nearly Optimal First-Order Methods for Convex Optimization under Gradient Norm Measure: an Adaptive Regularization Approach,1912.12004,True,tex_verified,parsed,True,1912.12004v2
 jota,2021,10.1007/s10957-021-01816-z,The Complete Differential Game of Active Target Defense,2002.04054,True,tex_verified,parsed,False,
-jota,2021,10.1007/s10957-021-01817-y,Exact Bounded Boundary Controllability to Rest for the Two-Dimensional Wave Equation,1603.01212,True,tex_verified,parsed,False,
+jota,2021,10.1007/s10957-021-01817-y,Exact Bounded Boundary Controllability to Rest for the Two-Dimensional Wave Equation,1603.01212,True,tex_verified,parsed,True,1603.01212v3
 jota,2021,10.1007/s10957-021-01820-3,Quartic First-Order Methods for Low-Rank Minimization,1901.10791,True,tex_verified,parsed,True,1901.10791v3
 jota,2021,10.1007/s10957-021-01821-2,General Convergence Analysis of Stochastic First-Order Methods for Composite Optimization,2003.01666,True,tex_verified,parsed,True,2003.01666v2
 jota,2021,10.1007/s10957-021-01823-0,Tax-Aware Portfolio Construction via Convex Optimization,2008.04985,True,tex_verified,parsed,False,
@@ -342,7 +342,7 @@ jota,2026,10.1007/s10957-025-02860-9,Fully Adaptive Zeroth-Order Method for Mini
 jota,2026,10.1007/s10957-025-02863-6,A Unified Framework for Pattern Recovery in Penalized and Thresholded Estimation and its Geometry,2307.10158,True,tex_verified,parsed,True,2307.10158v5
 jota,2026,10.1007/s10957-025-02864-5,Convergence of First-Order Algorithms with Momentum from the Perspective of an Inexact Gradient Descent Method,2505.03050,True,tex_verified,parsed,True,2505.03050v1
 jota,2026,10.1007/s10957-025-02871-6,Computing Proximity Operators of Scale and Signed Permutation Invariant Functions,2404.00713,True,tex_verified,parsed,True,2404.00713v1
-jota,2026,10.1007/s10957-025-02876-1,Differentiability and Regularization of Parametric Convex Value Functions in Stochastic Multistage Optimization,2212.10384,True,tex_verified,parsed,False,
+jota,2026,10.1007/s10957-025-02876-1,Differentiability and Regularization of Parametric Convex Value Functions in Stochastic Multistage Optimization,2212.10384,True,tex_verified,parsed,True,2212.10384v3
 jota,2026,10.1007/s10957-025-02880-5,On growth error bound conditions with an application to heavy ball method,2310.03947,True,tex_verified,parsed,True,2310.03947v2
 jota,2026,10.1007/s10957-025-02883-2,A Vectorized Positive Semidefinite Penalty Method for Unconstrained Binary Quadratic Programming,2408.04875,True,tex_verified,parsed,True,2408.04875v1
 jota,2026,10.1007/s10957-025-02884-1,A Matrix Generalization of the Hardy-Littlewood-Pólya Rearrangement Inequality and Its Applications,2006.08144,True,tex_verified,parsed,True,2006.08144v3

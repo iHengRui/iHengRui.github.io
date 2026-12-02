@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1283,
+    "target_proofs_complete": 1285,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -28048,6 +28048,50 @@
         "edges": 12
       },
       "url": "data/records/2306.05649v3.json"
+    },
+    {
+      "record_id": "2212.10384v3",
+      "paper": {
+        "title": "Differentiability and Regularization of Parametric Convex Value Functions in Stochastic Multistage Optimization",
+        "authors": [
+          "Adrien Le Franc",
+          "Pierre Carpentier",
+          "Jean-Philippe Chancelier",
+          "Michel de Lara"
+        ],
+        "arxiv_id": "2212.10384",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-025-02876-1",
+        "abstract_url": "https://arxiv.org/abs/2212.10384v3",
+        "pdf_url": "https://arxiv.org/pdf/2212.10384v3"
+      },
+      "counts": {
+        "nodes": 84,
+        "edges": 195
+      },
+      "url": "data/records/2212.10384v3.json"
+    },
+    {
+      "record_id": "1603.01212v3",
+      "paper": {
+        "title": "Exact Bounded Boundary Controllability to Rest for the Two-Dimensional Wave Equation",
+        "authors": [
+          "Igor Romanov",
+          "Alexey Shamaev"
+        ],
+        "arxiv_id": "1603.01212",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-021-01817-y",
+        "abstract_url": "https://arxiv.org/abs/1603.01212v3",
+        "pdf_url": "https://arxiv.org/pdf/1603.01212v3"
+      },
+      "counts": {
+        "nodes": 56,
+        "edges": 183
+      },
+      "url": "data/records/1603.01212v3.json"
     }
   ]
 }
