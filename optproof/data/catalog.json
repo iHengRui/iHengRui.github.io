@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1298,
+    "target_proofs_complete": 1299,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -28374,6 +28374,27 @@
         "edges": 44
       },
       "url": "data/records/1910.13604v1.json"
+    },
+    {
+      "record_id": "2303.08412v2",
+      "paper": {
+        "title": "On the convergence analysis of the decentralized projected gradient descent method",
+        "authors": [
+          "Woocheol Choi",
+          "Jimyeong Kim"
+        ],
+        "arxiv_id": "2303.08412",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1562032",
+        "abstract_url": "https://arxiv.org/abs/2303.08412v2",
+        "pdf_url": "https://arxiv.org/pdf/2303.08412v2"
+      },
+      "counts": {
+        "nodes": 85,
+        "edges": 155
+      },
+      "url": "data/records/2303.08412v2.json"
     }
   ]
 }

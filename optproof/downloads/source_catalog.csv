@@ -1441,7 +1441,7 @@ siopt,2025,10.1137/22m1504597,Accelerated Minimax Algorithms Flock Together,2205
 siopt,2025,10.1137/22m1708903,Stochastic Optimization under Hidden Convexity,2401.00108,True,tex_verified,parsed,True,2401.00108v2
 siopt,2025,10.1137/23m1549006,A Sequential Quadratic Programming Method With High-Probability Complexity Bounds for Nonlinear Equality-Constrained Stochastic Optimization,2301.00477,True,tex_verified,parsed,False,
 siopt,2025,10.1137/23m1560215,Policy Mirror Descent Inherently Explores Action Space,2303.04386,True,tex_verified,parsed,True,2303.04386v2
-siopt,2025,10.1137/23m1562032,On the Convergence Analysis of the Decentralized Projected Gradient Descent Method,2303.08412,True,tex_verified,parsed,False,
+siopt,2025,10.1137/23m1562032,On the Convergence Analysis of the Decentralized Projected Gradient Descent Method,2303.08412,True,tex_verified,parsed,True,2303.08412v2
 siopt,2025,10.1137/23m156344x,The Stochastic Conjugate Subgradient Algorithm for Kernel Support Vector Machines,2407.21091,True,tex_verified,parsed,True,2407.21091v1
 siopt,2025,10.1137/23m1569460,A Stochastic-Gradient-Based Interior-Point Algorithm for Solving Smooth Bound-Constrained Optimization Problems,2304.14907,True,tex_verified,parsed,True,2304.14907v3
 siopt,2025,10.1137/23m1569551,First-Order Methods for Nonsmooth Nonconvex Functional Constrained Optimization with or without Slater Points,2212.00927,True,tex_verified,parsed,False,
