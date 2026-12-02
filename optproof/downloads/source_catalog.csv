@@ -32,7 +32,7 @@ jota,2020,10.1007/s10957-020-01687-w,Robust Portfolio Optimization with Multi-Fa
 jota,2020,10.1007/s10957-020-01690-1,Computing Skeletons for Rectilinearly Convex Obstacles in the Rectilinear Plane,2004.04365,True,tex_verified,parsed,True,2004.04365v1
 jota,2020,10.1007/s10957-020-01699-6,Risk-Neutral Pricing for Arbitrage Pricing Theory,1904.11252,True,tex_verified,parsed,True,1904.11252v2
 jota,2020,10.1007/s10957-020-01711-z,Parameter-Dependent Stochastic Optimal Control in Finite Discrete Time,1705.02374,True,tex_verified,parsed,True,1705.02374v3
-jota,2020,10.1007/s10957-020-01716-8,A Study of Piecewise Linear-Quadratic Programs,1709.05758,True,tex_verified,parsed,False,
+jota,2020,10.1007/s10957-020-01716-8,A Study of Piecewise Linear-Quadratic Programs,1709.05758,True,tex_verified,parsed,True,1709.05758v2
 jota,2020,10.1007/s10957-020-01718-6,Nonzero-Sum Stochastic Differential Games Between an Impulse Controller and a Stopper,1904.00059,True,tex_verified,parsed,True,1904.00059v1
 jota,2020,10.1007/s10957-020-01724-8,A Level-Set Approach for Stochastic Optimal Control Problems Under Controlled-Loss Constraints,1810.04267,True,tex_verified,parsed,True,1810.04267v3
 jota,2020,10.1007/s10957-020-01734-6,Demiclosedness Principles for Generalized Nonexpansive Mappings,2004.13778,True,tex_verified,parsed,True,2004.13778v3
@@ -1338,7 +1338,7 @@ siopt,2023,10.1137/23m1548293,Convergence Analysis of the Proximal Gradient Meth
 siopt,2023,10.1137/23m1549201,Maximal Monotonicity and Cyclic Involutivity of Multiconjugate Convex Functions,2207.04830,True,tex_verified,parsed,True,2207.04830v4
 siopt,2023,10.1137/23m1553455,Multilevel Objective-Function-Free Optimization with an Application to Neural Networks Training,2302.07049,True,tex_verified,parsed,False,
 siopt,2024,10.1137/21m1413134,Subgradient Regularized Multivariate Convex Regression at Scale,2005.11588,True,tex_verified,parsed,True,2005.11588v3
-siopt,2024,10.1137/21m1434945,How Do Exponential Size Solutions Arise in Semidefinite Programming?,2103.00041,True,tex_verified,parsed,False,
+siopt,2024,10.1137/21m1434945,How Do Exponential Size Solutions Arise in Semidefinite Programming?,2103.00041,True,tex_verified,parsed,True,2103.00041v2
 siopt,2024,10.1137/21m1462775,Robust Accelerated Primal-Dual Methods for Computing Saddle Points,2111.12743,True,tex_verified,parsed,False,
 siopt,2024,10.1137/21m1468851,Accelerating Primal-Dual Methods for Regularized Markov Decision Processes,2202.10506,True,tex_verified,parsed,True,2202.10506v2
 siopt,2024,10.1137/22m1478951,Bayesian Stochastic Gradient Descent for Stochastic Optimization with Streaming Input Data,2202.07581,True,tex_verified,parsed,True,2202.07581v2

@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1278,
+    "target_proofs_complete": 1280,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27938,6 +27938,50 @@
         "edges": 235
       },
       "url": "data/records/2309.08693v2.json"
+    },
+    {
+      "record_id": "2103.00041v2",
+      "paper": {
+        "title": "How do exponential size solutions arise in semidefinite programming?",
+        "authors": [
+          "Gábor Pataki",
+          "Aleksandr Touzov"
+        ],
+        "arxiv_id": "2103.00041",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/21m1434945",
+        "abstract_url": "https://arxiv.org/abs/2103.00041v2",
+        "pdf_url": "https://arxiv.org/pdf/2103.00041v2"
+      },
+      "counts": {
+        "nodes": 94,
+        "edges": 208
+      },
+      "url": "data/records/2103.00041v2.json"
+    },
+    {
+      "record_id": "1709.05758v2",
+      "paper": {
+        "title": "A Study of Piecewise Linear-Quadratic Programs",
+        "authors": [
+          "Ying Cui",
+          "Tsung-Hui Chang",
+          "Mingyi Hong",
+          "Jong-Shi Pang"
+        ],
+        "arxiv_id": "1709.05758",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01716-8",
+        "abstract_url": "https://arxiv.org/abs/1709.05758v2",
+        "pdf_url": "https://arxiv.org/pdf/1709.05758v2"
+      },
+      "counts": {
+        "nodes": 44,
+        "edges": 65
+      },
+      "url": "data/records/1709.05758v2.json"
     }
   ]
 }
