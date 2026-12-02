@@ -38,7 +38,7 @@ jota,2020,10.1007/s10957-020-01724-8,A Level-Set Approach for Stochastic Optimal
 jota,2020,10.1007/s10957-020-01734-6,Demiclosedness Principles for Generalized Nonexpansive Mappings,2004.13778,True,tex_verified,parsed,True,2004.13778v3
 jota,2020,10.1007/s10957-020-01737-3,Faces and Support Functions for the Values of Maximal Monotone Operators,1911.04892,True,tex_verified,parsed,True,1911.04892v2
 jota,2020,10.1007/s10957-020-01742-6,Minimax and Viscosity Solutions of Hamilton–Jacobi–Bellman Equations for Time-Delay Systems,1901.04677,True,tex_verified,parsed,True,1901.04677v1
-jota,2020,10.1007/s10957-020-01743-5,"Box-Constrained Monotone Approximations to Lipschitz Regularizations, with Applications to Robust Testing",1903.08573,True,tex_verified,parsed,False,
+jota,2020,10.1007/s10957-020-01743-5,"Box-Constrained Monotone Approximations to Lipschitz Regularizations, with Applications to Robust Testing",1903.08573,True,tex_verified,parsed,True,1903.08573v2
 jota,2020,10.1007/s10957-020-01747-1,A Convex Optimization Approach to Dynamic Programming in Continuous State and Action Spaces,1810.03847,True,tex_verified,parsed,True,1810.03847v5
 jota,2020,10.1007/s10957-020-01755-1,The Engulfing Property from a Convex Analysis Viewpoint,2007.08859,True,tex_verified,parsed,False,
 jota,2020,10.1007/s10957-020-01762-2,Is a Finite Intersection of Balls Covered by a Finite Union of Balls in Euclidean Spaces?,1804.06699,True,tex_verified,parsed,True,1804.06699v2
@@ -95,7 +95,7 @@ jota,2022,10.1007/s10957-021-01971-3,Efficient Semidefinite Programming with App
 jota,2022,10.1007/s10957-021-01975-z,Exploiting Sparsity in Complex Polynomial Optimization,2103.12444,True,tex_verified,parsed,True,2103.12444v2
 jota,2022,10.1007/s10957-021-01982-0,A Multi-Scale Method for Distributed Convex Optimization with Constraints,2103.00419,True,tex_verified,parsed,False,
 jota,2022,10.1007/s10957-021-01993-x,Sensitivity Analysis of a Scalar Mechanical Contact Problem with Perturbation of the Tresca’s Friction Law,2410.11760,True,tex_verified,parsed,False,
-jota,2022,10.1007/s10957-021-01994-w,A Mixed Finite Differences Scheme for Gradient Approximation,2105.09606,True,tex_verified,parsed,False,
+jota,2022,10.1007/s10957-021-01994-w,A Mixed Finite Differences Scheme for Gradient Approximation,2105.09606,True,tex_verified,parsed,True,2105.09606v1
 jota,2022,10.1007/s10957-022-02003-4,An Augmented Lagrangian Method Exploiting an Active-Set Strategy and Second-Order Information,2104.15018,True,tex_verified,parsed,False,
 jota,2022,10.1007/s10957-022-02005-2,"Lagrange Multipliers, Duality, and Sensitivity in Set-Valued Convex Programming via Pointed Processes",2401.07536,True,tex_verified,parsed,True,2401.07536v1
 jota,2022,10.1007/s10957-022-02008-z,The Maximax Minimax Quotient Theorem,2104.15025,True,tex_verified,parsed,True,2104.15025v2
@@ -366,7 +366,7 @@ jota,2026,10.1007/s10957-026-02937-z,Proximal Oracles for Optimization and Sampl
 jota,2026,10.1007/s10957-026-02940-4,The Stochastic Ravine Accelerated Gradient Method with General Extrapolation Coefficients,2403.04860,True,tex_verified,parsed,True,2403.04860v2
 jota,2026,10.1007/s10957-026-02943-1,Completely mixed linear games and irreducibility concepts for Z-transformations over self-dual cones,2310.13464,True,tex_verified,parsed,True,2310.13464v2
 jota,2026,10.1007/s10957-026-02945-z,Variance of the Distance to the Boundary of Convex Domains in $$\mathbb {R}^{2}$$ and $$\mathbb {R}^{3}$$,2407.12041,True,tex_verified,parsed,True,2407.12041v1
-jota,2026,10.1007/s10957-026-02947-x,A Generalized Canonical Metric for Optimization on the Indefinite Stiefel Manifold,2509.16113,True,tex_verified,parsed,False,
+jota,2026,10.1007/s10957-026-02947-x,A Generalized Canonical Metric for Optimization on the Indefinite Stiefel Manifold,2509.16113,True,tex_verified,parsed,True,2509.16113v2
 jota,2026,10.1007/s10957-026-02949-9,A Network Model for Urban Planning,2408.05140,True,tex_verified,parsed,True,2408.05140v2
 jota,2026,10.1007/s10957-026-02951-1,On a Robust Approach to “split” Feasibility Problems: Solvability and Global Error Bound Conditions,2505.01787,True,tex_verified,parsed,True,2505.01787v1
 jota,2026,10.1007/s10957-026-02952-0,Well-Posedness of Stationary 2D and 3D Convective Brinkman-Forchheimer Extended Darcy Hemivariational Inequalities,2509.09335,True,tex_verified,parsed,True,2509.09335v1
@@ -398,7 +398,7 @@ jota,2026,10.1007/s10957-026-03041-y,Blaschke and Separation Theorems for Orthog
 jota,2026,10.1007/s10957-026-03042-x,A partitioned optimization framework for structure-aware problems,2407.05046,True,tex_verified,parsed,True,2407.05046v6
 jota,2026,10.1007/s10957-026-03044-9,Magnetization Control Problem for the 2D and 3D Evolutionary Landau-Lifshitz-Bloch Equation,2503.09266,True,tex_verified,parsed,True,2503.09266v1
 jota,2026,10.1007/s10957-026-03047-6,On Fundamental Properties of High-Order Forward-Backward Envelope,2511.10421,True,tex_verified,parsed,True,2511.10421v2
-jota,2026,10.1007/s10957-026-03050-x,The Golden Ratio Proximal ADMM with Norm Independent Step-Sizes for Separable Convex Optimization,2510.05779,True,tex_verified,parsed,False,
+jota,2026,10.1007/s10957-026-03050-x,The Golden Ratio Proximal ADMM with Norm Independent Step-Sizes for Separable Convex Optimization,2510.05779,True,tex_verified,parsed,True,2510.05779v3
 jota,2026,10.1007/s10957-026-03054-7,Projected Gradient Methods with Momentum,2601.16683,True,tex_verified,parsed,False,
 jota,2026,10.1007/s10957-026-03055-6,Existence of Solutions for Non-monotone Variational Inequalities and Implications for Games,2512.16141,True,tex_verified,parsed,True,2512.16141v2
 jota,2026,10.1007/s10957-026-03059-2,Sharp Bounds in Perturbed Smooth Optimization,2505.02002,True,tex_verified,parsed,True,2505.02002v2
@@ -560,7 +560,7 @@ math_program,2022,10.1007/s10107-020-01589-9,On the tightness of SDP relaxations
 math_program,2022,10.1007/s10107-020-01591-1,First-order optimization algorithms via inertial systems with Hessian driven damping,1907.10536,True,tex_verified,parsed,True,1907.10536v2
 math_program,2022,10.1007/s10107-020-01595-x,Asymptotic behavior of integer programming and the stability of the Castelnuovo–Mumford regularity,2011.01067,True,tex_verified,parsed,True,2011.01067v1
 math_program,2022,10.1007/s10107-020-01596-w,"Quantum entanglement, symmetric nonnegative quadratic polynomials and moment problems",1904.00072,True,tex_verified,parsed,True,1904.00072v2
-math_program,2022,10.1007/s10107-020-01599-7,Block-coordinate and incremental aggregated proximal gradient methods for nonsmooth nonconvex problems,1906.10053,True,tex_verified,parsed,False,
+math_program,2022,10.1007/s10107-020-01599-7,Block-coordinate and incremental aggregated proximal gradient methods for nonsmooth nonconvex problems,1906.10053,True,tex_verified,parsed,True,1906.10053v3
 math_program,2022,10.1007/s10107-020-01602-1,Parallel random block-coordinate forward–backward algorithm: a unified convergence analysis,1906.07392,True,tex_verified,parsed,True,1906.07392v4
 math_program,2022,10.1007/s10107-020-01605-y,Distributionally robust chance-constrained programs with right-hand side uncertainty under Wasserstein ambiguity,2003.12685,True,tex_verified,parsed,True,2003.12685v2
 math_program,2022,10.1007/s10107-020-01606-x,Local convergence of tensor methods,1912.02516,True,tex_verified,parsed,True,1912.02516v3
@@ -762,7 +762,7 @@ math_program,2024,10.1007/s10107-023-01974-0,Radial duality part II: application
 math_program,2024,10.1007/s10107-023-01975-z,Asymptotic linear convergence of fully-corrective generalized conditional gradient methods,2110.06756,True,tex_verified,parsed,True,2110.06756v2
 math_program,2024,10.1007/s10107-023-01976-y,No-regret dynamics in the Fenchel game: a unified framework for algorithmic convex optimization,2111.11309,True,tex_verified,parsed,True,2111.11309v3
 math_program,2024,10.1007/s10107-023-01977-x,A theoretical and computational analysis of full strong-branching,2110.10754,True,tex_verified,parsed,True,2110.10754v2
-math_program,2024,10.1007/s10107-023-01978-w,On the centralization of the circumcentered-reflection method,2111.07022,True,tex_verified,parsed,False,
+math_program,2024,10.1007/s10107-023-01978-w,On the centralization of the circumcentered-reflection method,2111.07022,True,tex_verified,parsed,True,2111.07022v4
 math_program,2024,10.1007/s10107-023-01980-2,Globally convergent coderivative-based generalized Newton methods in nonsmooth optimization,2109.02093,True,tex_verified,parsed,True,2109.02093v3
 math_program,2024,10.1007/s10107-023-01981-1,Worst-case complexity of an SQP method for nonlinear equality constrained stochastic optimization,2112.14799,True,tex_verified,parsed,False,
 math_program,2024,10.1007/s10107-023-01982-0,On the convex hull of convex quadratic optimization problems with indicators,2201.00387,True,tex_verified,parsed,True,2201.00387v2
@@ -1443,7 +1443,7 @@ siopt,2025,10.1137/23m1549006,A Sequential Quadratic Programming Method With Hig
 siopt,2025,10.1137/23m1560215,Policy Mirror Descent Inherently Explores Action Space,2303.04386,True,tex_verified,parsed,True,2303.04386v2
 siopt,2025,10.1137/23m1562032,On the Convergence Analysis of the Decentralized Projected Gradient Descent Method,2303.08412,True,tex_verified,parsed,False,
 siopt,2025,10.1137/23m156344x,The Stochastic Conjugate Subgradient Algorithm for Kernel Support Vector Machines,2407.21091,True,tex_verified,parsed,True,2407.21091v1
-siopt,2025,10.1137/23m1569460,A Stochastic-Gradient-Based Interior-Point Algorithm for Solving Smooth Bound-Constrained Optimization Problems,2304.14907,True,tex_verified,parsed,False,
+siopt,2025,10.1137/23m1569460,A Stochastic-Gradient-Based Interior-Point Algorithm for Solving Smooth Bound-Constrained Optimization Problems,2304.14907,True,tex_verified,parsed,True,2304.14907v3
 siopt,2025,10.1137/23m1569551,First-Order Methods for Nonsmooth Nonconvex Functional Constrained Optimization with or without Slater Points,2212.00927,True,tex_verified,parsed,False,
 siopt,2025,10.1137/23m1573410,On the Geometric Convergence of Byzantine-Resilient Distributed Optimization Algorithms,2305.10810,True,tex_verified,parsed,True,2305.10810v3
 siopt,2025,10.1137/23m1578462,New Methods for Parametric Optimization via Differential Equations,2306.08812,True,tex_verified,parsed,True,2306.08812v1
@@ -1491,7 +1491,7 @@ siopt,2025,10.1137/24m1661455,On Graphs with Finite-Time Consensus and Their Use
 siopt,2025,10.1137/24m1664484,Complexity of Zeroth- and First-Order Stochastic Trust-Region Algorithms,2405.20116,True,tex_verified,parsed,False,
 siopt,2025,10.1137/24m166721x,Forward-Backward Algorithms Devised by Graphs,2406.03309,True,tex_verified,parsed,True,2406.03309v1
 siopt,2025,10.1137/24m1669153,Convergence of ZH-Type Nonmonotone Descent Method for Kurdyka–Łojasiewicz Optimization Problems,2406.05740,True,tex_verified,parsed,True,2406.05740v2
-siopt,2025,10.1137/24m1670676,Aubin Property and Strong Regularity Are Equivalent for Nonlinear Second-Order Cone Programming,2406.13798,True,tex_verified,parsed,False,
+siopt,2025,10.1137/24m1670676,Aubin Property and Strong Regularity Are Equivalent for Nonlinear Second-Order Cone Programming,2406.13798,True,tex_verified,parsed,True,2406.13798v3
 siopt,2025,10.1137/24m1672067,A Four-Operator Splitting Algorithm for Nonconvex and Nonsmooth Optimization,2406.16025,True,tex_verified,parsed,True,2406.16025v4
 siopt,2025,10.1137/24m1672596,Grassmannian Optimization Is NP-Hard,2406.19377,True,tex_verified,parsed,True,2406.19377v2
 siopt,2025,10.1137/24m1675102,TS-RSR: A Provably Efficient Approach for Batch Bayesian Optimization,2403.04764,True,tex_verified,parsed,True,2403.04764v4

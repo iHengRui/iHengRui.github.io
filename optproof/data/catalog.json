@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1573,
-    "target_proofs_complete": 1188,
+    "target_proofs_complete": 1196,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -25984,6 +25984,186 @@
         "edges": 131
       },
       "url": "data/records/2405.12655v1.json"
+    },
+    {
+      "record_id": "2111.07022v4",
+      "paper": {
+        "title": "On the centralization of the circumcentered-reflection method",
+        "authors": [
+          "Roger Behling",
+          "Yunier Bello-Cruz",
+          "Alfredo N. Iusem",
+          "Luiz-Rafael Santos"
+        ],
+        "arxiv_id": "2111.07022",
+        "version": "v4",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01978-w",
+        "abstract_url": "https://arxiv.org/abs/2111.07022v4",
+        "pdf_url": "https://arxiv.org/pdf/2111.07022v4"
+      },
+      "counts": {
+        "nodes": 48,
+        "edges": 91
+      },
+      "url": "data/records/2111.07022v4.json"
+    },
+    {
+      "record_id": "2406.13798v3",
+      "paper": {
+        "title": "Aubin Property and Strong Regularity Are Equivalent for Nonlinear Second-Order Cone Programming",
+        "authors": [
+          "Liang Chen",
+          "Ruoning Chen",
+          "Defeng Sun",
+          "Junyuan Zhu"
+        ],
+        "arxiv_id": "2406.13798",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/24m1670676",
+        "abstract_url": "https://arxiv.org/abs/2406.13798v3",
+        "pdf_url": "https://arxiv.org/pdf/2406.13798v3"
+      },
+      "counts": {
+        "nodes": 134,
+        "edges": 339
+      },
+      "url": "data/records/2406.13798v3.json"
+    },
+    {
+      "record_id": "2510.05779v3",
+      "paper": {
+        "title": "The Golden Ratio Proximal ADMM with Norm Independent Step-Sizes for Separable Convex Optimization",
+        "authors": [
+          "Santanu Soe",
+          "V. Vetrivel"
+        ],
+        "arxiv_id": "2510.05779",
+        "version": "v3",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-03050-x",
+        "abstract_url": "https://arxiv.org/abs/2510.05779v3",
+        "pdf_url": "https://arxiv.org/pdf/2510.05779v3"
+      },
+      "counts": {
+        "nodes": 49,
+        "edges": 117
+      },
+      "url": "data/records/2510.05779v3.json"
+    },
+    {
+      "record_id": "1906.10053v3",
+      "paper": {
+        "title": "Block-coordinate and incremental aggregated proximal gradient methods for nonsmooth nonconvex problems",
+        "authors": [
+          "Puya Latafat",
+          "Andreas Themelis",
+          "Panagiotis Patrinos"
+        ],
+        "arxiv_id": "1906.10053",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-020-01599-7",
+        "abstract_url": "https://arxiv.org/abs/1906.10053v3",
+        "pdf_url": "https://arxiv.org/pdf/1906.10053v3"
+      },
+      "counts": {
+        "nodes": 58,
+        "edges": 131
+      },
+      "url": "data/records/1906.10053v3.json"
+    },
+    {
+      "record_id": "2304.14907v3",
+      "paper": {
+        "title": "A Stochastic-Gradient-based Interior-Point Algorithm for Solving Smooth Bound-Constrained Optimization Problems",
+        "authors": [
+          "Frank E. Curtis",
+          "Vyacheslav Kungurtsev",
+          "Daniel P. Robinson",
+          "Qi Wang"
+        ],
+        "arxiv_id": "2304.14907",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1569460",
+        "abstract_url": "https://arxiv.org/abs/2304.14907v3",
+        "pdf_url": "https://arxiv.org/pdf/2304.14907v3"
+      },
+      "counts": {
+        "nodes": 106,
+        "edges": 227
+      },
+      "url": "data/records/2304.14907v3.json"
+    },
+    {
+      "record_id": "1903.08573v2",
+      "paper": {
+        "title": "Box-constrained monotone $L_\\infty$-approximations to Lipschitz regularizations, with applications to robust testing",
+        "authors": [
+          "Eustasio del Barrio",
+          "Hristo Inouzhe",
+          "Carlos Matrán"
+        ],
+        "arxiv_id": "1903.08573",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-020-01743-5",
+        "abstract_url": "https://arxiv.org/abs/1903.08573v2",
+        "pdf_url": "https://arxiv.org/pdf/1903.08573v2"
+      },
+      "counts": {
+        "nodes": 26,
+        "edges": 51
+      },
+      "url": "data/records/1903.08573v2.json"
+    },
+    {
+      "record_id": "2105.09606v1",
+      "paper": {
+        "title": "Mixed Finite Differences Scheme for Gradient Approximation",
+        "authors": [
+          "Marco Boresta",
+          "Tommaso Colombo",
+          "Alberto De Santis",
+          "Stefano Lucidi"
+        ],
+        "arxiv_id": "2105.09606",
+        "version": "v1",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-021-01994-w",
+        "abstract_url": "https://arxiv.org/abs/2105.09606v1",
+        "pdf_url": "https://arxiv.org/pdf/2105.09606v1"
+      },
+      "counts": {
+        "nodes": 13,
+        "edges": 21
+      },
+      "url": "data/records/2105.09606v1.json"
+    },
+    {
+      "record_id": "2509.16113v2",
+      "paper": {
+        "title": "A generalized canonical metric for optimization on the indefinite Stiefel manifold",
+        "authors": [
+          "Dinh Van Tiep",
+          "Duong Thi Viet An",
+          "Nguyen Thi Ngoc Oanh",
+          "Nguyen Thanh Son"
+        ],
+        "arxiv_id": "2509.16113",
+        "version": "v2",
+        "journal": "Journal of Optimization Theory and Applications",
+        "doi": "10.1007/s10957-026-02947-x",
+        "abstract_url": "https://arxiv.org/abs/2509.16113v2",
+        "pdf_url": "https://arxiv.org/pdf/2509.16113v2"
+      },
+      "counts": {
+        "nodes": 41,
+        "edges": 88
+      },
+      "url": "data/records/2509.16113v2.json"
     }
   ]
 }
