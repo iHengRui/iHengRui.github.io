@@ -6,7 +6,7 @@ jota,2020,10.1007/s10957-019-01601-z,Finding the Forward-Douglas–Rachford-Forw
 jota,2020,10.1007/s10957-019-01604-w,Characterization of Radially Lower Semicontinuous Pseudoconvex Functions,1806.07931,True,tex_verified,parsed,True,1806.07931v1
 jota,2020,10.1007/s10957-019-01610-y,Duality Gap in Interval Linear Programming,1802.05795,True,tex_verified,parsed,True,1802.05795v1
 jota,2020,10.1007/s10957-019-01612-w,Safe Feature Elimination for Non-negativity Constrained Convex Optimization,1907.10831,True,tex_verified,parsed,True,1907.10831v2
-jota,2020,10.1007/s10957-019-01614-8,Machine-Learning Techniques for the Optimal Design of Acoustic Metamaterials,1908.10645,False,failed,not_attempted,False,
+jota,2020,10.1007/s10957-019-01614-8,Machine-Learning Techniques for the Optimal Design of Acoustic Metamaterials,1908.10645,False,pdf_only,not_attempted,False,
 jota,2020,10.1007/s10957-019-01615-7,Iteration-Complexity and Asymptotic Analysis of Steepest Descent Method for Multiobjective Optimization on Riemannian Manifolds,1906.05975,True,tex_verified,parsed,False,
 jota,2020,10.1007/s10957-019-01618-4,On Minimal Copulas under the Concordance Order,1809.06099,True,tex_verified,parsed,True,1809.06099v3
 jota,2020,10.1007/s10957-019-01619-3,An Extended Mean Field Game for Storage in Smart Grids,1710.08991,True,tex_verified,parsed,False,
@@ -147,7 +147,7 @@ jota,2023,10.1007/s10957-023-02219-y,Calculus Rules of the Generalized Concave K
 jota,2023,10.1007/s10957-023-02229-w,Improving Quantum Computation by Optimized Qubit Routing,2206.01294,True,tex_verified,parsed,True,2206.01294v3
 jota,2023,10.1007/s10957-023-02233-0,Polarization and Coherence in Mean Field Games Driven by Private and Social Utility,2107.06667,True,tex_verified,parsed,False,
 jota,2023,10.1007/s10957-023-02238-9,On a Computationally Ill-Behaved Bilevel Problem with a Continuous and Nonconvex Lower Level,2202.01033,True,tex_verified,parsed,True,2202.01033v5
-jota,2023,10.1007/s10957-023-02241-0,Using an Improved Output Feedback MPC Approach for Developing a Haptic Virtual Training System,2303.06602,False,failed,not_attempted,False,
+jota,2023,10.1007/s10957-023-02241-0,Using an Improved Output Feedback MPC Approach for Developing a Haptic Virtual Training System,2303.06602,False,pdf_only,not_attempted,False,
 jota,2023,10.1007/s10957-023-02251-y,Existence and Uniqueness of Maximal Elements for Preference Relations: Variational Approach,2301.12329,True,tex_verified,parsed,True,2301.12329v1
 jota,2023,10.1007/s10957-023-02253-w,Convergence Rates of the Stochastic Alternating Algorithm for Bi-Objective Optimization,2203.10605,True,tex_verified,parsed,True,2203.10605v2
 jota,2023,10.1007/s10957-023-02254-9,A Successive Linear Relaxation Method for MINLPs with Multivariate Lipschitz Continuous Nonlinearities,2208.06444,True,tex_verified,parsed,True,2208.06444v2
@@ -433,7 +433,7 @@ math_program,2020,10.1007/s10107-018-01361-0,Faster subgradient methods for func
 math_program,2020,10.1007/s10107-018-1319-8,Regularized nonlinear acceleration,1606.04133,True,tex_verified,parsed,True,1606.04133v3
 math_program,2020,10.1007/s10107-018-1322-0,An extreme function which is nonnegative and discontinuous everywhere,1802.01499,True,tex_verified,parsed,True,1802.01499v1
 math_program,2020,10.1007/s10107-018-1325-x,Fully dynamic bin packing revisited,1411.0960,True,tex_verified,parsed,True,1411.0960v2
-math_program,2020,10.1007/s10107-018-1329-6,An efficient Hessian based algorithm for solving large-scale sparse group Lasso problems,1712.05910,True,tex_verified,parsed,False,
+math_program,2020,10.1007/s10107-018-1329-6,An efficient Hessian based algorithm for solving large-scale sparse group Lasso problems,1712.05910,False,pdf_only,not_attempted,False,
 math_program,2020,10.1007/s10107-018-1333-x,"When do birds of a feather flock together? k-Means, proximity, and conic programming",1710.06008,True,tex_verified,parsed,True,1710.06008v3
 math_program,2020,10.1007/s10107-018-1341-x,Theoretical and empirical analysis of trading activity,1803.04892,True,tex_verified,parsed,True,1803.04892v3
 math_program,2020,10.1007/s10107-018-1342-9,On the efficient computation of a generalized Jacobian of the projector over the Birkhoff polytope,1702.05934,True,tex_verified,parsed,True,1702.05934v2
@@ -494,7 +494,7 @@ math_program,2021,10.1007/s10107-019-01453-5,Exploiting partial correlations in 
 math_program,2021,10.1007/s10107-019-01454-4,On the behavior of Lagrange multipliers in convex and nonconvex infeasible interior point methods,1707.07327,True,tex_verified,parsed,True,1707.07327v2
 math_program,2021,10.1007/s10107-019-01456-2,On sparsity of the solution to a random quadratic optimization problem,1802.09446,True,tex_verified,parsed,True,1802.09446v1
 math_program,2021,10.1007/s10107-019-01457-1,Orbitopal fixing for the full (sub-)orbitope and application to the Unit Commitment Problem,1710.10189,True,tex_verified,parsed,True,1710.10189v2
-math_program,2021,10.1007/s10107-019-01464-2,Near-optimal discrete optimization for experimental design: a regret minimization approach,1711.05174,True,tex_verified,parsed,False,
+math_program,2021,10.1007/s10107-019-01464-2,Near-optimal discrete optimization for experimental design: a regret minimization approach,1711.05174,False,pdf_only,not_attempted,False,
 math_program,2021,10.1007/s10107-020-01467-4,A simplex algorithm for rational cp-factorization,1807.01382,True,tex_verified,parsed,True,1807.01382v4
 math_program,2021,10.1007/s10107-020-01470-9,High-order evaluation complexity for convexly-constrained optimization with non-Lipschitzian group sparsity terms,1902.10767,True,tex_verified,parsed,False,
 math_program,2021,10.1007/s10107-020-01473-6,New characterizations of Hoffman constants for systems of linear constraints,1905.02894,True,tex_verified,parsed,True,1905.02894v2
@@ -944,7 +944,7 @@ math_program,2026,10.1007/s10107-025-02251-y,A hierarchy of eigencomputations fo
 math_program,2026,10.1007/s10107-025-02252-x,On covering Euclidean space with Q-arrangements of cones,2203.12333,True,tex_verified,parsed,True,2203.12333v3
 math_program,2026,10.1007/s10107-025-02256-7,Non-asymptotic global convergence rates of BFGS with exact line search,2404.01267,True,tex_verified,parsed,True,2404.01267v2
 math_program,2026,10.1007/s10107-025-02258-5,Computer-assisted design of accelerated composite optimization methods: OptISTA,2305.15704,True,tex_verified,parsed,True,2305.15704v5
-math_program,2026,10.1007/s10107-025-02259-4,Learning and decision-making with data : optimal formulations and phase transitions,2109.06911,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-025-02259-4,Learning and decision-making with data : optimal formulations and phase transitions,2109.06911,True,tex_verified,parsed,True,2109.06911v3
 math_program,2026,10.1007/s10107-025-02261-w,Verification of first-order methods for parametric quadratic optimization,2403.03331,True,tex_verified,parsed,True,2403.03331v2
 math_program,2026,10.1007/s10107-025-02262-9,Lipschitz minimization and the Goldstein modulus,2405.12655,True,tex_verified,parsed,True,2405.12655v1
 math_program,2026,10.1007/s10107-025-02266-5,Composite optimization with indicator functions: stationary duality and a semismooth newton method,2506.08374,True,tex_verified,parsed,True,2506.08374v1
@@ -1102,7 +1102,7 @@ siopt,2020,10.1137/19m1284865,Sample Complexity of Sample Average Approximation 
 siopt,2020,10.1137/19m1286025,A Unified Adaptive Tensor Approximation Scheme to Accelerate Composite Convex Optimization,1811.02427,True,tex_verified,parsed,False,
 siopt,2020,10.1137/19m1287419,A Proximal Average for Prox-Bounded Functions,1909.06221,True,tex_verified,parsed,True,1909.06221v1
 siopt,2020,10.1137/19m1288516,Fair Packing and Covering on a Relative Scale,1808.02517,True,tex_verified,parsed,False,
-siopt,2020,10.1137/19m1290000,Noisy Matrix Completion: Understanding Statistical Guarantees for Convex Relaxation via Nonconvex Optimization,1902.07698,True,tex_verified,parsed,False,
+siopt,2020,10.1137/19m1290000,Noisy Matrix Completion: Understanding Statistical Guarantees for Convex Relaxation via Nonconvex Optimization,1902.07698,True,tex_verified,parsed,True,1902.07698v2
 siopt,2020,10.1137/19m1293478,A New Constraint Qualification and Sharp Optimality Conditions for Nonsmooth Mathematical Programming Problems in Terms of Quasidifferentials,1910.06050,True,tex_verified,parsed,True,1910.06050v3
 siopt,2020,10.1137/19m1293855,Non-stationary First-Order Primal-Dual Algorithms with Faster Convergence Rates,1903.05282,True,tex_verified,parsed,True,1903.05282v6
 siopt,2020,10.1137/19m1298147,Pathological Subgradient Dynamics,1910.13604,True,tex_verified,parsed,False,
@@ -1155,7 +1155,7 @@ siopt,2021,10.1137/20m1329937,Generalized Newton Algorithms for Tilt-Stable Mini
 siopt,2021,10.1137/20m1337417,A Derivative-Free Method for Structured Optimization Problems,2005.05224,True,tex_verified,parsed,True,2005.05224v3
 siopt,2021,10.1137/20m1337600,Efficient Search of First-Order Nash Equilibria in Nonconvex-Concave Smooth Min-Max Problems,2002.07919,True,tex_verified,parsed,False,
 siopt,2021,10.1137/20m1342215,Variational Analysis in Normed Spaces with Applications to Constrained Optimization,2006.00462,True,tex_verified,parsed,True,2006.00462v2
-siopt,2021,10.1137/20m1345062,Nonlinear Forward-Backward Splitting with Projection Correction,1908.07449,True,tex_verified,parsed,False,
+siopt,2021,10.1137/20m1345062,Nonlinear Forward-Backward Splitting with Projection Correction,1908.07449,True,tex_verified,parsed,True,1908.07449v3
 siopt,2021,10.1137/20m1346262,On the Simplicity and Conditioning of Low Rank Semidefinite Programs,2002.10673,True,tex_verified,parsed,True,2002.10673v2
 siopt,2021,10.1137/20m1346778,A Unified Approach to Mixed-Integer Optimization Problems With Logical Constraints,1907.02109,True,tex_verified,parsed,True,1907.02109v3
 siopt,2021,10.1137/20m1346912,An Efficient Quadratic Programming Relaxation Based Algorithm for Large-Scale MIMO Detection,2006.12123,True,tex_verified,parsed,False,

@@ -4,8 +4,8 @@
     "name": "OptProof",
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
-    "source_articles_collected": 1573,
-    "target_proofs_complete": 1247,
+    "source_articles_collected": 1571,
+    "target_proofs_complete": 1250,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27270,6 +27270,71 @@
         "edges": 66
       },
       "url": "data/records/2201.05756v3.json"
+    },
+    {
+      "record_id": "1908.07449v3",
+      "paper": {
+        "title": "Nonlinear Forward-Backward Splitting with Projection Correction",
+        "authors": [
+          "Pontus Giselsson"
+        ],
+        "arxiv_id": "1908.07449",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/20m1345062",
+        "abstract_url": "https://arxiv.org/abs/1908.07449v3",
+        "pdf_url": "https://arxiv.org/pdf/1908.07449v3"
+      },
+      "counts": {
+        "nodes": 60,
+        "edges": 139
+      },
+      "url": "data/records/1908.07449v3.json"
+    },
+    {
+      "record_id": "2109.06911v3",
+      "paper": {
+        "title": "Learning and Decision-Making with Data: Optimal Formulations and Phase Transitions",
+        "authors": [
+          "Amine Bennouna",
+          "Bart P. G. Van Parys"
+        ],
+        "arxiv_id": "2109.06911",
+        "version": "v3",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-025-02259-4",
+        "abstract_url": "https://arxiv.org/abs/2109.06911v3",
+        "pdf_url": "https://arxiv.org/pdf/2109.06911v3"
+      },
+      "counts": {
+        "nodes": 94,
+        "edges": 181
+      },
+      "url": "data/records/2109.06911v3.json"
+    },
+    {
+      "record_id": "1902.07698v2",
+      "paper": {
+        "title": "Noisy Matrix Completion: Understanding Statistical Guarantees for Convex Relaxation via Nonconvex Optimization",
+        "authors": [
+          "Yuxin Chen",
+          "Yuejie Chi",
+          "Jianqing Fan",
+          "Cong Ma",
+          "Yuling Yan"
+        ],
+        "arxiv_id": "1902.07698",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/19m1290000",
+        "abstract_url": "https://arxiv.org/abs/1902.07698v2",
+        "pdf_url": "https://arxiv.org/pdf/1902.07698v2"
+      },
+      "counts": {
+        "nodes": 215,
+        "edges": 483
+      },
+      "url": "data/records/1902.07698v2.json"
     }
   ]
 }
