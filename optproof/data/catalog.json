@@ -5,7 +5,7 @@
     "homepage": "https://zhr.xyz/optproof/",
     "target_articles": 1575,
     "source_articles_collected": 1571,
-    "target_proofs_complete": 1258,
+    "target_proofs_complete": 1262,
     "earlier_sample_records": 9,
     "target_publication_years": {
       "minimum": 2020,
@@ -27508,6 +27508,91 @@
         "edges": 121
       },
       "url": "data/records/1907.12424v2.json"
+    },
+    {
+      "record_id": "2504.05930v2",
+      "paper": {
+        "title": "Totally equimodular matrices: decomposition and triangulation",
+        "authors": [
+          "Patrick Chervet",
+          "Roland Grappe",
+          "Mathieu Vallée"
+        ],
+        "arxiv_id": "2504.05930",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-026-02347-z",
+        "abstract_url": "https://arxiv.org/abs/2504.05930v2",
+        "pdf_url": "https://arxiv.org/pdf/2504.05930v2"
+      },
+      "counts": {
+        "nodes": 170,
+        "edges": 378
+      },
+      "url": "data/records/2504.05930v2.json"
+    },
+    {
+      "record_id": "2104.14841v2",
+      "paper": {
+        "title": "A combinatorial algorithm for computing the entire sequence of the maximum degree of minors of a generic partitioned polynomial matrix with $2 \\times 2$ submatrices",
+        "authors": [
+          "Yuni Iwamasa"
+        ],
+        "arxiv_id": "2104.14841",
+        "version": "v2",
+        "journal": "Mathematical Programming",
+        "doi": "10.1007/s10107-023-01949-1",
+        "abstract_url": "https://arxiv.org/abs/2104.14841v2",
+        "pdf_url": "https://arxiv.org/pdf/2104.14841v2"
+      },
+      "counts": {
+        "nodes": 219,
+        "edges": 578
+      },
+      "url": "data/records/2104.14841v2.json"
+    },
+    {
+      "record_id": "2501.15419v3",
+      "paper": {
+        "title": "A primal-dual interior point trust region method for second-order stationary points of Riemannian inequality-constrained optimization problems",
+        "authors": [
+          "Mitsuaki Obara",
+          "Takayuki Okuno",
+          "Akiko Takeda"
+        ],
+        "arxiv_id": "2501.15419",
+        "version": "v3",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/25m1763871",
+        "abstract_url": "https://arxiv.org/abs/2501.15419v3",
+        "pdf_url": "https://arxiv.org/pdf/2501.15419v3"
+      },
+      "counts": {
+        "nodes": 46,
+        "edges": 86
+      },
+      "url": "data/records/2501.15419v3.json"
+    },
+    {
+      "record_id": "2307.02941v2",
+      "paper": {
+        "title": "Benign landscapes of low-dimensional relaxations for orthogonal synchronization on general graphs",
+        "authors": [
+          "Andrew D. McRae",
+          "Nicolas Boumal"
+        ],
+        "arxiv_id": "2307.02941",
+        "version": "v2",
+        "journal": "SIAM Journal on Optimization",
+        "doi": "10.1137/23m1584642",
+        "abstract_url": "https://arxiv.org/abs/2307.02941v2",
+        "pdf_url": "https://arxiv.org/pdf/2307.02941v2"
+      },
+      "counts": {
+        "nodes": 25,
+        "edges": 51
+      },
+      "url": "data/records/2307.02941v2.json"
     }
   ]
 }

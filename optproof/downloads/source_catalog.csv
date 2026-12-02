@@ -744,7 +744,7 @@ math_program,2024,10.1007/s10107-023-01939-3,Graphs with $$G^p$$-connected media
 math_program,2024,10.1007/s10107-023-01943-7,Gradient regularization of Newton method with Bregman distances,2112.02952,True,tex_verified,parsed,True,2112.02952v1
 math_program,2024,10.1007/s10107-023-01945-5,Fair division of graphs and of tangled cakes,2102.08560,True,tex_verified,parsed,True,2102.08560v1
 math_program,2024,10.1007/s10107-023-01946-4,Shapes and recession cones in mixed-integer convex representability,2103.03379,True,tex_verified,parsed,True,2103.03379v1
-math_program,2024,10.1007/s10107-023-01949-1,A combinatorial algorithm for computing the entire sequence of the maximum degree of minors of a generic partitioned polynomial matrix with $$2 \times 2$$ submatrices,2104.14841,True,tex_verified,parsed,False,
+math_program,2024,10.1007/s10107-023-01949-1,A combinatorial algorithm for computing the entire sequence of the maximum degree of minors of a generic partitioned polynomial matrix with $$2 \times 2$$ submatrices,2104.14841,True,tex_verified,parsed,True,2104.14841v2
 math_program,2024,10.1007/s10107-023-01952-6,Solving graph equipartition SDPs on an algebraic variety,2112.04256,True,tex_verified,parsed,False,
 math_program,2024,10.1007/s10107-023-01953-5,Optimal algorithms for differentially private stochastic monotone variational inequalities and saddle-point problems,2104.02988,True,tex_verified,parsed,True,2104.02988v3
 math_program,2024,10.1007/s10107-023-01954-4,Geometry of vectorial martingale optimal transportations and duality,1611.01496,True,tex_verified,parsed,True,1611.01496v4
@@ -981,7 +981,7 @@ math_program,2026,10.1007/s10107-026-02339-z,Distributional stability of sparse 
 math_program,2026,10.1007/s10107-026-02343-3,A Randomized Linearly Convergent Frank-Wolfe-type Method for Smooth Convex Minimization over the Spectrahedron,2503.01441,True,tex_verified,parsed,True,2503.01441v2
 math_program,2026,10.1007/s10107-026-02345-1,Stochastic Halpern iteration in normed spaces and applications to reinforcement learning,2403.12338,True,tex_verified,parsed,True,2403.12338v4
 math_program,2026,10.1007/s10107-026-02346-0,Distributionally robust optimization with decision-dependent information discovery,2404.05900,True,tex_verified,parsed,True,2404.05900v2
-math_program,2026,10.1007/s10107-026-02347-z,Totally equimodular matrices: decomposition and triangulation,2504.05930,True,tex_verified,parsed,False,
+math_program,2026,10.1007/s10107-026-02347-z,Totally equimodular matrices: decomposition and triangulation,2504.05930,True,tex_verified,parsed,True,2504.05930v2
 math_program,2026,10.1007/s10107-026-02352-2,Optimal and parameter-free gradient minimization methods for convex and nonconvex optimization,2310.12139,True,tex_verified,parsed,True,2310.12139v3
 math_program,2026,10.1007/s10107-026-02355-z,"Level proximal subdifferential, variational convexity, and pointwise quadratic approximation",2406.00648,True,tex_verified,parsed,True,2406.00648v3
 math_program,2026,10.1007/s10107-026-02356-y,Strongly-polynomial time and validation analysis of policy gradient methods,2409.19437,True,tex_verified,parsed,True,2409.19437v5
@@ -1417,7 +1417,7 @@ siopt,2024,10.1137/23m1580346,Newton-Based Alternating Methods for the Ground St
 siopt,2024,10.1137/23m1580905,On Integrality in Semidefinite Programming for Discrete Optimization,2306.09865,True,tex_verified,parsed,True,2306.09865v2
 siopt,2024,10.1137/23m158111x,Linear Convergence of Forward-Backward Accelerated Algorithms without Knowledge of the Modulus of Strong Convexity,2306.09694,True,tex_verified,parsed,True,2306.09694v2
 siopt,2024,10.1137/23m1582382,Constraint Qualifications and Strong Global Convergence Properties of an Augmented Lagrangian Method on Riemannian Manifolds,2306.14345,True,tex_verified,parsed,True,2306.14345v1
-siopt,2024,10.1137/23m1584642,Benign Landscapes of Low-Dimensional Relaxations for Orthogonal Synchronization on General Graphs,2307.02941,True,tex_verified,parsed,False,
+siopt,2024,10.1137/23m1584642,Benign Landscapes of Low-Dimensional Relaxations for Orthogonal Synchronization on General Graphs,2307.02941,True,tex_verified,parsed,True,2307.02941v2
 siopt,2024,10.1137/23m1588408,Provably Faster Gradient Descent via Long Steps,2307.06324,True,tex_verified,parsed,False,
 siopt,2024,10.1137/23m1588512,Fast Convergence of Inertial Multiobjective Gradient-Like Systems with Asymptotic Vanishing Damping,2307.00975,True,tex_verified,parsed,True,2307.00975v3
 siopt,2024,10.1137/23m158961x,Parameter-Free FISTA by Adaptive Restart and Backtracking,2307.14323,True,tex_verified,parsed,True,2307.14323v1
@@ -1558,7 +1558,7 @@ siopt,2026,10.1137/25m1757332,A Normal Map-Based Proximal Stochastic Gradient Me
 siopt,2026,10.1137/25m1760544,Duality of Hoffman Constants,2312.09858,True,tex_verified,parsed,True,2312.09858v4
 siopt,2026,10.1137/25m1761239,A Smoothing Moving Balls Approximation Method for a Class of Conic-Constrained Difference-of-Convex Optimization Problems,2505.12314,True,tex_verified,parsed,True,2505.12314v3
 siopt,2026,10.1137/25m1761690,On Distributionally Robust Multistage Convex Optimization: New Algorithms and Complexity Analysis,2010.06759,True,tex_verified,parsed,True,2010.06759v4
-siopt,2026,10.1137/25m1763871,A Primal-Dual Interior Point Trust Region Method for Second-Order Stationary Points of Riemannian Inequality-Constrained Optimization Problems,2501.15419,True,tex_verified,parsed,False,
+siopt,2026,10.1137/25m1763871,A Primal-Dual Interior Point Trust Region Method for Second-Order Stationary Points of Riemannian Inequality-Constrained Optimization Problems,2501.15419,True,tex_verified,parsed,True,2501.15419v3
 siopt,2026,10.1137/25m1767297,A Particle Algorithm for Mean-Field Variational Inference,2412.20385,True,tex_verified,parsed,True,2412.20385v4
 siopt,2026,10.1137/25m1767893,Dynamic FISTA for Convex Composite Bilevel Optimization,2407.21221,True,tex_verified,parsed,False,
 siopt,2026,10.1137/25m1769934,Dual Certificates of Primal Cone Membership,2506.12256,True,tex_verified,parsed,True,2506.12256v3
